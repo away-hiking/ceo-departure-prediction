@@ -1,0 +1,610 @@
+company_id,company,year,accession,feature,note
+K1011006,ALTABA INC.,2012,0001193125-12-086972,net_debt_to_ebitda,no debt tag found; debt taken as 0
+K1011006,ALTABA INC.,2012,0001193125-12-086972,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1011006,ALTABA INC.,2013,0001193125-13-085111,ceo_age,from appointment 8-K filed 2012-07-19 plus time elapsed
+K1011006,ALTABA INC.,2013,0001193125-13-085111,net_debt_to_ebitda,no debt tag found; debt taken as 0
+K1011006,ALTABA INC.,2014,0001193125-14-077321,ceo_age,from proxy filed 2013-04-30 plus time elapsed
+K1011006,ALTABA INC.,2014,0001193125-14-077321,net_debt_to_ebitda,non-current + current debt (one part missing)
+K1011006,ALTABA INC.,2015,0001193125-15-066560,ceo_age,from proxy filed 2014-04-30 plus time elapsed
+K1011006,ALTABA INC.,2015,0001193125-15-066560,net_debt_to_ebitda,non-current + current debt (one part missing)
+K1011006,ALTABA INC.,2016,0001193125-16-483790,ceo_age,from proxy filed 2015-04-29 plus time elapsed
+K1011006,ALTABA INC.,2016,0001193125-16-483790,net_debt_to_ebitda,blank: EBITDA missing or negative
+K1011006,ALTABA INC.,2017,0001193125-17-065791,ceo_age,from proxy filed 2016-05-23 plus time elapsed
+K1011006,ALTABA INC.,2017,0001193125-17-065791,net_debt_to_ebitda,blank: EBITDA missing or negative
+K1037038,RALPH LAUREN CORP,2012,0001193125-12-247066,tenure_years,estimate: at least: earliest 10-K signed (flagged) (full_tenure_start.csv)
+K1037038,RALPH LAUREN CORP,2012,0001193125-12-247066,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1037038,RALPH LAUREN CORP,2013,0001037038-13-000009,tenure_years,estimate: at least: earliest 10-K signed (flagged) (full_tenure_start.csv)
+K1037038,RALPH LAUREN CORP,2014,0001037038-14-000006,tenure_years,estimate: at least: earliest 10-K signed (flagged) (full_tenure_start.csv)
+K1037038,RALPH LAUREN CORP,2015,0001037038-15-000006,tenure_years,estimate: at least: earliest 10-K signed (flagged) (full_tenure_start.csv)
+K1037038,RALPH LAUREN CORP,2017,0001037038-17-000004,ceo_age,from appointment 8-K filed 2017-05-17 plus time elapsed
+K1037038,RALPH LAUREN CORP,2024,0001037038-24-000014,net_debt_to_ebitda,non-current + current debt (one part missing)
+K1067983,BERKSHIRE HATHAWAY INC,2012,0001193125-12-079022,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1067983,BERKSHIRE HATHAWAY INC,2012,0001193125-12-079022,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2012,0001193125-12-079022,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2012,0001193125-12-079022,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1067983,BERKSHIRE HATHAWAY INC,2012,0001193125-12-079022,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2013,0001193125-13-087679,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1067983,BERKSHIRE HATHAWAY INC,2013,0001193125-13-087679,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2013,0001193125-13-087679,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2013,0001193125-13-087679,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1067983,BERKSHIRE HATHAWAY INC,2013,0001193125-13-087679,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2013,0001193125-13-087679,kw_guidance_cut_n,no earnings releases in the window (counted as 0)
+K1067983,BERKSHIRE HATHAWAY INC,2014,0001193125-14-078778,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1067983,BERKSHIRE HATHAWAY INC,2014,0001193125-14-078778,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2014,0001193125-14-078778,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2014,0001193125-14-078778,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1067983,BERKSHIRE HATHAWAY INC,2014,0001193125-14-078778,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2014,0001193125-14-078778,kw_guidance_cut_n,no earnings releases in the window (counted as 0)
+K1067983,BERKSHIRE HATHAWAY INC,2015,0001193125-15-070966,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1067983,BERKSHIRE HATHAWAY INC,2015,0001193125-15-070966,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2015,0001193125-15-070966,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2015,0001193125-15-070966,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1067983,BERKSHIRE HATHAWAY INC,2015,0001193125-15-070966,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2016,0001193125-16-483023,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1067983,BERKSHIRE HATHAWAY INC,2016,0001193125-16-483023,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2016,0001193125-16-483023,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2016,0001193125-16-483023,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1067983,BERKSHIRE HATHAWAY INC,2016,0001193125-16-483023,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2017,0001193125-17-056969,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1067983,BERKSHIRE HATHAWAY INC,2017,0001193125-17-056969,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2017,0001193125-17-056969,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2017,0001193125-17-056969,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1067983,BERKSHIRE HATHAWAY INC,2017,0001193125-17-056969,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2018,0001193125-18-057033,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1067983,BERKSHIRE HATHAWAY INC,2018,0001193125-18-057033,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2018,0001193125-18-057033,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2018,0001193125-18-057033,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1067983,BERKSHIRE HATHAWAY INC,2018,0001193125-18-057033,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2019,0001193125-19-048926,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1067983,BERKSHIRE HATHAWAY INC,2019,0001193125-19-048926,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2019,0001193125-19-048926,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2019,0001193125-19-048926,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1067983,BERKSHIRE HATHAWAY INC,2019,0001193125-19-048926,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2020,0001564590-20-005874,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1067983,BERKSHIRE HATHAWAY INC,2020,0001564590-20-005874,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2020,0001564590-20-005874,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2020,0001564590-20-005874,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1067983,BERKSHIRE HATHAWAY INC,2020,0001564590-20-005874,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2021,0001564590-21-009611,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1067983,BERKSHIRE HATHAWAY INC,2021,0001564590-21-009611,ceo_age,from proxy filed 2020-03-13 plus time elapsed
+K1067983,BERKSHIRE HATHAWAY INC,2021,0001564590-21-009611,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2021,0001564590-21-009611,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2021,0001564590-21-009611,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2022,0001564590-22-007322,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1067983,BERKSHIRE HATHAWAY INC,2022,0001564590-22-007322,ceo_age,from proxy filed 2021-03-15 plus time elapsed
+K1067983,BERKSHIRE HATHAWAY INC,2022,0001564590-22-007322,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2022,0001564590-22-007322,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2022,0001564590-22-007322,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1067983,BERKSHIRE HATHAWAY INC,2022,0001564590-22-007322,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2023,0000950170-23-004451,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1067983,BERKSHIRE HATHAWAY INC,2023,0000950170-23-004451,ceo_age,from proxy filed 2022-03-11 plus time elapsed
+K1067983,BERKSHIRE HATHAWAY INC,2023,0000950170-23-004451,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2023,0000950170-23-004451,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2023,0000950170-23-004451,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1067983,BERKSHIRE HATHAWAY INC,2023,0000950170-23-004451,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2024,0000950170-24-019719,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1067983,BERKSHIRE HATHAWAY INC,2024,0000950170-24-019719,ceo_age,from proxy filed 2023-03-17 plus time elapsed
+K1067983,BERKSHIRE HATHAWAY INC,2024,0000950170-24-019719,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2024,0000950170-24-019719,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2024,0000950170-24-019719,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1067983,BERKSHIRE HATHAWAY INC,2024,0000950170-24-019719,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2025,0000950170-25-025210,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1067983,BERKSHIRE HATHAWAY INC,2025,0000950170-25-025210,ceo_age,from proxy filed 2024-03-15 plus time elapsed
+K1067983,BERKSHIRE HATHAWAY INC,2025,0000950170-25-025210,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2025,0000950170-25-025210,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2025,0000950170-25-025210,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1067983,BERKSHIRE HATHAWAY INC,2025,0000950170-25-025210,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2026,0001193125-26-083899,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K1067983,BERKSHIRE HATHAWAY INC,2026,0001193125-26-083899,net_debt_to_ebitda,blank: financial firm
+K1067983,BERKSHIRE HATHAWAY INC,2026,0001193125-26-083899,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1067983,BERKSHIRE HATHAWAY INC,2026,0001193125-26-083899,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1141391,Mastercard Inc,2012,0001141391-12-000003,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K1141391,Mastercard Inc,2012,0001141391-12-000003,ceo_age,from proxy filed 2011-04-29 plus time elapsed
+K1141391,Mastercard Inc,2012,0001141391-12-000003,net_debt_to_ebitda,no debt tag found; debt taken as 0
+K1141391,Mastercard Inc,2012,0001141391-12-000003,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1141391,Mastercard Inc,2013,0001141391-13-000003,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K1141391,Mastercard Inc,2013,0001141391-13-000003,ceo_age,from proxy filed 2012-04-24 plus time elapsed
+K1141391,Mastercard Inc,2013,0001141391-13-000003,net_debt_to_ebitda,no debt tag found; debt taken as 0
+K1141391,Mastercard Inc,2013,0001141391-13-000003,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1141391,Mastercard Inc,2014,0001141391-14-000003,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K1141391,Mastercard Inc,2014,0001141391-14-000003,ceo_age,from proxy filed 2013-04-25 plus time elapsed
+K1141391,Mastercard Inc,2014,0001141391-14-000003,net_debt_to_ebitda,no debt tag found; debt taken as 0
+K1141391,Mastercard Inc,2014,0001141391-14-000003,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1141391,Mastercard Inc,2015,0001141391-15-000011,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K1141391,Mastercard Inc,2015,0001141391-15-000011,ceo_age,from proxy filed 2014-04-17 plus time elapsed
+K1141391,Mastercard Inc,2015,0001141391-15-000011,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1141391,Mastercard Inc,2016,0001141391-16-000085,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K1141391,Mastercard Inc,2016,0001141391-16-000085,ceo_age,from proxy filed 2015-04-28 plus time elapsed
+K1141391,Mastercard Inc,2016,0001141391-16-000085,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1141391,Mastercard Inc,2017,0001141391-17-000014,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K1141391,Mastercard Inc,2017,0001141391-17-000014,ceo_age,from proxy filed 2016-04-29 plus time elapsed
+K1141391,Mastercard Inc,2017,0001141391-17-000014,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1141391,Mastercard Inc,2018,0001141391-18-000009,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K1141391,Mastercard Inc,2018,0001141391-18-000009,ceo_age,from proxy filed 2016-04-29 plus time elapsed
+K1141391,Mastercard Inc,2018,0001141391-18-000009,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1141391,Mastercard Inc,2019,0001141391-19-000013,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K1141391,Mastercard Inc,2019,0001141391-19-000013,ceo_age,from appointment 8-K filed 2013-02-28 plus time elapsed
+K1141391,Mastercard Inc,2019,0001141391-19-000013,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1141391,Mastercard Inc,2020,0001141391-20-000032,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K1141391,Mastercard Inc,2020,0001141391-20-000032,ceo_age,from proxy filed 2019-04-29 plus time elapsed
+K1141391,Mastercard Inc,2020,0001141391-20-000032,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1141391,Mastercard Inc,2021,0001141391-21-000018,ceo_age,from appointment 8-K filed 2020-12-07 plus time elapsed
+K1141391,Mastercard Inc,2021,0001141391-21-000018,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1141391,Mastercard Inc,2022,0001141391-22-000023,ceo_age,from proxy filed 2021-04-29 plus time elapsed
+K1141391,Mastercard Inc,2022,0001141391-22-000023,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1141391,Mastercard Inc,2023,0001141391-23-000020,ceo_age,from proxy filed 2022-04-29 plus time elapsed
+K1141391,Mastercard Inc,2023,0001141391-23-000020,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1141391,Mastercard Inc,2024,0001141391-24-000022,ceo_age,from proxy filed 2023-04-28 plus time elapsed
+K1141391,Mastercard Inc,2024,0001141391-24-000022,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1141391,Mastercard Inc,2025,0001141391-25-000011,ceo_age,from proxy filed 2024-04-26 plus time elapsed
+K1141391,Mastercard Inc,2025,0001141391-25-000011,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1141391,Mastercard Inc,2026,0001141391-26-000013,ceo_age,from proxy filed 2025-04-28 plus time elapsed
+K1141391,Mastercard Inc,2026,0001141391-26-000013,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K11544,BERKLEY W R CORP,2020,0000011544-20-000016,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K11544,BERKLEY W R CORP,2020,0000011544-20-000016,ceo_age,from proxy filed 2019-04-26 plus time elapsed
+K11544,BERKLEY W R CORP,2020,0000011544-20-000016,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K11544,BERKLEY W R CORP,2020,0000011544-20-000016,net_debt_to_ebitda,blank: financial firm
+K11544,BERKLEY W R CORP,2020,0000011544-20-000016,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K11544,BERKLEY W R CORP,2021,0000011544-21-000013,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K11544,BERKLEY W R CORP,2021,0000011544-21-000013,ceo_age,from proxy filed 2020-04-27 plus time elapsed
+K11544,BERKLEY W R CORP,2021,0000011544-21-000013,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K11544,BERKLEY W R CORP,2021,0000011544-21-000013,net_debt_to_ebitda,blank: financial firm
+K11544,BERKLEY W R CORP,2021,0000011544-21-000013,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K11544,BERKLEY W R CORP,2022,0000011544-22-000007,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K11544,BERKLEY W R CORP,2022,0000011544-22-000007,ceo_age,from proxy filed 2021-04-27 plus time elapsed
+K11544,BERKLEY W R CORP,2022,0000011544-22-000007,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K11544,BERKLEY W R CORP,2022,0000011544-22-000007,net_debt_to_ebitda,blank: financial firm
+K11544,BERKLEY W R CORP,2022,0000011544-22-000007,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K11544,BERKLEY W R CORP,2023,0000011544-23-000004,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K11544,BERKLEY W R CORP,2023,0000011544-23-000004,ceo_age,from proxy filed 2022-04-29 plus time elapsed
+K11544,BERKLEY W R CORP,2023,0000011544-23-000004,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K11544,BERKLEY W R CORP,2023,0000011544-23-000004,net_debt_to_ebitda,blank: financial firm
+K11544,BERKLEY W R CORP,2023,0000011544-23-000004,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K11544,BERKLEY W R CORP,2024,0000011544-24-000005,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K11544,BERKLEY W R CORP,2024,0000011544-24-000005,ceo_age,from proxy filed 2023-04-28 plus time elapsed
+K11544,BERKLEY W R CORP,2024,0000011544-24-000005,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K11544,BERKLEY W R CORP,2024,0000011544-24-000005,net_debt_to_ebitda,blank: financial firm
+K11544,BERKLEY W R CORP,2024,0000011544-24-000005,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K11544,BERKLEY W R CORP,2025,0000011544-25-000005,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K11544,BERKLEY W R CORP,2025,0000011544-25-000005,ceo_age,from proxy filed 2024-04-26 plus time elapsed
+K11544,BERKLEY W R CORP,2025,0000011544-25-000005,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K11544,BERKLEY W R CORP,2025,0000011544-25-000005,net_debt_to_ebitda,blank: financial firm
+K11544,BERKLEY W R CORP,2025,0000011544-25-000005,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K11544,BERKLEY W R CORP,2026,0000011544-26-000005,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K11544,BERKLEY W R CORP,2026,0000011544-26-000005,ceo_age,from proxy filed 2025-04-25 plus time elapsed
+K11544,BERKLEY W R CORP,2026,0000011544-26-000005,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K11544,BERKLEY W R CORP,2026,0000011544-26-000005,net_debt_to_ebitda,blank: financial firm
+K11544,BERKLEY W R CORP,2026,0000011544-26-000005,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1174922,WYNN RESORTS LTD,2012,0001193125-12-089377,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1174922,WYNN RESORTS LTD,2012,0001193125-12-089377,ceo_age,from proxy filed 2011-04-07 plus time elapsed
+K1174922,WYNN RESORTS LTD,2012,0001193125-12-089377,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1174922,WYNN RESORTS LTD,2013,0001193125-13-087674,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1174922,WYNN RESORTS LTD,2013,0001193125-13-087674,ceo_age,from proxy filed 2012-09-20 plus time elapsed
+K1174922,WYNN RESORTS LTD,2013,0001193125-13-087674,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1174922,WYNN RESORTS LTD,2013,0001193125-13-087674,say_on_pay_pct,blank: no say-on-pay result found (2 Item 5.07 8-Ks in 15 months)
+K1174922,WYNN RESORTS LTD,2014,0001193125-14-077632,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1174922,WYNN RESORTS LTD,2014,0001193125-14-077632,ceo_age,from proxy filed 2013-03-26 plus time elapsed
+K1174922,WYNN RESORTS LTD,2014,0001193125-14-077632,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1174922,WYNN RESORTS LTD,2014,0001193125-14-077632,say_on_pay_pct,blank: no say-on-pay result found (2 Item 5.07 8-Ks in 15 months)
+K1174922,WYNN RESORTS LTD,2015,0001174922-15-000021,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1174922,WYNN RESORTS LTD,2015,0001174922-15-000021,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1174922,WYNN RESORTS LTD,2015,0001174922-15-000021,market_value_change_1y,cover text $16.80B used; XBRL said $0.02B
+K1174922,WYNN RESORTS LTD,2016,0001174922-16-000144,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1174922,WYNN RESORTS LTD,2016,0001174922-16-000144,ceo_age,from proxy filed 2014-03-31 plus time elapsed
+K1174922,WYNN RESORTS LTD,2016,0001174922-16-000144,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1174922,WYNN RESORTS LTD,2016,0001174922-16-000144,market_value_change_1y,cover text $16.80B used; XBRL said $0.02B
+K1174922,WYNN RESORTS LTD,2016,0001174922-16-000144,say_on_pay_pct,blank: no say-on-pay result found (2 Item 5.07 8-Ks in 15 months)
+K1174922,WYNN RESORTS LTD,2017,0001174922-17-000027,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1174922,WYNN RESORTS LTD,2017,0001174922-17-000027,ceo_age,from proxy filed 2016-03-04 plus time elapsed
+K1174922,WYNN RESORTS LTD,2017,0001174922-17-000027,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1174922,WYNN RESORTS LTD,2017,0001174922-17-000027,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1174922,WYNN RESORTS LTD,2018,0001174922-18-000019,ceo_age,from proxy filed 2017-03-10 plus time elapsed
+K1174922,WYNN RESORTS LTD,2018,0001174922-18-000019,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1174922,WYNN RESORTS LTD,2019,0001174922-19-000021,ceo_age,from proxy filed 2018-04-18 plus time elapsed
+K1174922,WYNN RESORTS LTD,2019,0001174922-19-000021,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1174922,WYNN RESORTS LTD,2020,0001174922-20-000024,ceo_age,from proxy filed 2019-03-27 plus time elapsed
+K1174922,WYNN RESORTS LTD,2020,0001174922-20-000024,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1174922,WYNN RESORTS LTD,2021,0001174922-21-000029,ceo_age,from proxy filed 2020-04-29 plus time elapsed
+K1174922,WYNN RESORTS LTD,2021,0001174922-21-000029,net_debt_to_ebitda,blank: EBITDA missing or negative
+K1174922,WYNN RESORTS LTD,2021,0001174922-21-000029,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1174922,WYNN RESORTS LTD,2022,0001174922-22-000031,ceo_age,from proxy filed 2021-03-25 plus time elapsed
+K1174922,WYNN RESORTS LTD,2023,0001174922-23-000048,ceo_age,from proxy filed 2022-03-24 plus time elapsed
+K1174922,WYNN RESORTS LTD,2024,0001174922-24-000046,ceo_age,from proxy filed 2023-03-22 plus time elapsed
+K1174922,WYNN RESORTS LTD,2025,0001174922-25-000039,ceo_age,from proxy filed 2024-03-20 plus time elapsed
+K1174922,WYNN RESORTS LTD,2026,0001174922-26-000013,ceo_age,from proxy filed 2025-03-19 plus time elapsed
+K1174922,WYNN RESORTS LTD,2026,0001174922-26-000013,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2012,0001193125-12-355856,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2012,0001193125-12-355856,ceo_age,from proxy filed 2011-09-02 plus time elapsed
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2012,0001193125-12-355856,market_value_change_1y,blank: public float missing on this or the prior 10-K cover
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2013,0001193125-13-338522,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2013,0001193125-13-338522,ceo_age,from proxy filed 2013-04-30 plus time elapsed
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2013,0001193125-13-338522,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2014,0001564590-14-003642,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2014,0001564590-14-003642,ceo_age,from proxy filed 2013-08-30 plus time elapsed
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2014,0001564590-14-003642,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2014,0001564590-14-003642,market_value_change_1y,blank: public float missing on this or the prior 10-K cover
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2015,0001564590-15-007133,ceo_age,from proxy filed 2014-09-29 plus time elapsed
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2015,0001564590-15-007133,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2015,0001564590-15-007133,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2015,0001564590-15-007133,market_value_change_1y,blank: public float missing on this or the prior 10-K cover
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2016,0001564590-16-023961,ceo_age,from proxy filed 2014-09-29 plus time elapsed
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2016,0001564590-16-023961,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2016,0001564590-16-023961,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2016,0001564590-16-023961,market_value_change_1y,blank: public float missing on this or the prior 10-K cover
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2017,0001564590-17-017693,ceo_age,from proxy filed 2016-09-23 plus time elapsed
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2017,0001564590-17-017693,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2017,0001564590-17-017693,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2017,0001564590-17-017693,market_value_change_1y,blank: public float missing on this or the prior 10-K cover
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2018,0001564590-18-021493,ceo_age,from proxy filed 2017-09-28 plus time elapsed
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2018,0001564590-18-021493,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2018,0001564590-18-021493,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1308161,"TWENTY-FIRST CENTURY FOX, INC.",2018,0001564590-18-021493,market_value_change_1y,blank: public float missing on this or the prior 10-K cover
+K1326801,"Meta Platforms, Inc.",2014,0001326801-14-000007,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1326801,"Meta Platforms, Inc.",2014,0001326801-14-000007,ceo_age,from LATER proxy filed 2015-04-24 minus time elapsed (filed after the 10-K)
+K1326801,"Meta Platforms, Inc.",2014,0001326801-14-000007,net_debt_to_ebitda,non-current + current debt (one part missing)
+K1326801,"Meta Platforms, Inc.",2015,0001326801-15-000006,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1326801,"Meta Platforms, Inc.",2015,0001326801-15-000006,ceo_age,from LATER proxy filed 2015-04-24 minus time elapsed (filed after the 10-K)
+K1326801,"Meta Platforms, Inc.",2015,0001326801-15-000006,net_debt_to_ebitda,no debt tag found; debt taken as 0
+K1326801,"Meta Platforms, Inc.",2015,0001326801-15-000006,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1326801,"Meta Platforms, Inc.",2016,0001326801-16-000043,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1326801,"Meta Platforms, Inc.",2016,0001326801-16-000043,ceo_age,from proxy filed 2015-04-24 plus time elapsed
+K1326801,"Meta Platforms, Inc.",2016,0001326801-16-000043,net_debt_to_ebitda,no debt tag found; debt taken as 0
+K1326801,"Meta Platforms, Inc.",2016,0001326801-16-000043,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1326801,"Meta Platforms, Inc.",2016,0001326801-16-000043,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1326801,"Meta Platforms, Inc.",2017,0001326801-17-000007,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1326801,"Meta Platforms, Inc.",2017,0001326801-17-000007,ceo_age,from proxy filed 2016-06-02 plus time elapsed
+K1326801,"Meta Platforms, Inc.",2017,0001326801-17-000007,net_debt_to_ebitda,no debt tag found; debt taken as 0
+K1326801,"Meta Platforms, Inc.",2017,0001326801-17-000007,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1326801,"Meta Platforms, Inc.",2018,0001326801-18-000009,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1326801,"Meta Platforms, Inc.",2018,0001326801-18-000009,ceo_age,from proxy filed 2017-04-14 plus time elapsed
+K1326801,"Meta Platforms, Inc.",2018,0001326801-18-000009,net_debt_to_ebitda,no debt tag found; debt taken as 0
+K1326801,"Meta Platforms, Inc.",2018,0001326801-18-000009,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1326801,"Meta Platforms, Inc.",2018,0001326801-18-000009,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1326801,"Meta Platforms, Inc.",2019,0001326801-19-000009,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1326801,"Meta Platforms, Inc.",2019,0001326801-19-000009,ceo_age,from proxy filed 2018-04-13 plus time elapsed
+K1326801,"Meta Platforms, Inc.",2019,0001326801-19-000009,net_debt_to_ebitda,no debt tag found; debt taken as 0
+K1326801,"Meta Platforms, Inc.",2019,0001326801-19-000009,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1326801,"Meta Platforms, Inc.",2020,0001326801-20-000013,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1326801,"Meta Platforms, Inc.",2020,0001326801-20-000013,ceo_age,from proxy filed 2019-04-12 plus time elapsed
+K1326801,"Meta Platforms, Inc.",2020,0001326801-20-000013,net_debt_to_ebitda,no debt tag found; debt taken as 0
+K1326801,"Meta Platforms, Inc.",2020,0001326801-20-000013,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1326801,"Meta Platforms, Inc.",2021,0001326801-21-000014,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1326801,"Meta Platforms, Inc.",2021,0001326801-21-000014,ceo_age,from proxy filed 2020-04-10 plus time elapsed
+K1326801,"Meta Platforms, Inc.",2021,0001326801-21-000014,net_debt_to_ebitda,no debt tag found; debt taken as 0
+K1326801,"Meta Platforms, Inc.",2021,0001326801-21-000014,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1326801,"Meta Platforms, Inc.",2021,0001326801-21-000014,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1326801,"Meta Platforms, Inc.",2022,0001326801-22-000018,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1326801,"Meta Platforms, Inc.",2022,0001326801-22-000018,ceo_age,from proxy filed 2021-04-09 plus time elapsed
+K1326801,"Meta Platforms, Inc.",2022,0001326801-22-000018,net_debt_to_ebitda,no debt tag found; debt taken as 0
+K1326801,"Meta Platforms, Inc.",2022,0001326801-22-000018,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1326801,"Meta Platforms, Inc.",2022,0001326801-22-000018,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1326801,"Meta Platforms, Inc.",2023,0001326801-23-000013,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1326801,"Meta Platforms, Inc.",2023,0001326801-23-000013,ceo_age,from proxy filed 2022-04-08 plus time elapsed
+K1326801,"Meta Platforms, Inc.",2023,0001326801-23-000013,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1326801,"Meta Platforms, Inc.",2024,0001326801-24-000012,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1326801,"Meta Platforms, Inc.",2024,0001326801-24-000012,ceo_age,from proxy filed 2023-04-14 plus time elapsed
+K1326801,"Meta Platforms, Inc.",2024,0001326801-24-000012,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1326801,"Meta Platforms, Inc.",2024,0001326801-24-000012,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1326801,"Meta Platforms, Inc.",2025,0001326801-25-000017,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1326801,"Meta Platforms, Inc.",2025,0001326801-25-000017,ceo_age,from proxy filed 2024-04-19 plus time elapsed
+K1326801,"Meta Platforms, Inc.",2025,0001326801-25-000017,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K1326801,"Meta Platforms, Inc.",2025,0001326801-25-000017,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1326801,"Meta Platforms, Inc.",2026,0001628280-26-003942,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K1326801,"Meta Platforms, Inc.",2026,0001628280-26-003942,ceo_age,from proxy filed 2025-04-17 plus time elapsed
+K1326801,"Meta Platforms, Inc.",2026,0001628280-26-003942,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K16732,CAMPBELL'S Co,2012,0000016732-12-000024,tenure_years,blank: CEO's start date not found
+K16732,CAMPBELL'S Co,2012,0000016732-12-000024,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K16732,CAMPBELL'S Co,2013,0000016732-13-000023,tenure_years,blank: CEO's start date not found
+K16732,CAMPBELL'S Co,2014,0000016732-14-000023,tenure_years,blank: CEO's start date not found
+K16732,CAMPBELL'S Co,2014,0000016732-14-000023,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K16732,CAMPBELL'S Co,2015,0000016732-15-000034,tenure_years,blank: CEO's start date not found
+K16732,CAMPBELL'S Co,2015,0000016732-15-000034,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K16732,CAMPBELL'S Co,2016,0000016732-16-000146,tenure_years,blank: CEO's start date not found
+K16732,CAMPBELL'S Co,2016,0000016732-16-000146,ceo_age,from proxy filed 2015-10-09 plus time elapsed
+K16732,CAMPBELL'S Co,2017,0000016732-17-000058,tenure_years,blank: CEO's start date not found
+K16732,CAMPBELL'S Co,2017,0000016732-17-000058,ceo_age,from proxy filed 2015-10-09 plus time elapsed
+K16732,CAMPBELL'S Co,2018,0000016732-18-000062,tenure_years,interim CEO on the 10-K date (row dropped in labels)
+K16732,CAMPBELL'S Co,2018,0000016732-18-000062,ceo_age,from appointment 8-K filed 2018-05-18 plus time elapsed
+K16732,CAMPBELL'S Co,2019,0000016732-19-000070,ceo_age,from appointment 8-K filed 2018-12-21 plus time elapsed
+K16732,CAMPBELL'S Co,2019,0000016732-19-000070,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K16732,CAMPBELL'S Co,2019,0000016732-19-000070,say_on_pay_pct,blank: no say-on-pay result found (0 Item 5.07 8-Ks in 15 months)
+K16732,CAMPBELL'S Co,2020,0000016732-20-000111,ceo_age,from proxy filed 2019-10-04 plus time elapsed
+K16732,CAMPBELL'S Co,2020,0000016732-20-000111,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K16732,CAMPBELL'S Co,2021,0000016732-21-000103,ceo_age,from proxy filed 2019-10-04 plus time elapsed
+K16732,CAMPBELL'S Co,2021,0000016732-21-000103,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K16732,CAMPBELL'S Co,2022,0000016732-22-000093,ceo_age,from appointment 8-K filed 2018-12-21 plus time elapsed
+K16732,CAMPBELL'S Co,2022,0000016732-22-000093,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K16732,CAMPBELL'S Co,2023,0000016732-23-000109,ceo_age,from appointment 8-K filed 2018-12-21 plus time elapsed
+K16732,CAMPBELL'S Co,2023,0000016732-23-000109,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K16732,CAMPBELL'S Co,2024,0000016732-24-000130,ceo_age,from proxy filed 2023-10-17 plus time elapsed
+K16732,CAMPBELL'S Co,2024,0000016732-24-000130,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K16732,CAMPBELL'S Co,2025,0000016732-25-000112,ceo_age,from appointment 8-K filed 2024-12-03 plus time elapsed
+K16732,CAMPBELL'S Co,2025,0000016732-25-000112,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K313927,CHURCH & DWIGHT CO INC /DE/,2016,0001564590-16-012917,ceo_age,from proxy filed 2015-03-23 plus time elapsed
+K313927,CHURCH & DWIGHT CO INC /DE/,2016,0001564590-16-012917,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K313927,CHURCH & DWIGHT CO INC /DE/,2017,0001564590-17-002326,ceo_age,from proxy filed 2016-03-23 plus time elapsed
+K313927,CHURCH & DWIGHT CO INC /DE/,2017,0001564590-17-002326,net_debt_to_ebitda,non-current + current debt (one part missing)
+K313927,CHURCH & DWIGHT CO INC /DE/,2017,0001564590-17-002326,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K313927,CHURCH & DWIGHT CO INC /DE/,2018,0001564590-18-002984,net_debt_to_ebitda,non-current + current debt (one part missing)
+K313927,CHURCH & DWIGHT CO INC /DE/,2018,0001564590-18-002984,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K313927,CHURCH & DWIGHT CO INC /DE/,2019,0001564590-19-003587,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K313927,CHURCH & DWIGHT CO INC /DE/,2020,0001564590-20-004956,ceo_age,from proxy filed 2019-03-22 plus time elapsed
+K313927,CHURCH & DWIGHT CO INC /DE/,2020,0001564590-20-004956,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K313927,CHURCH & DWIGHT CO INC /DE/,2021,0001564590-21-006669,net_debt_to_ebitda,non-current + current debt (one part missing)
+K313927,CHURCH & DWIGHT CO INC /DE/,2021,0001564590-21-006669,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K313927,CHURCH & DWIGHT CO INC /DE/,2022,0001564590-22-005528,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K313927,CHURCH & DWIGHT CO INC /DE/,2023,0000950170-23-003066,ceo_age,from proxy filed 2022-03-18 plus time elapsed
+K313927,CHURCH & DWIGHT CO INC /DE/,2023,0000950170-23-003066,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K313927,CHURCH & DWIGHT CO INC /DE/,2024,0000950170-24-015810,ceo_age,from proxy filed 2023-03-17 plus time elapsed
+K313927,CHURCH & DWIGHT CO INC /DE/,2024,0000950170-24-015810,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K313927,CHURCH & DWIGHT CO INC /DE/,2025,0000950170-25-019801,ceo_age,from proxy filed 2024-03-22 plus time elapsed
+K313927,CHURCH & DWIGHT CO INC /DE/,2025,0000950170-25-019801,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K313927,CHURCH & DWIGHT CO INC /DE/,2026,0001193125-26-048139,ceo_age,from proxy filed 2025-03-20 plus time elapsed
+K313927,CHURCH & DWIGHT CO INC /DE/,2026,0001193125-26-048139,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4447,HESS CORP,2012,0001193125-12-081827,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K4447,HESS CORP,2012,0001193125-12-081827,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K4447,HESS CORP,2012,0001193125-12-081827,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4447,HESS CORP,2012,0001193125-12-081827,risk_len_change_pct,blank: Item 1A not found in this or the prior 10-K
+K4447,HESS CORP,2013,0001193125-13-084779,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K4447,HESS CORP,2013,0001193125-13-084779,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K4447,HESS CORP,2013,0001193125-13-084779,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4447,HESS CORP,2013,0001193125-13-084779,risk_len_change_pct,blank: Item 1A not found in this or the prior 10-K
+K4447,HESS CORP,2014,0001193125-14-077565,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K4447,HESS CORP,2014,0001193125-14-077565,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K4447,HESS CORP,2014,0001193125-14-077565,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4447,HESS CORP,2014,0001193125-14-077565,risk_len_change_pct,blank: Item 1A not found in this or the prior 10-K
+K4447,HESS CORP,2015,0001564590-15-001040,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K4447,HESS CORP,2015,0001564590-15-001040,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K4447,HESS CORP,2015,0001564590-15-001040,risk_len_change_pct,blank: Item 1A not found in this or the prior 10-K
+K4447,HESS CORP,2016,0001564590-16-013433,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K4447,HESS CORP,2016,0001564590-16-013433,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K4447,HESS CORP,2016,0001564590-16-013433,risk_len_change_pct,blank: Item 1A not found in this or the prior 10-K
+K4447,HESS CORP,2017,0001564590-17-002225,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K4447,HESS CORP,2017,0001564590-17-002225,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K4447,HESS CORP,2017,0001564590-17-002225,net_debt_to_ebitda,blank: EBITDA missing or negative
+K4447,HESS CORP,2018,0001564590-18-002698,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K4447,HESS CORP,2018,0001564590-18-002698,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K4447,HESS CORP,2018,0001564590-18-002698,net_debt_to_ebitda,blank: EBITDA missing or negative
+K4447,HESS CORP,2018,0001564590-18-002698,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4447,HESS CORP,2019,0001564590-19-003671,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K4447,HESS CORP,2019,0001564590-19-003671,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K4447,HESS CORP,2019,0001564590-19-003671,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4447,HESS CORP,2020,0001564590-20-005545,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K4447,HESS CORP,2020,0001564590-20-005545,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K4447,HESS CORP,2020,0001564590-20-005545,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4447,HESS CORP,2021,0001628280-21-003531,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K4447,HESS CORP,2021,0001628280-21-003531,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K4447,HESS CORP,2021,0001628280-21-003531,net_debt_to_ebitda,blank: EBITDA missing or negative
+K4447,HESS CORP,2021,0001628280-21-003531,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4447,HESS CORP,2022,0001628280-22-004524,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K4447,HESS CORP,2022,0001628280-22-004524,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K4447,HESS CORP,2022,0001628280-22-004524,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4447,HESS CORP,2023,0001628280-23-005059,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K4447,HESS CORP,2023,0001628280-23-005059,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K4447,HESS CORP,2023,0001628280-23-005059,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4447,HESS CORP,2024,0001628280-24-006845,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K4447,HESS CORP,2024,0001628280-24-006845,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K4447,HESS CORP,2024,0001628280-24-006845,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4447,HESS CORP,2025,0001628280-25-008716,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K4447,HESS CORP,2025,0001628280-25-008716,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+K4447,HESS CORP,2025,0001628280-25-008716,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2012,0001193125-12-081967,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2012,0001193125-12-081967,ceo_age,from proxy filed 2011-03-17 plus time elapsed
+K4977,AFLAC INC,2012,0001193125-12-081967,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2012,0001193125-12-081967,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2012,0001193125-12-081967,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2012,0001193125-12-081967,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K4977,AFLAC INC,2013,0000004977-13-000030,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2013,0000004977-13-000030,ceo_age,from proxy filed 2012-03-22 plus time elapsed
+K4977,AFLAC INC,2013,0000004977-13-000030,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2013,0000004977-13-000030,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2013,0000004977-13-000030,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2013,0000004977-13-000030,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K4977,AFLAC INC,2014,0000004977-14-000052,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2014,0000004977-14-000052,ceo_age,from proxy filed 2013-03-21 plus time elapsed
+K4977,AFLAC INC,2014,0000004977-14-000052,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2014,0000004977-14-000052,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2014,0000004977-14-000052,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2014,0000004977-14-000052,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K4977,AFLAC INC,2015,0000004977-15-000071,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2015,0000004977-15-000071,ceo_age,from proxy filed 2014-03-20 plus time elapsed
+K4977,AFLAC INC,2015,0000004977-15-000071,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2015,0000004977-15-000071,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2015,0000004977-15-000071,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2015,0000004977-15-000071,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K4977,AFLAC INC,2016,0000004977-16-000259,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2016,0000004977-16-000259,ceo_age,from proxy filed 2015-03-19 plus time elapsed
+K4977,AFLAC INC,2016,0000004977-16-000259,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2016,0000004977-16-000259,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2016,0000004977-16-000259,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2016,0000004977-16-000259,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K4977,AFLAC INC,2017,0000004977-17-000064,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2017,0000004977-17-000064,ceo_age,from proxy filed 2016-03-17 plus time elapsed
+K4977,AFLAC INC,2017,0000004977-17-000064,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2017,0000004977-17-000064,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2017,0000004977-17-000064,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2017,0000004977-17-000064,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K4977,AFLAC INC,2018,0000004977-18-000054,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2018,0000004977-18-000054,ceo_age,from proxy filed 2017-03-16 plus time elapsed
+K4977,AFLAC INC,2018,0000004977-18-000054,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2018,0000004977-18-000054,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2018,0000004977-18-000054,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2018,0000004977-18-000054,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K4977,AFLAC INC,2019,0000004977-19-000049,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2019,0000004977-19-000049,ceo_age,from proxy filed 2018-03-23 plus time elapsed
+K4977,AFLAC INC,2019,0000004977-19-000049,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2019,0000004977-19-000049,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2019,0000004977-19-000049,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2019,0000004977-19-000049,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K4977,AFLAC INC,2020,0000004977-20-000044,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2020,0000004977-20-000044,ceo_age,from proxy filed 2019-03-22 plus time elapsed
+K4977,AFLAC INC,2020,0000004977-20-000044,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2020,0000004977-20-000044,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2020,0000004977-20-000044,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2020,0000004977-20-000044,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K4977,AFLAC INC,2021,0000004977-21-000047,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2021,0000004977-21-000047,ceo_age,from proxy filed 2020-03-19 plus time elapsed
+K4977,AFLAC INC,2021,0000004977-21-000047,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2021,0000004977-21-000047,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2021,0000004977-21-000047,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2021,0000004977-21-000047,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K4977,AFLAC INC,2022,0000004977-22-000058,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2022,0000004977-22-000058,ceo_age,from proxy filed 2021-03-18 plus time elapsed
+K4977,AFLAC INC,2022,0000004977-22-000058,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2022,0000004977-22-000058,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2022,0000004977-22-000058,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2022,0000004977-22-000058,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K4977,AFLAC INC,2023,0000004977-23-000055,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2023,0000004977-23-000055,ceo_age,from proxy filed 2022-03-17 plus time elapsed
+K4977,AFLAC INC,2023,0000004977-23-000055,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2023,0000004977-23-000055,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2023,0000004977-23-000055,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2023,0000004977-23-000055,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K4977,AFLAC INC,2024,0000004977-24-000053,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2024,0000004977-24-000053,ceo_age,from proxy filed 2023-03-16 plus time elapsed
+K4977,AFLAC INC,2024,0000004977-24-000053,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2024,0000004977-24-000053,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2024,0000004977-24-000053,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2024,0000004977-24-000053,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K4977,AFLAC INC,2025,0000004977-25-000047,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2025,0000004977-25-000047,ceo_age,from proxy filed 2024-03-21 plus time elapsed
+K4977,AFLAC INC,2025,0000004977-25-000047,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2025,0000004977-25-000047,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2025,0000004977-25-000047,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2025,0000004977-25-000047,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K4977,AFLAC INC,2026,0001628280-26-011402,tenure_years,estimate: proxy 'CEO since' year (flagged; mid-year) (full_tenure_start.csv)
+K4977,AFLAC INC,2026,0001628280-26-011402,ceo_age,from proxy filed 2025-03-20 plus time elapsed
+K4977,AFLAC INC,2026,0001628280-26-011402,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K4977,AFLAC INC,2026,0001628280-26-011402,net_debt_to_ebitda,blank: financial firm
+K4977,AFLAC INC,2026,0001628280-26-011402,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K4977,AFLAC INC,2026,0001628280-26-011402,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K60086,LOEWS CORP,2012,0001193125-12-072891,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K60086,LOEWS CORP,2012,0001193125-12-072891,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2012,0001193125-12-072891,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2012,0001193125-12-072891,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K60086,LOEWS CORP,2012,0001193125-12-072891,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K60086,LOEWS CORP,2013,0001193125-13-070611,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K60086,LOEWS CORP,2013,0001193125-13-070611,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2013,0001193125-13-070611,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2013,0001193125-13-070611,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K60086,LOEWS CORP,2013,0001193125-13-070611,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K60086,LOEWS CORP,2014,0001193125-14-064964,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K60086,LOEWS CORP,2014,0001193125-14-064964,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2014,0001193125-14-064964,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2014,0001193125-14-064964,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K60086,LOEWS CORP,2015,0001193125-15-058679,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K60086,LOEWS CORP,2015,0001193125-15-058679,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2015,0001193125-15-058679,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2015,0001193125-15-058679,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K60086,LOEWS CORP,2015,0001193125-15-058679,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K60086,LOEWS CORP,2016,0001193125-16-470141,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K60086,LOEWS CORP,2016,0001193125-16-470141,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2016,0001193125-16-470141,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2016,0001193125-16-470141,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K60086,LOEWS CORP,2017,0001193125-17-046521,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K60086,LOEWS CORP,2017,0001193125-17-046521,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2017,0001193125-17-046521,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2017,0001193125-17-046521,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K60086,LOEWS CORP,2017,0001193125-17-046521,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K60086,LOEWS CORP,2018,0001193125-18-046681,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K60086,LOEWS CORP,2018,0001193125-18-046681,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2018,0001193125-18-046681,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2018,0001193125-18-046681,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K60086,LOEWS CORP,2018,0001193125-18-046681,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K60086,LOEWS CORP,2019,0001193125-19-037854,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K60086,LOEWS CORP,2019,0001193125-19-037854,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2019,0001193125-19-037854,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2019,0001193125-19-037854,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K60086,LOEWS CORP,2019,0001193125-19-037854,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K60086,LOEWS CORP,2020,0001193125-20-031657,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K60086,LOEWS CORP,2020,0001193125-20-031657,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2020,0001193125-20-031657,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2020,0001193125-20-031657,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K60086,LOEWS CORP,2020,0001193125-20-031657,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K60086,LOEWS CORP,2021,0001140361-21-003906,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K60086,LOEWS CORP,2021,0001140361-21-003906,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2021,0001140361-21-003906,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2021,0001140361-21-003906,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K60086,LOEWS CORP,2022,0000060086-22-000007,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K60086,LOEWS CORP,2022,0000060086-22-000007,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2022,0000060086-22-000007,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2022,0000060086-22-000007,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K60086,LOEWS CORP,2023,0000060086-23-000025,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K60086,LOEWS CORP,2023,0000060086-23-000025,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2023,0000060086-23-000025,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2023,0000060086-23-000025,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K60086,LOEWS CORP,2024,0000060086-24-000029,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K60086,LOEWS CORP,2024,0000060086-24-000029,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2024,0000060086-24-000029,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2024,0000060086-24-000029,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K60086,LOEWS CORP,2025,0000060086-25-000036,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2025,0000060086-25-000036,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2025,0000060086-25-000036,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K60086,LOEWS CORP,2026,0000060086-26-000008,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+K60086,LOEWS CORP,2026,0000060086-26-000008,net_debt_to_ebitda,blank: financial firm
+K60086,LOEWS CORP,2026,0000060086-26-000008,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K91419,J M SMUCKER Co,2012,0001193125-12-282260,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K91419,J M SMUCKER Co,2012,0001193125-12-282260,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K91419,J M SMUCKER Co,2013,0001193125-13-266625,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K91419,J M SMUCKER Co,2013,0001193125-13-266625,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K91419,J M SMUCKER Co,2014,0001193125-14-245437,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K91419,J M SMUCKER Co,2014,0001193125-14-245437,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K91419,J M SMUCKER Co,2015,0001193125-15-235197,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K91419,J M SMUCKER Co,2015,0001193125-15-235197,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K91419,J M SMUCKER Co,2016,0000091419-16-000007,net_debt_to_ebitda,non-current + current debt (one part missing)
+K91419,J M SMUCKER Co,2016,0000091419-16-000007,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K91419,J M SMUCKER Co,2017,0000091419-17-000005,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K91419,J M SMUCKER Co,2022,0000091419-22-000049,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K91419,J M SMUCKER Co,2023,0000091419-23-000072,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K91419,J M SMUCKER Co,2024,0000091419-24-000054,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K91419,J M SMUCKER Co,2025,0000091419-25-000056,net_debt_to_ebitda,blank: EBITDA missing or negative
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2019,0001628280-19-002095,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2019,0001628280-19-002095,net_debt_to_ebitda,non-current + current debt
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2019,0001628280-19-002095,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2019,0001628280-19-002095,say_on_pay_pct,blank: no say-on-pay result found (2 Item 5.07 8-Ks in 15 months)
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2020,0001628280-20-002098,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2020,0001628280-20-002098,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2021,0001628280-21-002557,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2021,0001628280-21-002557,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2022,0001628280-22-002997,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2022,0001628280-22-002997,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2023,0001628280-23-003675,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2023,0001628280-23-003675,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2024,0001628280-24-004774,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2024,0001628280-24-004774,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2025,0001628280-25-005100,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2025,0001628280-25-005100,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2026,0001628280-26-008067,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2026,0001628280-26-008067,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+K1067983,BERKSHIRE HATHAWAY INC,2022,0001564590-22-007322,ceo_age,reading 67.0 replaced by the term's median birth year: 91.0
+K1067983,BERKSHIRE HATHAWAY INC,2023,0000950170-23-004451,ceo_age,reading 82.0 replaced by the term's median birth year: 92.0
+K1067983,BERKSHIRE HATHAWAY INC,2024,0000950170-24-019719,ceo_age,reading 80.9 replaced by the term's median birth year: 93.0
+K1067983,BERKSHIRE HATHAWAY INC,2025,0000950170-25-025210,ceo_age,reading 80.9 replaced by the term's median birth year: 94.0
+K1141391,Mastercard Inc,2019,0001141391-19-000013,ceo_age,reading 81.0 replaced by the term's median birth year: 58.8
+K11544,BERKLEY W R CORP,2020,0000011544-20-000016,ceo_age,reading 46.8 replaced by the term's median birth year: 73.8
+K11544,BERKLEY W R CORP,2023,0000011544-23-000004,ceo_age,reading 49.8 replaced by the term's median birth year: 76.8
+K11544,BERKLEY W R CORP,2024,0000011544-24-000005,ceo_age,reading 50.8 replaced by the term's median birth year: 77.8
+K1174922,WYNN RESORTS LTD,2015,0001174922-15-000021,ceo_age,reading 85.0 replaced by the term's median birth year: 72.9
+K16732,CAMPBELL'S Co,2020,0000016732-20-000111,ceo_age,reading 74.0 replaced by the term's median birth year: 51.9
+K16732,CAMPBELL'S Co,2021,0000016732-21-000103,ceo_age,reading 75.0 replaced by the term's median birth year: 52.9
+K313927,CHURCH & DWIGHT CO INC /DE/,2018,0001564590-18-002984,ceo_age,reading 84.0 replaced by the term's median birth year: 60.9
+K313927,CHURCH & DWIGHT CO INC /DE/,2019,0001564590-19-003587,ceo_age,reading 86.0 replaced by the term's median birth year: 61.9
+K313927,CHURCH & DWIGHT CO INC /DE/,2021,0001564590-21-006669,ceo_age,reading 88.0 replaced by the term's median birth year: 63.9
+K313927,CHURCH & DWIGHT CO INC /DE/,2022,0001564590-22-005528,ceo_age,reading 88.0 replaced by the term's median birth year: 64.9
+K4447,HESS CORP,2020,0001564590-20-005545,ceo_age,reading 50.0 replaced by the term's median birth year: 65.0
+K4447,HESS CORP,2021,0001628280-21-003531,ceo_age,reading 50.0 replaced by the term's median birth year: 66.0
+K4447,HESS CORP,2022,0001628280-22-004524,ceo_age,reading 50.0 replaced by the term's median birth year: 67.0
+K4447,HESS CORP,2023,0001628280-23-005059,ceo_age,reading 30.0 replaced by the term's median birth year: 68.0
+K4447,HESS CORP,2024,0001628280-24-006845,ceo_age,reading 30.0 replaced by the term's median birth year: 69.0
+K4447,HESS CORP,2025,0001628280-25-008716,ceo_age,reading 30.0 replaced by the term's median birth year: 70.0
+K4977,AFLAC INC,2016,0000004977-16-000259,ceo_age,reading 39.9 replaced by the term's median birth year: 63.9
+K4977,AFLAC INC,2017,0000004977-17-000064,ceo_age,reading 40.9 replaced by the term's median birth year: 64.9
+K4977,AFLAC INC,2019,0000004977-19-000049,ceo_age,reading 59.9 replaced by the term's median birth year: 66.9
+K60086,LOEWS CORP,2022,0000060086-22-000007,ceo_age,reading 69.0 replaced by the term's median birth year: 72.0
+K60086,LOEWS CORP,2023,0000060086-23-000025,ceo_age,reading 40.0 replaced by the term's median birth year: 73.0
+K60086,LOEWS CORP,2024,0000060086-24-000029,ceo_age,reading 41.0 replaced by the term's median birth year: 74.0
+K91419,J M SMUCKER Co,2015,0001193125-15-235197,ceo_age,reading 70.0 replaced by the term's median birth year: 45.0
+K91419,J M SMUCKER Co,2023,0000091419-23-000072,ceo_age,reading 53.0 replaced by the term's median birth year: 75.0
+K91419,J M SMUCKER Co,2024,0000091419-24-000054,ceo_age,reading 54.0 replaced by the term's median birth year: 76.0
+K91419,J M SMUCKER Co,2025,0000091419-25-000056,ceo_age,reading 55.0 replaced by the term's median birth year: 77.0
+K91419,J M SMUCKER Co,2026,0000091419-26-000050,ceo_age,reading 56.0 replaced by the term's median birth year: 78.0

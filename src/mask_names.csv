@@ -1,0 +1,168 @@
+company_id,alias,kind
+C0001,The Walt Disney Company,company
+C0001,Walt Disney,company
+C0001,Disney,company
+C0001,TWDC,company
+C0001,DIS,ticker
+C0001,Pixar,brand
+C0001,Marvel,brand
+C0001,Lucasfilm,brand
+C0001,ESPN,brand
+C0001,Hulu,brand
+C0001,ABC,brand
+C0001,Twenty-First Century Fox,brand
+C0001,21st Century Fox,brand
+C0001,21CF,brand
+C0001,Fox,brand
+C0002,Starbucks Corporation,company
+C0002,Starbucks,company
+C0002,SBUX,ticker
+C0002,Teavana,brand
+C0002,Frappuccino,brand
+C0002,Seattle's Best,brand
+C0003,Celgene Corporation,company
+C0003,Celgene,company
+C0003,CELG,ticker
+C0003,Revlimid,brand
+C0003,Otezla,brand
+C0003,Pomalyst,brand
+C0003,Abraxane,brand
+C0003,Bristol-Myers Squibb,brand
+C0004,"Twitter, Inc.",company
+C0004,Twitter,company
+C0004,TWTR,ticker
+C0004,Tweets,brand
+C0004,Tweet,brand
+C0004,Periscope,brand
+C0004,Vine,brand
+C0004,MoPub,brand
+C0005,"Gap Inc.",company
+C0005,Gap Inc,company
+C0005,The Gap,company
+C0005,GPS,ticker
+C0005,Old Navy,brand
+C0005,Banana Republic,brand
+C0005,Athleta,brand
+C0005,Intermix,brand
+C0005,Hill City,brand
+C0005,Gap,brand
+C0006,"Walgreens Boots Alliance, Inc.",company
+C0006,Walgreens Boots Alliance,company
+C0006,Walgreen Co.,company
+C0006,Walgreens,company
+C0006,Walgreen,company
+C0006,WBA,ticker
+C0006,WAG,ticker
+C0006,Alliance Boots,brand
+C0006,Boots,brand
+C0006,Duane Reade,brand
+C0006,VillageMD,brand
+C0006,Shields,brand
+C0006,CareCentrix,brand
+C0006,AmerisourceBergen,brand
+C0006,Cencora,brand
+C0007,CSX Corporation,company
+C0007,CSX Transportation,company
+C0007,CSXT,company
+C0007,CSX,company
+C0008,"United Airlines Holdings, Inc.",company
+C0008,"United Continental Holdings, Inc.",company
+C0008,United Continental,company
+C0008,United Airlines,company
+C0008,UAL,ticker
+C0008,United,company
+C0008,Continental,brand
+C0008,MileagePlus,brand
+C0009,DXC Technology Company,company
+C0009,DXC Technology,company
+C0009,Computer Sciences Corporation,company
+C0009,Computer Sciences,company
+C0009,CSC,company
+C0009,DXC,company
+C0009,Hewlett Packard Enterprise,brand
+C0009,HPE,brand
+C0009,CSRA,brand
+C0010,"Baker Hughes Incorporated",company
+C0010,Baker Hughes,company
+C0010,BHI,ticker
+C0010,Halliburton,brand
+C0011,"Baker Hughes, a GE company",company
+C0011,Baker Hughes Company,company
+C0011,Baker Hughes,company
+C0011,BHGE,ticker
+C0011,BKR,ticker
+C0011,General Electric,brand
+C0011,GE,brand
+C0012,"Apollo Global Management, Inc.",company
+C0012,Apollo Global Management,company
+C0012,Apollo,company
+C0012,APO,ticker
+C0012,Athene,brand
+C0013,"Cadence Design Systems, Inc.",company
+C0013,Cadence Design Systems,company
+C0013,Cadence,company
+C0013,CDNS,ticker
+C0014,KLA Corporation,company
+C0014,KLA-Tencor Corporation,company
+C0014,KLA-Tencor,company
+C0014,KLA,company
+C0014,KLAC,ticker
+C0014,Orbotech,brand
+C0015,"Lamb Weston Holdings, Inc.",company
+C0015,Lamb Weston,company
+C0015,LW,ticker
+C0015,Conagra,brand
+C0015,ConAgra,brand
+C0016,Otis Worldwide Corporation,company
+C0016,Otis Worldwide,company
+C0016,Otis,company
+C0016,OTIS,ticker
+C0016,United Technologies,brand
+C0016,UTC,brand
+C0016,Carrier,brand
+C0016,Raytheon,brand
+C0017,PPL Corporation,company
+C0017,PPL Electric Utilities,company
+C0017,PPL Electric,company
+C0017,PPL,company
+C0017,LG&E,brand
+C0017,Louisville Gas and Electric,brand
+C0017,Kentucky Utilities,brand
+C0017,Western Power Distribution,brand
+C0017,WPD,brand
+C0017,Narragansett,brand
+C0017,Rhode Island Energy,brand
+C0017,Talen,brand
+C0018,Public Storage,company
+C0018,PSA,ticker
+C0018,PS Business Parks,brand
+C0018,PSB,brand
+C0018,Shurgard,brand
+C0019,SanDisk Corporation,company
+C0019,SanDisk,company
+C0019,SNDK,ticker
+C0019,Western Digital,brand
+C0020,Sandisk Corporation,company
+C0020,Sandisk,company
+C0020,SanDisk,company
+C0020,SNDK,ticker
+C0020,Western Digital,brand
+C0021,Target Corporation,company
+C0021,Target,company
+C0021,TGT,ticker
+C0021,Shipt,brand
+C0021,Target Circle,brand
+C0021,REDcard,brand
+C0022,"Take-Two Interactive Software, Inc.",company
+C0022,Take-Two Interactive,company
+C0022,Take-Two,company
+C0022,TTWO,ticker
+C0022,Rockstar Games,brand
+C0022,Rockstar,brand
+C0022,2K,brand
+C0022,Grand Theft Auto,brand
+C0022,GTA,brand
+C0022,Red Dead,brand
+C0022,Zynga,brand
+C0022,Gearbox,brand
+C0022,Borderlands,brand

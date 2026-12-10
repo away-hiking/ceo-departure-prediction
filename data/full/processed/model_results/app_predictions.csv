@@ -1,0 +1,14 @@
+company_id,company,year,tenk_date,ceo,p_baseline,p_ai,note
+C0001,Disney,2026,2026-11-17,DAMARO,0.15399065913726742,0.1212099635440196,model retrained on labeled years 2012-2025 after the test evaluation
+C0002,Starbucks,2026,2026-11-12,NICCOL,0.20478671289878814,0.1833939812471423,model retrained on labeled years 2012-2025 after the test evaluation
+C0007,CSX,2026,2026-02-12,ANGEL,0.1359893637580274,0.10010071438423815,model retrained on labeled years 2012-2025 after the test evaluation
+C0008,United Airlines,2026,2026-02-12,KIRBY,0.1657792804699618,0.13724528996842375,model retrained on labeled years 2012-2025 after the test evaluation
+C0011,Baker Hughes Co,2026,2026-02-05,SIMONELLI,0.12120010892515598,0.12138265654377789,model retrained on labeled years 2012-2025 after the test evaluation
+C0012,Apollo,2026,2026-02-25,ROWAN,0.08236362979896948,0.08923751166083765,model retrained on labeled years 2012-2025 after the test evaluation
+C0013,Cadence,2026,2026-02-19,DEVGAN,0.10441571111722146,0.11451259666374636,model retrained on labeled years 2012-2025 after the test evaluation
+C0014,KLA,2026,2026-08-06,WALLACE,0.21749450344892088,0.1718720057782029,model retrained on labeled years 2012-2025 after the test evaluation
+C0017,PPL,2026,2026-02-20,SORGI,0.12324934416137254,0.1159219399258448,model retrained on labeled years 2012-2025 after the test evaluation
+C0020,SanDisk (new),2026,2026-08-17,GOECKELER,0.08508162873118273,0.09613171853374018,model retrained on labeled years 2012-2025 after the test evaluation
+C0021,Target,2026,2026-03-11,FIDDELKE,0.10403709026084695,0.15092867512667832,model retrained on labeled years 2012-2025 after the test evaluation
+C0022,Take-Two,2026,2026-05-22,ZELNICK,0.2166089699749573,0.19103073638201157,model retrained on labeled years 2012-2025 after the test evaluation
+C0016,Otis,2026,2026-02-05,MARKS,,,departure already announced; no prediction shown

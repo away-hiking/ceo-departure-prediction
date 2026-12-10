@@ -1,0 +1,21 @@
+n,group,ticker,ciks,names,first_start,last_end,tenks_in_index,expected,match_status,verdict,note
+1,code,CNC,1071739,CENTENE CORP,2016-03-30,,10,10.7,agree: wiki + sec,correct,
+2,code,CVNA,1690820,CARVANA CO.,2025-12-22,,1,0.9,agree: wiki + sec,correct,
+3,code,KEYS,1601046,"Keysight Technologies, Inc.",2018-11-06,,8,8.1,agree: wiki + sec,correct,
+4,code,TMO,97745,THERMO FISHER SCIENTIFIC INC.,1997-01-02,,15,14.9,agree: wiki + sec,correct,
+5,code,GT,42582,GOODYEAR TIRE & RUBBER CO /OH/,1996-01-02,2019-02-27,8,7.2,agree: sec + name,correct,
+6,hand-listed,BBBY,886158,"20230930-DK-Butterfly-1, Inc.",1999-10-01,2017-07-26,6,5.6,several name matches,correct,legacy bankrupt entity = BBBY while in index (2012-17 10-Ks)
+7,hand-listed,PRGO,820096;1585364,PERRIGO CO; PERRIGO Co plc,2011-12-19,2021-09-20,10,9.7,agree: sec + name,correct,"legacy 2012-13, plc 2014+ (2016 10-KT)"
+8,hand-listed,MYL,69499;1623613,MYLAN INC.; Mylan II B.V.,2004-04-23,2020-11-17,9,8.9,none,correct,"Mylan Inc 2012-15, Mylan N.V. 2016-20"
+9,hand-listed,XOM,34088,EXXON MOBIL CORP,1996-01-02,,15,14.9,agree: wiki + sec,correct,correct for 2012-Feb 2026 10-Ks; new parent ExxonMobil Holdings 2115436 from 2026-07-01 missing (item 6)
+10,hand-listed,ARNC,4281,Howmet Aerospace Inc.,1996-01-02,2020-04-06,9,8.3,several name matches,correct,"ARNC before Apr 2020 rename; HWM separate spell, same ID"
+11,hand-listed,XRX,108772;1770450,XEROX CORP; Xerox Holdings Corp,1996-01-02,2021-03-22,12,9.2,agree: sec + name,correct,same combined 10-K under both IDs 2020-21: count 12 is really 10
+12,hand-listed,CTL,18926,"Lumen Technologies, Inc.",1999-03-25,2020-09-18,9,8.7,none,correct,
+13,hand-listed,ACN,1467373,Accenture plc,2011-07-06,,15,14.9,agree: wiki + sec,correct,
+14,hand-listed,PEAK,765880,"HEALTHPEAK PROPERTIES, INC.",2019-11-05,2024-03-04,5,4.3,none,correct,
+15,hand-listed,ICE,1174746;1571949,"Intercontinental Exchange Holdings, Inc.; Intercontinental Exchange, Inc.",2007-09-26,,15,14.9,agree: wiki + sec,correct,"legacy 2012-13, current 2014+"
+16,hand-listed,HNZ,46640,Kraft Heinz Foods Co,1996-01-02,2013-06-07,1,1.4,none,correct,
+17,hand-listed,BK,1390777,Bank of New York Mellon Corp,1996-01-02,2026-05-21,15,14.4,none,correct,"renamed BNY May 2026, same ID"
+18,hand-listed,GHC,104889,Graham Holdings Co,2007-12-31,2014-09-22,3,2.7,agree: sec + name,correct,
+19,hand-listed,CCEP,1491675,"COCA-COLA EUROPEAN PARTNERS US, LLC",2016-01-04,2016-05-31,1,0.4,single: sec ticker only,correct,ID is Coca-Cola Enterprises; index list also has CCE for same ID and months (duplicate)
+20,hand-listed,LB,701985,"Bath & Body Works, Inc.",1996-01-02,2021-08-03,10,9.6,single: sec ticker only,correct,"L Brands renamed Bath & Body Works Aug 2021, same ID"

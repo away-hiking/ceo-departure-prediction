@@ -1,0 +1,186 @@
+company_id,year,surname,source,age,votes,context
+K1011006,2012,Thompson,10-K,54,1,"anuary 9, 2012: (1) appointed Mr. Scott Thompson, 54, to serve as Chief Executive Officer an"
+K1011006,2013,Mayer,8-K 2012-07-19,37,1," Inc. (the “Company”) appointed Marissa Mayer, 37, to serve as Chief Executive Officer an"
+K1011006,2014,Mayer,proxy 2013-04-30,37,2,"r Daniel S. Loeb 51 Director Marissa A. Mayer 37 Chief Executive Officer, President and "
+K1011006,2015,Mayer,proxy 2014-04-30,38,2,"r Max R. Levchin 38 Director Marissa A. Mayer 38 Chief Executive Officer, President, and"
+K1011006,2016,Mayer,proxy 2015-04-29,39,2,"r Max R. Levchin 39 Director Marissa A. Mayer 39 Chief Executive Officer, President, and"
+K1011006,2017,Mayer,proxy 2016-05-23,40,2," Richard S. Hill 64 Director Marissa A. Mayer 40 Chief Executive Officer, President, and"
+K1037038,2012,Lauren,10-K,72,3,"cipal recent business experience: Ralph Lauren Age 72 Mr. Lauren has been Chairman, Chief Exe"
+K1037038,2013,Lauren,10-K,73,3,"cipal recent business experience: Ralph Lauren Age 73 Mr. Lauren has been Chairman, Chief Exe"
+K1037038,2014,Lauren,10-K,74,3,"cipal recent business experience: Ralph Lauren Age 74 Mr. Lauren has been our Chairman, Chief"
+K1037038,2015,Lauren,10-K,75,3,cipal recent business experience: Ralph Lauren Age 75 Mr. Lauren has been our Chairman of the
+K1037038,2016,Larsson,10-K,41,3,a into a global lifestyle brand. Stefan Larsson Age 41 Mr. Larsson has been our President and 
+K1037038,2017,Louvet,8-K 2017-05-17,52,1,"e Officer (the “Louvet Agreement”). Mr. Louvet, age 52, is joining the Company after having se"
+K1037038,2018,Louvet,10-K,53,3,ssors since their organization. Patrice Louvet Age 53 Mr. Louvet has served as our President 
+K1037038,2019,Louvet,10-K,54,3,ssors since their organization. Patrice Louvet Age 54 Mr. Louvet has served as our President 
+K1037038,2020,Louvet,10-K,55,3,ssors since their organization. Patrice Louvet Age 55 Mr. Louvet has served as our President 
+K1037038,2021,Louvet,10-K,56,3,ssors since their organization. Patrice Louvet Age 56 Mr. Louvet has served as our President 
+K1037038,2022,Louvet,10-K,57,3,ssors since their organization. Patrice Louvet Age 57 Mr. Louvet has served as our President 
+K1037038,2023,Louvet,10-K,58,3,ssors since their organization. Patrice Louvet Age 58 Mr. Louvet has served as our President 
+K1037038,2024,Louvet,10-K,59,3,ssors since their organization. Patrice Louvet Age 59 Mr. Louvet has served as our President 
+K1037038,2025,Louvet,10-K,60,3,ssors since their organization. Patrice Louvet Age 60 Mr. Louvet has served as our President 
+K1037038,2026,Louvet,10-K,61,3,rs since their organization. 21 Patrice Louvet Age 61 Mr. Louvet has served as our President 
+K1067983,2012,Buffett,10-K,81,1,osition with Registrant Since Warren E. Buffett 81 Chairman of the Board 1970 Marc D. Hamb
+K1067983,2013,Buffett,10-K,82,1,osition with Registrant Since Warren E. Buffett 82 Chairman of the Board 1970 Marc D. Hamb
+K1067983,2014,Buffett,10-K,83,1,osition with Registrant Since Warren E. Buffett 83 Chairman of the Board 1970 Charles T. M
+K1067983,2015,Buffett,10-K,84,1,osition with Registrant Since Warren E. Buffett 84 Chairman of the Board 1970 Charles T. M
+K1067983,2016,Buffett,10-K,85,1,osition with Registrant Since Warren E. Buffett 85 Chairman of the Board 1970 Charles T. M
+K1067983,2017,Buffett,10-K,86,1,osition with Registrant Since Warren E. Buffett 86 Chairman of the Board 1970 Charles T. M
+K1067983,2018,Buffett,10-K,87,1,osition with Registrant Since Warren E. Buffett 87 Chairman and Chief Executive Officer 19
+K1067983,2019,Buffett,10-K,88,1,osition with Registrant Since Warren E. Buffett 88 Chairman and Chief Executive Officer 19
+K1067983,2020,Buffett,10-K,89,1,osition with Registrant Since Warren E. Buffett 89 Chairman and Chief Executive Officer 19
+K1067983,2021,Buffett,proxy 2020-03-13,89,1,"ection as directors follows: WARREN E . BUFFETT , age 89, has been a director and the controllin"
+K1067983,2022,Buffett,proxy 2021-03-15,66,1," of The Kraft Heinz Company. HOWARD G . BUFFETT , age 66, has been a director of the Corporation"
+K1067983,2023,Buffett,proxy 2022-03-11,81,1," (4) 0.1 Class B 2,450 * 0.1 * Susan A. Buffett Class A 81 (5) * Class B 3,092,162 (5) 0.2 0.1 0.1"
+K1067983,2024,Buffett,proxy 2023-03-17,80,1," 0.1 Class B 2,450 (4) * 0.1 * Susan A. Buffett Class A 80 (5) * Class B 4,378,644 (5) 0.3 0.1 0.2"
+K1067983,2025,Buffett,proxy 2024-03-15,80,1," (4) 0.1 Class B 2,450 * 0.1 * Susan A. Buffett Class A 80 (5) * Class B 4,885,245 (5) 0.4 0.1 0.2"
+K1067983,2026,Abel,10-K,63,1,Chief Executive Officer 1970 Gregory E. Abel 63 Vice Chairman – Non-Insurance Operation
+K1141391,2012,Banga,proxy 2011-04-29,51,1,"ce May 2006 9 Table of Contents Ajay S. Banga, age 51 Mr. Banga is President and Chief Execut"
+K1141391,2013,Banga,proxy 2012-04-24,52,2,y Occupation Committee Memberships Ajay Banga 52 2010 President and Chief Executive Offi
+K1141391,2014,Banga,proxy 2013-04-25,53,2,"President, PSI UK Ltd. A, NCG (CH) Ajay Banga 53 2010 President and Chief Executive Offi"
+K1141391,2015,Banga,proxy 2014-04-17,54,2,"tive Chairman, Centrica PLC ¶ ,NCG Ajay Banga 54 2010 President and Chief Executive Offi"
+K1141391,2016,Banga,proxy 2015-04-28,55,1,"e Chairman, Centrica PLC ü ² , NCG Ajay Banga 55 2010 President and Chief Executive Offi"
+K1141391,2017,Banga,proxy 2016-04-29,56,1,"e Chairman, Centrica PLC ü ² , NCG Ajay Banga 56 2010 President and Chief Executive Offi"
+K1141391,2018,Banga,proxy 2016-04-29,56,1,"e Chairman, Centrica PLC ü ² , NCG Ajay Banga 56 2010 President and Chief Executive Offi"
+K1141391,2019,Banga,8-K 2013-02-28,75,1,eved Name Threshold Target Maximum Ajay Banga 75 % 150 % 375 % Martina Hund-Mejean 50 % 
+K1141391,2020,Banga,proxy 2019-04-29,59,1,"d Co-Founder, QiO Technologies ● ● Ajay Banga 59 2010 President and Chief Executive Offi"
+K1141391,2021,Miebach,8-K 2020-12-07,53,1,"of Mastercard (the “Board”) and Michael Miebach, age 53, the President and CEO-elect, will beco"
+K1141391,2022,Miebach,proxy 2021-04-29,53,1,"an and CEO, Monex Group, Inc. ● Michael Miebach 53 2021 President & CEO Youngme Moon 57 20"
+K1141391,2023,Miebach,proxy 2022-04-29,54,1,"an and CEO, Monex Group, Inc. ● Michael Miebach 54 2021 President and CEO Youngme Moon 58 "
+K1141391,2024,Miebach,proxy 2023-04-28,55,1,"an and CEO, Monex Group, Inc. ● Michael Miebach 55 2021 President and CEO Youngme Moon 59 "
+K1141391,2025,Miebach,proxy 2024-04-26,56,1,"former CEO, Monex Group, Inc. ● Michael Miebach 56 2021 President and CEO Youngme Moon 60 "
+K1141391,2026,Miebach,proxy 2025-04-28,57,1,"former CEO, Monex Group, Inc. ● Michael Miebach 57 2021 President and CEO, Mastercard Youn"
+K11544,2020,Berkley,proxy 2019-04-26,46,1,"ominees Standing for Election W. Robert Berkley, Jr. 46 2001 President and Chief Executive Offi"
+K11544,2021,Berkley,proxy 2020-04-27,74,1,rectors Continuing in Office William R. Berkley 74 1967 Executive Chairman of the Board of
+K11544,2022,Berkley,proxy 2021-04-27,75,1,minees Standing for Election William R. Berkley 75 1967 Executive Chairman of the Board of
+K11544,2023,Berkley,proxy 2022-04-29,49,1,"ominees Standing for Election W. Robert Berkley, Jr. 49 2001 President and Chief Executive Offi"
+K11544,2024,Berkley,proxy 2023-04-28,50,1,"ominees Standing for Election W. Robert Berkley, Jr. 50 2001 President and Chief Executive Offi"
+K11544,2025,Berkley,proxy 2024-04-26,78,1,minees Standing for Election William R. Berkley 78 1967 Executive Chairman of the Board of
+K11544,2026,Berkley,proxy 2025-04-25,79,1,rectors Continuing in Office William R. Berkley 79 1967 Executive Chairman of the Board of
+K1174922,2012,Wynn,proxy 2011-04-07,69,2,"g of Stockholders) Stephen A. Wynn. Mr. Wynn, 69, has served as Chairman of the Board an"
+K1174922,2013,Wynn,proxy 2012-09-20,70,3,"ons of the Company. Elaine P. Wynn. Ms. Wynn, 70, has served as a Director of the Compan"
+K1174922,2014,Wynn,proxy 2013-03-26,71,2," and monitor risk. Stephen A. Wynn. Mr. Wynn, 71, has served as Chairman and Chief Execu"
+K1174922,2015,Wynn,10-K,85,1,"he Company that own equity interests in Wynn Macau SA, and 85 Table of Contents WYNN RESORTS, LIMITED"
+K1174922,2016,Wynn,proxy 2014-03-31,72,2,"strong leadership. Stephen A. Wynn. Mr. Wynn, 72, has served as Chairman and Chief Execu"
+K1174922,2017,Wynn,proxy 2016-03-04,74,2,"strong leadership. Stephen A. Wynn. Mr. Wynn, 74, has served as Chairman and Chief Execu"
+K1174922,2018,Maddox,proxy 2017-03-10,41,1, Board and Chief Executive Officer Matt Maddox 41 President Kim Sinatra 56 Executive Vice
+K1174922,2019,Maddox,proxy 2018-04-18,42,1, are as follows: NAME AGE POSITION Matt Maddox 42 Chief Executive Officer and President K
+K1174922,2020,Maddox,proxy 2019-03-27,43,1," are as follows: NAME AGE POSITION Matt Maddox 43 Director, Chief Executive Officer and P"
+K1174922,2021,Maddox,proxy 2020-04-29,44,1," are as follows: NAME AGE POSITION Matt Maddox 44 Director, Chief Executive Officer and P"
+K1174922,2022,Billings,proxy 2021-03-25,48,1,or and Chief Executive Officer Craig S. Billings 48 President and Chief Financial Officer E
+K1174922,2023,Billings,proxy 2022-03-24,49,1,"1, 2022 are: NAME AGE POSITION Craig S. Billings 49 Director and Chief Executive Officer El"
+K1174922,2024,Billings,proxy 2023-03-22,50,1,", 2023, are: NAME AGE POSITION Craig S. Billings 50 Director and Chief Executive Officer Ju"
+K1174922,2025,Billings,proxy 2024-03-20,51,1,", 2024, are: NAME AGE POSITION Craig S. Billings 51 Director and Chief Executive Officer Ju"
+K1174922,2026,Billings,proxy 2025-03-19,52,1,", 2025, are: NAME AGE POSITION Craig S. Billings 52 Director and Chief Executive Officer Ju"
+K1308161,2012,Murdoch,proxy 2011-09-02,80,1,Age Position with the Company K. Rupert Murdoch (1) 80 Chairman and Chief Executive Officer Ch
+K1308161,2013,Murdoch,proxy 2013-04-30,82,1,stribution. Name Age Position K. Rupert Murdoch 82 Executive Chairman Robert J. Thomson 52
+K1308161,2014,Murdoch,proxy 2013-08-30,82,1,Age Position with the Company K. Rupert Murdoch (1) 82 Chairman and Chief Executive Officer Ch
+K1308161,2015,Murdoch,proxy 2014-09-29,83,1,Age Position with the Company K. Rupert Murdoch (1) 83 Chairman and Chief Executive Officer Ch
+K1308161,2016,Murdoch,proxy 2014-09-29,83,1,Age Position with the Company K. Rupert Murdoch (1) 83 Chairman and Chief Executive Officer Ch
+K1308161,2017,Murdoch,proxy 2016-09-23,45,3,ch (1) 85 Executive Chairman Lachlan K. Murdoch (1) 45 Executive Chairman James R. Murdoch (1)
+K1308161,2018,Murdoch,proxy 2017-09-28,46,3,ch (1) 86 Executive Chairman Lachlan K. Murdoch (1) 46 Executive Chairman James R. Murdoch (1)
+K1326801,2014,Zuckerberg,later proxy 2015-04-24,30,1,"ch 31, 2015 : Name Age Position(s) Mark Zuckerberg 30 Chairman and Chief Executive Officer Sh"
+K1326801,2015,Zuckerberg,later proxy 2015-04-24,30,1,"ch 31, 2015 : Name Age Position(s) Mark Zuckerberg 30 Chairman and Chief Executive Officer Sh"
+K1326801,2016,Zuckerberg,proxy 2015-04-24,30,1,"ch 31, 2015 : Name Age Position(s) Mark Zuckerberg 30 Chairman and Chief Executive Officer Sh"
+K1326801,2017,Zuckerberg,proxy 2016-06-02,31,1,"ch 31, 2016 : Name Age Position(s) Mark Zuckerberg 31 Chairman and Chief Executive Officer Sh"
+K1326801,2018,Zuckerberg,proxy 2017-04-14,32,1,"ch 31, 2017 : Name Age Position(s) Mark Zuckerberg 32 Chairman and Chief Executive Officer Sh"
+K1326801,2019,Zuckerberg,proxy 2018-04-13,33,1,"ch 31, 2018 : Name Age Position(s) Mark Zuckerberg 33 Chairman and Chief Executive Officer Sh"
+K1326801,2020,Zuckerberg,proxy 2019-04-12,34,1,"ril 12, 2019: Name Age Position(s) Mark Zuckerberg 34 Chairman and Chief Executive Officer Sh"
+K1326801,2021,Zuckerberg,proxy 2020-04-10,35,1,"il 10, 2020 : Name Age Position(s) Mark Zuckerberg 35 Chairman and Chief Executive Officer Sh"
+K1326801,2022,Zuckerberg,proxy 2021-04-09,36,1,"s or executive officers. DIRECTORS Mark Zuckerberg - Chairman and Chief Executive Officer Director Since : 2004 Age : 36 Experience: Facebook, Inc. Founder & Ch"
+K1326801,2023,Zuckerberg,proxy 2022-04-08,37,1,"cutive officers. DIRECTOR NOMINEES Mark Zuckerberg - Founder, Chairman, and Chief Executive Officer Director Since : 2004 Age : 37 Experience: Meta Platforms, Inc. Founde"
+K1326801,2024,Zuckerberg,proxy 2023-04-14,38,1,"es are more fully described below. Mark Zuckerberg - Founder, Board Chair, and Chief Executive Officer Director Since : 2004 Age : 38 Meta Committees: None Key Qualification"
+K1326801,2025,Zuckerberg,proxy 2024-04-19,39,1,"es are more fully described below. Mark Zuckerberg - Founder, Chairman, and Chief Executive Officer Director Since : 2004 Age : 39 Meta Committees: None Key Qualification"
+K1326801,2026,Zuckerberg,proxy 2025-04-17,40,1,"es are more fully described below. Mark Zuckerberg - Founder, Chairman, and Chief Executive Officer Director Since : 2004 Age : 40 Meta Committees: None Key Qualification"
+K16732,2012,Morrison,10-K,58,1,ublic Affairs Officer 60 1998 Denise M. Morrison President and Chief Executive Officer 58 2003 Robert W. Morrissey Senior Vice Pr
+K16732,2013,Morrison,10-K,59,1,Senior Vice President 51 2013 Denise M. Morrison President and Chief Executive Officer 59 2003 Robert W. Morrissey Senior Vice Pr
+K16732,2014,Morrison,10-K,60,1,Senior Vice President 52 2013 Denise M. Morrison President and Chief Executive Officer 60 2003 Robert W. Morrissey Senior Vice Pr
+K16732,2015,Morrison,10-K,61,1,Senior Vice President 53 2013 Denise M. Morrison President and Chief Executive Officer 61 2003 Robert W. Morrissey Senior Vice Pr
+K16732,2016,Morrison,proxy 2015-10-09,61,1,obal Baby Care business unit. Denise M. Morrison Director Since: 2010 Age: 61 Denise M. Morrison has served as Presid
+K16732,2017,Morrison,proxy 2015-10-09,61,1,obal Baby Care business unit. Denise M. Morrison Director Since: 2010 Age: 61 Denise M. Morrison has served as Presid
+K16732,2018,McLoughlin,8-K 2018-05-18,61,2,"18, 2018. (c) On May 17, 2018, Keith R. McLoughlin, 61, a current member of the Board, was ele"
+K16732,2019,Clouse,8-K 2018-12-21,50,2,"ber 20, 2018, the Board elected Mark A. Clouse, age 50, as the Company’s President and Chief E"
+K16732,2020,Clouse,proxy 2019-10-04,73,1,"019 Annual Incentive Target ($) Mark A. Clouse 73 %* $ 732,603 * Keith R. McLoughlin NA N"
+K16732,2021,Clouse,proxy 2019-10-04,73,1,"019 Annual Incentive Target ($) Mark A. Clouse 73 %* $ 732,603 * Keith R. McLoughlin NA N"
+K16732,2022,Clouse,8-K 2018-12-21,50,2,"ber 20, 2018, the Board elected Mark A. Clouse, age 50, as the Company’s President and Chief E"
+K16732,2023,Clouse,8-K 2018-12-21,50,2,"ber 20, 2018, the Board elected Mark A. Clouse, age 50, as the Company’s President and Chief E"
+K16732,2024,Clouse,proxy 2023-10-17,55,1,"e Financial Expert) 59 2017 (C) Mark A. Clouse 55 2019 Bennett Dorrance, Jr. 52 2022 Mari"
+K16732,2025,Beekhuizen,8-K 2024-12-03,48,1,"e Company (the ""Board"") elected Mick J. Beekhuizen, age 48, as the Company’s President and Chief E"
+K313927,2016,Farrell,proxy 2015-03-23,58,1,"eneral Counsel and Secretary Matthew T. Farrell 58 Executive Vice President, Chief Operati"
+K313927,2017,Farrell,proxy 2016-03-23,59,2, and Chief Financial Officer Matthew T. Farrell 59 President and Chief Executive Officer S
+K313927,2018,Farrell,10-K,84,1,. By: /s/ Matthew T. Farrell MATTHEW T. FARRELL PRESIDENT AND CHIEF EXECUTIVE OFFICER 84 Pursuant to the requirements of the Sec
+K313927,2019,Farrell,10-K,86,1,. By: /s/ Matthew T. Farrell MATTHEW T. FARRELL PRESIDENT AND CHIEF EXECUTIVE OFFICER 86 Pursuant to the requirements of the Sec
+K313927,2020,Farrell,proxy 2019-03-22,62,2, and Chief Financial Officer Matthew T. Farrell 62 President and Chief Executive Officer S
+K313927,2021,Farrell,10-K,88,1,. By: /s/ Matthew T. Farrell MATTHEW T. FARRELL PRESIDENT AND CHIEF EXECUTIVE OFFICER 88 Pursuant to the requirements of the Sec
+K313927,2022,Farrell,10-K,88,1,. By: /s/ Matthew T. Farrell MATTHEW T. FARRELL PRESIDENT AND CHIEF EXECUTIVE OFFICER 88 Pursuant to the requirements of the Sec
+K313927,2023,Farrell,proxy 2022-03-18,65,2, and Chief Financial Officer Matthew T. Farrell 65 President and Chief Executive Officer R
+K313927,2024,Farrell,proxy 2023-03-17,66,2, Head of Business Operations Matthew T. Farrell 66 President and Chief Executive Officer R
+K313927,2025,Farrell,proxy 2024-03-22,67,2, Head of Business Operations Matthew T. Farrell 67 President and Chief Executive Officer R
+K313927,2026,Dierker,proxy 2025-03-20,45,2,"eneral Counsel and Secretary Richard A. Dierker 45 Executive Vice President, Chief Financi"
+K4447,2012,Hess,10-K,57,1,"ual Became an Executive Officer John B. Hess 57 Chairman of the Board, Chief 1983 Execu"
+K4447,2013,Hess,10-K,58,1,"ual Became an Executive Officer John B. Hess 58 Chairman of the Board, Chief Executive "
+K4447,2014,Hess,10-K,59,1,ual Became an Executive Officer John B. Hess 59 Chief Executive Officer and Director 19
+K4447,2015,Hess,10-K,60,1,ual Became an Executive Officer John B. Hess 60 Chief Executive Officer and Director 19
+K4447,2016,Hess,10-K,61,1,ual Became an Executive Officer John B. Hess 61 Chief Executive Officer and Director 19
+K4447,2017,Hess,10-K,62,1,ual Became an Executive Officer John B. Hess 62 Chief Executive Officer and Director 19
+K4447,2018,Hess,10-K,63,1,ual Became an Executive Officer John B. Hess 63 Chief Executive Officer and Director 19
+K4447,2019,Hess,10-K,64,1,ual Became an Executive Officer John B. Hess 64 Chief Executive Officer and Director 19
+K4447,2020,Hess,10-K,50,4," 2018: In Canada, offshore Nova Scotia (Hess 50 % participating interest), the operator"
+K4447,2021,Hess,10-K,50,3," 2018, in Canada, offshore Nova Scotia (Hess 50 % participating interest), the operator"
+K4447,2022,Hess,10-K,50,2," excess of one year relates to the JDA (Hess 50 %) in the Gulf of Thailand, where hydro"
+K4447,2023,Hess,10-K,30,2,"ated to drilling at the Stabroek Block (Hess 30 %), offshore Guyana. At December 31, 20"
+K4447,2024,Hess,10-K,30,2,"ated to drilling at the Stabroek Block (Hess 30 %), offshore Guyana. At December 31, 20"
+K4447,2025,Hess,10-K,30,2,"ated to drilling at the Stabroek Block (Hess 30 %), offshore Guyana. At December 31, 20"
+K4977,2012,Amos,proxy 2011-03-17,58,2,",171,794 1.9 78,781,349 9.1 John Shelby Amos II 58 1983 960,732 .2 9,546,571 1.1 Paul S. A"
+K4977,2013,Amos,proxy 2012-03-22,59,2,",088,849 1.9 76,399,408 9.0 John Shelby Amos II 59 1983 963,480 .2 9,566,149 1.2 Paul S. A"
+K4977,2014,Amos,proxy 2013-03-21,60,4,flac Incorporated and Aflac John Shelby Amos II 60 1983 Alabama/West-Florida state sales c
+K4977,2015,Amos,proxy 2014-03-20,61,4,flac Incorporated and Aflac John Shelby Amos II 61 1983 Alabama/West-Florida state sales c
+K4977,2016,Amos,proxy 2015-03-19,39,4,of Aflac Incorporated and Aflac Paul S. Amos II 39 2007 President of Aflac W. Paul Bowers 
+K4977,2017,Amos,proxy 2016-03-17,40,4,of Aflac Incorporated and Aflac Paul S. Amos II 40 2007 President of Aflac W. Paul Bowers 
+K4977,2018,Amos,proxy 2017-03-16,65,1,e & Investment Sustainability Daniel P. Amos Chairman and Chief Executive Officer of Aflac Incorporated and Aflac 65 1983 CHAIR Paul S. Amos II President of
+K4977,2019,Amos,proxy 2018-03-23,59,2, Separation Arrangement for Mr. Paul S. Amos II 59 CEO Pay Ratio 60 Equity Compensation Pl
+K4977,2020,Amos,proxy 2019-03-22,67,1,"sponsibility & Sustainability Daniel P. Amos Chairman, Chief Executive Officer and President of Aflac Incorporated 67 1983 CHAIR W. Paul Bowers (1) Chairman,"
+K4977,2021,Amos,proxy 2020-03-19,68,2," Experience Director Nominees Daniel P. Amos CHAIRMAN, CHIEF EXECUTIVE OFFICER OF AFLAC INCORPORATED AGE 68 DIRECTOR SINCE 1983 COMMITTEES Executiv"
+K4977,2022,Amos,proxy 2021-03-18,69,1,"Age Since AR C CD CG CSR E FI DANIEL P. AMOS Chairman and Chief Executive Officer, Aflac Incorporated 69 1983 ● ● W. PAUL BOWERS Lead Director C"
+K4977,2023,Amos,proxy 2022-03-17,70,1,"TED Director Nominees Summary DANIEL P. AMOS, 70 Chairman and Chief Executive Officer, A"
+K4977,2024,Amos,proxy 2023-03-16,71,1,"ominees Summary Lead Director DANIEL P. AMOS, 71 Chairman and Chief Executive Officer, A"
+K4977,2025,Amos,proxy 2024-03-21,72,1," Lead Non-Management Director DANIEL P. AMOS, 72 Chairman, Chief Executive Officer and P"
+K4977,2026,Amos,proxy 2025-03-20,73,1," Lead Non-Management Director DANIEL P. AMOS, 73 Chairman and Chief Executive Officer, A"
+K60086,2012,Tisch,10-K,62,1,"Senior Vice President 54 2009 Andrew H. Tisch Office of the President, Co-Chairman of the Board and Chairman of the Executive Committee 62 1985 James S. Tisch Office of the Presi"
+K60086,2013,Tisch,10-K,63,1,"Senior Vice President 55 2009 Andrew H. Tisch Office of the President, Co-Chairman of the Board and Chairman of the Executive Committee 63 1985 James S. Tisch Office of the Presi"
+K60086,2014,Tisch,10-K,64,1,"Senior Vice President 56 2009 Andrew H. Tisch Office of the President, Co-Chairman of the Board and Chairman of the Executive Committee 64 1985 James S. Tisch Office of the Presi"
+K60086,2015,Tisch,10-K,65,1,"Senior Vice President 57 2009 Andrew H. Tisch Office of the President, Co-Chairman of the Board and Chairman of the Executive Committee 65 1985 James S. Tisch Office of the Presi"
+K60086,2016,Tisch,10-K,66,1,"Senior Vice President 58 2009 Andrew H. Tisch Office of the President, Co-Chairman of the Board 66 1985 and Chairman of the Executive Comm"
+K60086,2017,Tisch,10-K,67,1,"Senior Vice President 59 2009 Andrew H. Tisch Office of the President, Co-Chairman of the Board and Chairman of the Executive Committee 67 1985 James S. Tisch Office of the Presi"
+K60086,2018,Tisch,10-K,68,1,"Senior Vice President 60 2009 Andrew H. Tisch Office of the President, Co-Chairman of the Board and Chairman of the Executive Committee 68 1985 James S. Tisch Office of the Presi"
+K60086,2019,Tisch,10-K,69,1,"Senior Vice President 61 2009 Andrew H. Tisch Office of the President, Co-Chairman of the Board and Chairman of the Executive Committee 69 1985 James S. Tisch Office of the Presi"
+K60086,2020,Tisch,10-K,70,1,"Senior Vice President 62 2009 Andrew H. Tisch Office of the President, Co-Chairman of the Board 70 1985 and Chairman of the Executive Comm"
+K60086,2021,Tisch,10-K,71,1,"Senior Vice President 63 2009 Andrew H. Tisch Office of the President, Co-Chairman of the Board and Chairman of the Executive Committee 71 1985 James S. Tisch Office of the Presi"
+K60086,2022,Tisch,10-K,69,1," Senior Vice President 64 2009 James S. Tisch Office of the President, President and Chief Executive Officer 69 1981 Jonathan M. Tisch Office of the Pr"
+K60086,2023,Tisch,10-K,40,1,", Loews Hotels & Co 44 2023 Benjamin J. Tisch Senior Vice President, Corporate Development and Strategy 40 2022 James S. Tisch Office of the Presi"
+K60086,2024,Tisch,10-K,41,1,", Loews Hotels & Co 45 2023 Benjamin J. Tisch Senior Vice President, Corporate Development and Strategy 41 2022 James S. Tisch Office of the Presi"
+K60086,2025,Tisch,10-K,42,1,", Loews Hotels & Co 46 2023 Benjamin J. Tisch President and Chief Executive Officer 42 2022 Jane J. Wang Senior Vice President"
+K60086,2026,Tisch,10-K,43,1,", Loews Hotels & Co 47 2023 Benjamin J. Tisch President and Chief Executive Officer 43 2022 Jane J. Wang Senior Vice President"
+K91419,2012,Smucker,10-K,42,2,"nd Government Affairs (15) 2007 Mark T. Smucker 42 14 President, U.S. Retail Coffee (16) 2"
+K91419,2013,Smucker,10-K,43,2,"nd Government Affairs (17) 2007 Mark T. Smucker 43 15 President, U.S. Retail Coffee (18) 2"
+K91419,2014,Smucker,10-K,44,2,"and Government Affairs (P) 2007 Mark T. Smucker 44 16 President, U.S. Retail Coffee (Q) 20"
+K91419,2015,Smucker,10-K,70,1,n Served as an Officer Since Timothy P. Smucker 70 46 Chairman of the Board (A) 1973 Richa
+K91419,2016,Smucker,10-K,68,1,n Served as an Officer Since Richard K. Smucker 68 43 Executive Chairman (A) 1974 Mark T. 
+K91419,2017,Smucker,10-K,69,1,n Served as an Officer Since Richard K. Smucker 69 44 Executive Chairman (A) 1974 Mark T. 
+K91419,2018,Smucker,10-K,70,1,n Served as an Officer Since Richard K. Smucker 70 45 Executive Chairman (A) 1974 Mark T. 
+K91419,2019,Smucker,10-K,71,1,n Served as an Officer Since Richard K. Smucker 71 46 Executive Chairman (A) 1974 Mark T. 
+K91419,2020,Smucker,10-K,72,1,n Served as an Officer Since Richard K. Smucker 72 47 Executive Chairman (A) 1974 Mark T. 
+K91419,2021,Smucker,10-K,73,1,n Served as an Officer Since Richard K. Smucker 73 48 Executive Chairman (A) 1974 Mark T. 
+K91419,2022,Smucker,10-K,74,1,n Served as an Officer Since Richard K. Smucker 74 49 Executive Chairman (A) 1974 Mark T. 
+K91419,2023,Smucker,10-K,53,1,"tion Served as an Officer Since Mark T. Smucker 53 25 Chair of the Board, President, and C"
+K91419,2024,Smucker,10-K,54,1,"osition Served as an Officer Since Mark Smucker 54 26 Chair of the Board, President, and C"
+K91419,2025,Smucker,10-K,55,1,osition Served as an Officer Since Mark Smucker 55 27 Chief Executive Officer and Chair of
+K91419,2026,Smucker,10-K,56,1,"osition Served as an Officer Since Mark Smucker 56 28 Chief Executive Officer, President a"
+K943452,2019,Betler,10-K,63,1,cutive Chairman of the Board Raymond T. Betler 63 President and Chief Executive Officer R
+K943452,2020,Santana,10-K,48,1, Executive Chairman of the Board Rafael Santana 48 President and Chief Executive Officer D
+K943452,2021,Santana,10-K,49,1," 19, 2021. Officers Age Position Rafael Santana 49 President and Chief Executive Officer D"
+K943452,2022,Santana,10-K,50,1," 17, 2022. Officers Age Position Rafael Santana 50 President and Chief Executive Officer D"
+K943452,2023,Santana,10-K,51,1," 15, 2023. Officers Age Position Rafael Santana 51 President and Chief Executive Officer D"
+K943452,2024,Santana,10-K,52,1," 14, 2024. Officers Age Position Rafael Santana 52 President and Chief Executive Officer D"
+K943452,2025,Santana,10-K,53,1," 12, 2025. Officers Age Position Rafael Santana 53 President and Chief Executive Officer D"
+K943452,2026,Santana,10-K,54,1," 13, 2026. Officers Age Position Rafael Santana 54 President and Chief Executive Officer D"

@@ -1,0 +1,2748 @@
+company_id,alias,kind,context_only,source
+K1000180,SANDISK,company,False,SEC names
+K1000228,HENRY SCHEIN,company,False,SEC names
+K1000228,SCHEIN HENRY,company,False,SEC names
+K1000697,WATERS,company,True,SEC names; ordinary lowercase word in 111 other companies' 10-Ks
+K1001039,DC HOLDCO,company,False,SEC names
+K1001039,TWDC ENTERPRISES 18,company,False,SEC names
+K1001039,TWDC HOLDCO 613,company,False,SEC names
+K1001039,WALT DISNEY,company,False,SEC names
+K1001082,DISH NETWORK,company,False,SEC names
+K1001082,ECHOSTAR COMMUNICATIONS,company,False,SEC names
+K1001250,ESTEE LAUDER,company,False,SEC names
+K1001250,ESTEE LAUDER COMPANIES,company,False,SEC names
+K1001288,LEXMARK,company,False,SEC names
+K1001288,LEXMARK INTERNATIONAL,company,False,SEC names
+K1001288,LEXMARK INTERNATIONAL GROUP,company,False,SEC names
+K1002047,NETAPP,company,False,SEC names
+K1002047,NETWORK APPLIANCE,company,False,SEC names
+K1002910,AMEREN,company,False,SEC names
+K1004155,AGL RESOURCES,company,False,SEC names
+K1004155,SOUTHERN GAS,company,False,SEC names
+K1004434,AFFILIATED MANAGERS,company,False,SEC names
+K1004434,AFFILIATED MANAGERS GROUP,company,False,SEC names
+K1004440,CONSTELLATION ENERGY,company,False,SEC names
+K1004440,CONSTELLATION ENERGY GROUP,company,False,SEC names
+K1004440,RH ACQUISITION,company,False,SEC names
+K100493,TYSON FOODS,company,False,SEC names
+K1004980,PG&E,company,False,SEC names
+K1004980,PG&E PARENT,company,False,SEC names
+K100517,UAL,company,False,SEC names
+K100517,UNITED AIRLINES,company,False,SEC names
+K100517,UNITED AIRLINES HOLDINGS,company,False,SEC names
+K100517,UNITED CONTINENTAL,company,False,SEC names
+K100517,UNITED CONTINENTAL HOLDINGS,company,False,SEC names
+K100885,UNION PACIFIC,company,False,SEC names
+K1011006,ALTABA,company,False,SEC names
+K1011006,YAHOO,company,False,SEC names
+K1011657,TITANIUM METALS,company,False,SEC names
+K1012100,GRACE,company,True,SEC names; ordinary lowercase word in 77 other companies' 10-Ks
+K1012100,GRACE HOLDING,company,False,SEC names
+K1012100,GRACE HOLDINGING,company,False,SEC names
+K1012100,SEALED AIR,company,False,SEC names
+K1012100,WR GRACE,company,False,SEC names
+K1013237,FACTSET RESEARCH SYSTEMS,company,False,SEC names
+K1013462,ANSYS,company,False,SEC names
+K1013871,NRG ENERGY,company,False,SEC names
+K1014473,VERISIGN,company,False,SEC names
+K1015780,E TRADE,company,False,SEC names
+K1015780,E TRADE FINANCIAL,company,False,SEC names
+K1015780,E TRADE GROUP,company,False,SEC names
+K101778,MARATHON OIL,company,False,SEC names
+K101778,USX,company,False,SEC names
+K101829,RAYTHEON TECHNOLOGIES,company,False,SEC names
+K101829,RTX,company,False,SEC names
+K101829,UNITED TECHNOLOGIES,company,False,SEC names
+K101830,SPRINT,company,False,SEC names
+K101830,SPRINT NEXTEL,company,False,SEC names
+K1018724,AMAZON COM,company,False,SEC names
+K1018840,ABERCROMBIE & FITCH,company,False,SEC names
+K1018963,ALLEGHENY TECHNOLOGIES,company,False,SEC names
+K1018963,ALLEGHENY TELEDYNE,company,False,SEC names
+K1018963,ATI,company,False,SEC names
+K1020569,IRON MOUNTAIN,company,False,SEC names
+K1020569,PIERCE LEAHY,company,False,SEC names
+K1021860,NATIONAL OILWELL,company,False,SEC names
+K1021860,NATIONAL OILWELL VARCO,company,False,SEC names
+K1021860,NOV,company,False,SEC names
+K1022079,CORNING CLINICAL LABORATORIES,company,False,SEC names
+K1022079,QUEST DIAGNOSTICS,company,False,SEC names
+K1022671,STEEL DYNAMICS,company,False,SEC names
+K1024305,COTY,company,False,SEC names
+K1024478,ROCKWELL,company,False,SEC names
+K1024478,ROCKWELL AUTOMATION,company,False,SEC names
+K1024478,ROCKWELL INTERNATIONAL,company,False,SEC names
+K1031296,FIRSTENERGY,company,False,SEC names
+K1032033,SLM,company,False,SEC names
+K1032033,SLM HOLDING,company,False,SEC names
+K1032033,USA EDUCATION,company,False,SEC names
+K1032208,MINERAL ENERGY,company,False,SEC names
+K1032208,SEMPRA,company,False,SEC names
+K1032208,SEMPRA ENERGY,company,False,SEC names
+K103379,V F,company,True,SEC names; general word or two letters
+K1034054,SBA COMMUNICATIONS,company,False,SEC names
+K1035002,VALERO ENERGY,company,False,SEC names
+K1035002,VALERO REFINING & MARKETING,company,False,SEC names
+K1035267,INTUITIVE SURGICAL,company,False,SEC names
+K1035443,ALEXANDRIA REAL ESTATE EQUITIES,company,False,SEC names
+K1035983,COMFORT SYSTEMS USA,company,False,SEC names
+K1037038,POLO RALPH LAUREN,company,False,SEC names
+K1037038,RALPH LAUREN,company,False,SEC names
+K1037540,BOSTON PROPERTIES,company,False,SEC names
+K1037540,BXP,company,False,SEC names
+K1037646,METTLER TOLEDO,company,False,SEC names
+K1037646,METTLER TOLEDO INTERNATIONAL,company,False,SEC names
+K1037646,MT INVESTORS,company,False,SEC names
+K1037868,AMETEK,company,False,SEC names
+K1038357,PIONEER NATURAL RESOURCES,company,False,SEC names
+K1039101,L 3 COMMUNICATIONS,company,False,SEC names
+K1039101,L3 TECHNOLOGIES,company,False,SEC names
+K1039684,ONEOK,company,False,SEC names
+K1039684,WAI,company,False,SEC names
+K1040971,SL GREEN REALTY,company,False,SEC names
+K1041061,TRICON GLOBAL RESTAURANTS,company,False,SEC names
+K1041061,YUM BRANDS,company,False,SEC names
+K104169,WAL MART STORES,company,False,SEC names
+K104169,WALMART,company,False,SEC names
+K104207,WALGREEN,company,False,SEC names
+K104207,WALGREENS BOOTS ALLIANCE,company,False,SEC names
+K1043277,C H ROBINSON WORLDWIDE,company,False,SEC names
+K1043604,JUNIPER NETWORKS,company,False,SEC names
+K10456,BAXTER,company,False,SEC names
+K10456,BAXTER INTERNATIONAL,company,False,SEC names
+K1045609,AMB PROPERTY,company,False,SEC names
+K1045609,PROLOGIS,company,False,SEC names
+K1045810,NVIDIA,company,False,SEC names
+K1047122,HE,company,True,SEC names; general word or two letters
+K1047122,HE HOLDINGS,company,False,SEC names
+K1047122,RAYTHEON,company,False,SEC names
+K1047862,CONSOLIDATED EDISON,company,False,SEC names
+K1048286,MARRIOTT,company,False,SEC names
+K1048286,MARRIOTT INTERNATIONAL,company,False,SEC names
+K1048286,MARRIOTT MI,company,False,SEC names
+K1048695,F5,company,False,SEC names
+K1048695,F5 NETWORKS,company,False,SEC names
+K104889,GRAHAM,company,False,SEC names
+K104889,GRAHAM HOLDINGS,company,False,SEC names
+K104889,WASHINGTON POST,company,False,SEC names
+K1048911,FDX,company,False,SEC names
+K1048911,FEDEX,company,False,SEC names
+K1050915,QUANTA SERVICES,company,False,SEC names
+K1051470,CROWN CASTLE,company,False,SEC names
+K1051470,CROWN CASTLE INTERNATIONAL,company,False,SEC names
+K1053112,CABLEVISION SYSTEMS,company,False,SEC names
+K1053112,CABLEVISIONS SYSTEM,company,False,SEC names
+K1053112,CSC PARENT,company,False,SEC names
+K1053507,AMERICAN TOWER,company,False,SEC names
+K1053507,AMERICAN TOWER SYSTEMS,company,False,SEC names
+K1054374,BROADCOM,company,False,SEC names
+K1054833,COVENTRY HEALTH CARE,company,False,SEC names
+K1056288,FEDERATED HERMES,company,False,SEC names
+K1056288,FEDERATED INVESTORS,company,False,SEC names
+K105634,EMCOR,company,False,SEC names
+K105634,EMCOR GROUP,company,False,SEC names
+K105634,JWP,company,False,SEC names
+K1057352,COSTAR,company,False,SEC names
+K1057352,COSTAR GROUP,company,False,SEC names
+K1057352,REALTY INFORMATION,company,False,SEC names
+K1057352,REALTY INFORMATION GROUP,company,False,SEC names
+K105770,WEST,company,True,SEC names; ordinary lowercase word in 79 other companies' 10-Ks
+K105770,WEST PHARMACEUTICAL SERVICES,company,False,SEC names
+K1058090,CHIPOTLE MEXICAN GRILL,company,False,SEC names
+K1058290,COGNIZANT TECHNOLOGY SOLUTIONS,company,False,SEC names
+K1059556,DUN & BRADSTREET,company,False,SEC names
+K1059556,MOODYS,company,False,SEC names
+K1060391,REPUBLIC SERVICES,company,False,SEC names
+K106040,WESTERN DIGITAL,company,False,SEC names
+K1063761,CORPORATE PROPERTY INVESTORS,company,False,SEC names
+K1063761,SIMON PROPERTY,company,False,SEC names
+K1063761,SIMON PROPERTY GROUP,company,False,SEC names
+K1064728,P&L COAL,company,False,SEC names
+K1064728,P&L COAL HOLDINGS,company,False,SEC names
+K1064728,PEABODY ENERGY,company,False,SEC names
+K1065088,EBAY,company,False,SEC names
+K1065280,NETFLIX,company,False,SEC names
+K1065280,NETFLIX COM,company,False,SEC names
+K106535,WEYERHAEUSER,company,False,SEC names
+K1065696,LKQ,company,False,SEC names
+K1066107,EL PASO,company,False,SEC names
+K1066107,EL PASO ENERGY,company,False,SEC names
+K106640,WHIRLPOOL,company,False,SEC names
+K1067701,UNITED RENTALS,company,False,SEC names
+K1067983,BERKSHIRE HATHAWAY,company,False,SEC names
+K1067983,NBH,company,False,SEC names
+K1069183,AXON ENTERPRISE,company,False,SEC names
+K1069183,TASER,company,False,SEC names
+K1069183,TASER INTERNATIONAL,company,False,SEC names
+K1069202,LENNOX,company,False,SEC names
+K1069202,LENNOX INTERNATIONAL,company,False,SEC names
+K1070412,CNX RESOURCES,company,False,SEC names
+K1070412,CONSOL ENERGY,company,False,SEC names
+K1070750,HMC MERGER,company,False,SEC names
+K1070750,HOST HOTELS & RESORTS,company,False,SEC names
+K1070750,HOST MARRIOTT,company,False,SEC names
+K1071739,CENTENE,company,False,SEC names
+K107263,WILLIAMS,company,False,SEC names
+K107263,WILLIAMS COMPANIES,company,False,SEC names
+K1073431,INVITROGEN,company,False,SEC names
+K1073431,LIFE TECHNOLOGIES,company,False,SEC names
+K1075531,BOOKING,company,True,SEC names; ordinary lowercase word in 61 other companies' 10-Ks
+K1075531,BOOKING HOLDINGS,company,False,SEC names
+K1075531,PRICELINE,company,False,SEC names
+K1075531,PRICELINE COM,company,False,SEC names
+K1075531,PRICELINE GROUP,company,False,SEC names
+K10795,BECTON DICKINSON,company,False,SEC names
+K1086222,AKAMAI TECHNOLOGIES,company,False,SEC names
+K1087423,RED HAT,company,False,SEC names
+K108772,XEROX,company,False,SEC names
+K108772,XEROX HOLDINGS,company,False,SEC names
+K1090012,DEVON DELAWARE,company,False,SEC names
+K1090012,DEVON ENERGY,company,False,SEC names
+K1090727,UNITED PARCEL SERVICE,company,False,SEC names
+K1090872,AGILENT TECHNOLOGIES,company,False,SEC names
+K1091667,CHARTER COMMUNICATIONS,company,False,SEC names
+K109198,TJX,company,False,SEC names
+K109198,TJX COMPANIES,company,False,SEC names
+K1093557,DEXCOM,company,False,SEC names
+K109380,ZIONS BANCORPORATION,company,False,SEC names
+K109380,ZIONS BANCORPORATION NATIONAL ASSOCIATION,company,False,SEC names
+K1094093,CP&L,company,False,SEC names
+K1094093,CP&L ENERGY,company,False,SEC names
+K1094093,CP&L HOLDINGS,company,False,SEC names
+K1094093,PROGRESS ENERGY,company,False,SEC names
+K1094285,TELEDYNE TECHNOLOGIES,company,False,SEC names
+K1095073,EVEREST,company,False,SEC names
+K1095073,EVEREST GROUP,company,False,SEC names
+K1095073,EVEREST RE,company,False,SEC names
+K1095073,EVEREST RE GROUP,company,False,SEC names
+K1095073,EVEREST REINSURANCE,company,False,SEC names
+K1095073,EVEREST REINSURANCE GROUP,company,False,SEC names
+K1097149,ALIGN TECHNOLOGY,company,False,SEC names
+K1097864,ON SEMICONDUCTOR,company,False,SEC names
+K1097864,SCG,company,False,SEC names
+K1097864,SCG HOLDING,company,False,SEC names
+K1099219,METLIFE,company,False,SEC names
+K1099800,CVG CONTROLLED,company,False,SEC names
+K1099800,EDWARDS LIFESCIENCES,company,False,SEC names
+K1100682,CHARLES RIVER LABORATORIES,company,False,SEC names
+K1100682,CHARLES RIVER LABORATORIES HOLDINGS,company,False,SEC names
+K1100682,CHARLES RIVER LABORATORIES INTERNATIONAL,company,False,SEC names
+K1101215,ALLIANCE DATA SYSTEMS,company,False,SEC names
+K1101215,BREAD,company,False,SEC names
+K1101215,BREAD FINANCIAL HOLDINGS,company,False,SEC names
+K1101239,EQUINIX,company,False,SEC names
+K1103982,KRAFT FOODS,company,False,SEC names
+K1103982,MONDELEZ,company,False,SEC names
+K1103982,MONDELEZ INTERNATIONAL,company,False,SEC names
+K1105705,AOL TIME WARNER,company,False,SEC names
+K1105705,TIME WARNER,company,False,SEC names
+K1105705,WARNER MEDIA,company,False,SEC names
+K1108524,SALESFORCE,company,True,SEC names; ordinary lowercase word in 18 other companies' 10-Ks
+K1108524,SALESFORCE COM,company,False,SEC names
+K1108524,SALESFORCE.COM,company,False,SEC names
+K1108827,QEP RESOURCES,company,False,SEC names
+K1108827,QUESTAR MARKET RESOURCES,company,False,SEC names
+K1109357,EXELON,company,False,SEC names
+K1110783,MONSANTO,company,False,SEC names
+K1110803,ILLUMINA,company,False,SEC names
+K1111711,NISOURCE,company,False,SEC names
+K1111928,IPG PHOTONICS,company,False,SEC names
+K1113169,PRICE T ROWE,company,False,SEC names
+K1113169,PRICE T ROWE GROUP,company,False,SEC names
+K1115222,D&B,company,True,SEC names; general word or two letters
+K1115222,DUN & BRADSTREET,company,False,SEC names
+K1116132,COACH,company,True,SEC names; ordinary lowercase word in 27 other companies' 10-Ks
+K1116132,TAPESTRY,company,False,SEC names
+K11199,AMCOR FLEXIBLES NORTH AMERICA,company,False,SEC names
+K11199,BEMIS,company,False,SEC names
+K1120193,NASDAQ,company,False,SEC names
+K1120193,NASDAQ OMX,company,False,SEC names
+K1120193,NASDAQ OMX GROUP,company,False,SEC names
+K1120193,NASDAQ STOCK MARKET,company,False,SEC names
+K1121788,GARMIN,company,False,SEC names
+K1122304,AETNA,company,False,SEC names
+K1122304,AETNA U S HEALTHCARE,company,False,SEC names
+K1123360,GLOBAL PAYMENTS,company,False,SEC names
+K1124198,FLUOR,company,False,SEC names
+K1126328,PRINCIPAL,company,True,SEC names; ordinary lowercase word in 764 other companies' 10-Ks
+K1126328,PRINCIPAL FINANCIAL GROUP,company,False,SEC names
+K1130310,CENTERPOINT ENERGY,company,False,SEC names
+K1130310,RELIANT ENERGY REGCO,company,False,SEC names
+K1133421,NNG,company,False,SEC names
+K1133421,NORTHROP GRUMMAN,company,False,SEC names
+K1135152,FMC TECHNOLOGIES,company,False,SEC names
+K1135152,TECHNIPFMC,company,False,SEC names
+K1135971,PEPCO,company,False,SEC names
+K1135971,PEPCO HOLDINGS,company,False,SEC names
+K1135971,RC,company,True,SEC names; general word or two letters
+K1136869,ZIMMER,company,False,SEC names
+K1136869,ZIMMER BIOMET,company,False,SEC names
+K1136869,ZIMMER BIOMET HOLDINGS,company,False,SEC names
+K1136869,ZIMMER HOLDINGS,company,False,SEC names
+K1136893,CERTEGY,company,False,SEC names
+K1136893,EQUIFAX PS,company,False,SEC names
+K1136893,FIDELITY NATIONAL INFORMATION SERVICES,company,False,SEC names
+K1137411,ROCKWELL COLLINS,company,False,SEC names
+K1137774,PRUDENTIAL,company,True,SEC names; ordinary lowercase word in 70 other companies' 10-Ks
+K1137774,PRUDENTIAL FINANCIAL,company,False,SEC names
+K1137789,SEAGATE TECHNOLOGY,company,False,SEC names
+K1137789,SEAGATE TECHNOLOGY HOLDINGS,company,False,SEC names
+K1138118,CB RICHARD ELLIS,company,False,SEC names
+K1138118,CB RICHARD ELLIS GROUP,company,False,SEC names
+K1138118,CB RICHARD ELLIS SERVICES,company,False,SEC names
+K1138118,CBRE,company,False,SEC names
+K1138118,CBRE GROUP,company,False,SEC names
+K1138118,CBRE HOLDING,company,False,SEC names
+K1140536,WILLIS,company,False,SEC names
+K1140536,WILLIS GROUP HOLDINGS,company,False,SEC names
+K1140536,WILLIS TOWERS WATSON,company,False,SEC names
+K1140859,AMERISOURCE BERGEN,company,False,SEC names
+K1140859,AMERISOURCEBERGEN,company,False,SEC names
+K1140859,CENCORA,company,False,SEC names
+K1141391,MASTERCARD,company,False,SEC names
+K1141982,COOPER,company,False,SEC names
+K1141982,COOPER INDUSTRIES,company,False,SEC names
+K1144215,ACUITY,company,True,SEC names; ordinary lowercase word in 19 other companies' 10-Ks
+K1144215,ACUITY BRANDS,company,False,SEC names
+K1144215,L&C SPINCO,company,False,SEC names
+K1145197,INSULET,company,False,SEC names
+K11544,BERKLEY W R,company,False,SEC names
+K1156039,ANTHEM,company,False,SEC names
+K1156039,ELEVANCE HEALTH,company,False,SEC names
+K1156039,WELLPOINT,company,False,SEC names
+K1156375,CHICAGO MERCANTILE EXCHANGE,company,False,SEC names
+K1156375,CHICAGO MERCANTILE EXCHANGE HOLDINGS,company,False,SEC names
+K1156375,CME,company,False,SEC names
+K1156375,CME GROUP,company,False,SEC names
+K1158449,ADVANCE AUTO PARTS,company,False,SEC names
+K1159297,MEADWESTVACO,company,False,SEC names
+K1159297,MW,company,True,SEC names; general word or two letters
+K1159297,MW HOLDING,company,False,SEC names
+K1163165,CONOCOPHILLIPS,company,False,SEC names
+K1163165,CORVETTEPORSCHE,company,False,SEC names
+K1163302,UNITED STATES STEEL,company,False,SEC names
+K1163739,NABORS,company,False,SEC names
+K1163739,NABORS INDUSTRIES,company,False,SEC names
+K1164727,DELTA HOLDCO,company,False,SEC names
+K1164727,NEWMONT,company,False,SEC names
+K1164727,NEWMONT GOLDCORP,company,False,SEC names
+K1164727,NEWMONT MINING,company,False,SEC names
+K1166126,COPPER,company,True,SEC names; ordinary lowercase word in 119 other companies' 10-Ks
+K1166126,J C PENNEY,company,False,SEC names
+K1166691,AT&T COMCAST,company,False,SEC names
+K1166691,COMCAST,company,False,SEC names
+K1168054,CIMAREX ENERGY,company,False,SEC names
+K1168054,HELMERICH & PAYNE EXPLORATION & PRODUCTION,company,False,SEC names
+K1170010,CARMAX,company,False,SEC names
+K1170650,MEDCO HEALTH SOLUTIONS,company,False,SEC names
+K1170650,MERCK MEDCO MANAGED CARE,company,False,SEC names
+K1174746,INTERCONTINENTAL EXCHANGE,company,False,SEC names
+K1174746,INTERCONTINENTAL EXCHANGE HOLDINGS,company,False,SEC names
+K1174746,INTERCONTINENTALEXCHANGE,company,False,SEC names
+K1174746,INTERCONTINENTALEXCHANGE GROUP,company,False,SEC names
+K1174922,WYNN RESORTS,company,False,SEC names
+K1175454,CORPAY,company,False,SEC names
+K1175454,FLEETCOR TECHNOLOGIES,company,False,SEC names
+K1176948,ARES MANAGEMENT,company,False,SEC names
+K1179929,MOLINA HEALTHCARE,company,False,SEC names
+K12208,BIO RAD LABORATORIES,company,False,SEC names
+K12208,BIO-RAD LABORATORIES,company,False,SEC names
+K1260221,TD,company,True,SEC names; general word or two letters
+K1260221,TD HOLDING,company,False,SEC names
+K1260221,TRANSDIGM,company,False,SEC names
+K1260221,TRANSDIGM GROUP,company,False,SEC names
+K1262039,FORTINET,company,False,SEC names
+K12659,H&R BLOCK,company,False,SEC names
+K1267238,ASSURANT,company,False,SEC names
+K1274057,HOSPIRA,company,False,SEC names
+K1274494,FIRST SOLAR,company,False,SEC names
+K1274494,FIRST SOLAR HOLDINGS,company,False,SEC names
+K1275283,REYNOLDS AMERICAN,company,False,SEC names
+K1276520,GENWORTH,company,False,SEC names
+K1276520,GENWORTH FINANCIAL,company,False,SEC names
+K1278021,MARKETAXESS,company,False,SEC names
+K1278021,MARKETAXESS HOLDING,company,False,SEC names
+K1278021,MARKETAXESS HOLDINGS,company,False,SEC names
+K1279363,WELLCARE,company,False,SEC names
+K1279363,WELLCARE GROUP,company,False,SEC names
+K1279363,WELLCARE HEALTH PLANS,company,False,SEC names
+K1280452,MONOLITHIC POWER SYSTEMS,company,False,SEC names
+K1281761,REGIONS,company,True,SEC names; ordinary lowercase word in 670 other companies' 10-Ks
+K1281761,REGIONS FINANCIAL,company,False,SEC names
+K1282266,VALOR COMMUNICATIONS,company,False,SEC names
+K1282266,VALOR COMMUNICATIONS GROUP,company,False,SEC names
+K1282266,WINDSTREAM,company,False,SEC names
+K1282266,WINDSTREAM HOLDINGS,company,False,SEC names
+K1283699,METROPCS COMMUNICATIONS,company,False,SEC names
+K1283699,T-MOBILE US,company,False,SEC names
+K1285785,GLOBAL NUTRITION SOLUTIONS,company,False,SEC names
+K1285785,MOSAIC,company,False,SEC names
+K1286681,DOMINOS PIZZA,company,False,SEC names
+K1288776,ALPHABET,company,False,SEC names
+K1288776,GOOGLE,company,False,SEC names
+K1289490,EXTRA SPACE STORAGE,company,False,SEC names
+K12927,BOEING,company,False,SEC names
+K1297996,DIGITAL REALTY,company,False,SEC names
+K1297996,DIGITAL REALTY TRUST,company,False,SEC names
+K1300514,LAS VEGAS SANDS,company,False,SEC names
+K1301063,ALPHA NATURAL RESOURCES,company,False,SEC names
+K1301063,FOUNDATION COAL,company,False,SEC names
+K1301063,FOUNDATION COAL HOLDINGS,company,False,SEC names
+K1306830,CELANESE,company,False,SEC names
+K1308161,NEWS,company,True,SEC names; ordinary lowercase word in 200 other companies' 10-Ks
+K1308161,TWENTY-FIRST CENTURY FOX,company,False,SEC names
+K1310067,SEARS,company,False,SEC names
+K1310067,SEARS HOLDINGS,company,False,SEC names
+K1316835,BUILDERS FIRSTSOURCE,company,False,SEC names
+K1318605,TESLA,company,False,SEC names
+K1318605,TESLA MOTORS,company,False,SEC names
+K1321655,PALANTIR TECHNOLOGIES,company,False,SEC names
+K1324404,CF,company,True,SEC names; general word or two letters
+K1324404,CF INDUSTRIES HOLDINGS,company,False,SEC names
+K1324424,EXPEDIA,company,False,SEC names
+K1324424,EXPEDIA GROUP,company,False,SEC names
+K1326160,DEER,company,False,SEC names
+K1326160,DEER HOLDING,company,False,SEC names
+K1326160,DUKE ENERGY,company,False,SEC names
+K1326160,DUKE ENERGY HOLDING,company,False,SEC names
+K1326380,GAMESTOP,company,False,SEC names
+K1326380,GSC,company,False,SEC names
+K1326380,GSC HOLDINGS,company,False,SEC names
+K1326801,FACEBOOK,company,False,SEC names
+K1326801,META PLATFORMS,company,False,SEC names
+K1327567,PALO ALTO NETWORKS,company,False,SEC names
+K1327811,NORTH TAHOE POWER TOOLS,company,False,SEC names
+K1327811,WORKDAY,company,False,SEC names
+K1335258,CCE SPINCO,company,False,SEC names
+K1335258,LIVE NATION,company,False,SEC names
+K1335258,LIVE NATION ENTERTAINMENT,company,False,SEC names
+K1336917,UNDER ARMOUR,company,False,SEC names
+K1336920,LEIDOS,company,False,SEC names
+K1336920,LEIDOS HOLDINGS,company,False,SEC names
+K1336920,SAIC,company,False,SEC names
+K1339947,VIACOM,company,False,SEC names
+K1341439,ORACLE,company,False,SEC names
+K1341439,OZARK,company,False,SEC names
+K1341439,OZARK HOLDING,company,False,SEC names
+K1352010,EPAM SYSTEMS,company,False,SEC names
+K1358071,CONCHO RESOURCES,company,False,SEC names
+K1358071,CONCO RESOURCES,company,False,SEC names
+K1359841,HANESBRANDS,company,False,SEC names
+K1361658,TRAVEL & LEISURE,company,False,SEC names
+K1361658,WYNDHAM DESTINATIONS,company,False,SEC names
+K1361658,WYNDHAM WORLDWIDE,company,False,SEC names
+K1364742,BLACKROCK,company,False,SEC names
+K1364742,BLACKROCK FINANCE,company,False,SEC names
+K1364742,BLACKROCK FUNDING,company,False,SEC names
+K1365135,WESTERN UNION,company,False,SEC names
+K1368007,NYSE EURONEXT,company,False,SEC names
+K1370637,ETSY,company,False,SEC names
+K1373715,SERVICE-NOW.COM,company,False,SEC names
+K1373715,SERVICENOW,company,False,SEC names
+K1373835,GAS SPINCO,company,False,SEC names
+K1373835,SPECTRA ENERGY,company,False,SEC names
+K1374310,CBOE,company,False,SEC names
+K1374310,CBOE GLOBAL MARKETS,company,False,SEC names
+K1374310,CBOE HOLDINGS,company,False,SEC names
+K1375365,SUPER MICRO COMPUTER,company,False,SEC names
+K1377013,SPECTRUM MANAGEMENT,company,False,SEC names
+K1377013,SPECTRUM MANAGEMENT HOLDING,company,False,SEC names
+K1377013,TIME WARNER CABLE,company,False,SEC names
+K1378946,PEOPLE'S UNITED,company,False,SEC names
+K1378946,PEOPLE'S UNITED FINANCIAL,company,False,SEC names
+K1381197,INTERACTIVE BROKERS,company,False,SEC names
+K1381197,INTERACTIVE BROKERS GROUP,company,False,SEC names
+K1383312,BROADRIDGE FINANCIAL SOLUTIONS,company,False,SEC names
+K1383312,BSG,company,False,SEC names
+K1385157,TE CONNECTIVITY,company,False,SEC names
+K1385157,TYCO ELECTRONICS,company,False,SEC names
+K1385187,COVIDIEN,company,False,SEC names
+K1385187,TYCO HEALTHCARE,company,False,SEC names
+K1389170,TARGA RESOURCES,company,False,SEC names
+K1389170,TARGA RESOURCES INVESTMENTS,company,False,SEC names
+K1390777,BANK OF YORK MELLON,company,False,SEC names
+K1393311,PUBLIC STORAGE,company,False,SEC names
+K1393612,DISCOVER FINANCIAL SERVICES,company,False,SEC names
+K1393818,BLACKSTONE,company,False,SEC names
+K1393818,BLACKSTONE GROUP,company,False,SEC names
+K1396009,VIRGINIA HOLDCO,company,False,SEC names
+K1396009,VULCAN MATERIALS,company,False,SEC names
+K1397187,LULULEMON,company,False,SEC names
+K1397187,LULULEMON ATHLETICA,company,False,SEC names
+K1402057,CDW,company,False,SEC names
+K1402057,VH,company,True,SEC names; general word or two letters
+K1402057,VH HOLDINGS,company,False,SEC names
+K1403161,VISA,company,True,SEC names; ordinary lowercase word in 31 other companies' 10-Ks
+K1403568,ULTA BEAUTY,company,False,SEC names
+K1403568,ULTA SALON COSMETICS & FRAGRANCE,company,False,SEC names
+K1404912,KKR,company,False,SEC names
+K1408198,MSCI,company,False,SEC names
+K1410636,AMERICAN WATER WORKS,company,False,SEC names
+K1413329,PHILIP MORRIS,company,False,SEC names
+K1413329,PHILIP MORRIS INTERNATIONAL,company,False,SEC names
+K1413447,KASLION ACQUISITION B.V,company,False,SEC names
+K1413447,NXP SEMICONDUCTORS,company,False,SEC names
+K1418091,TWITTER,company,False,SEC names
+K1418135,CSAB,company,False,SEC names
+K1418135,DR PEPPER SNAPPLE,company,False,SEC names
+K1418135,DR PEPPER SNAPPLE GROUP,company,False,SEC names
+K1418135,KEURIG DR PEPPER,company,False,SEC names
+K1419612,SOLAREDGE TECHNOLOGIES,company,False,SEC names
+K1424847,LORILLARD,company,False,SEC names
+K14272,BRISTOL MYERS SQUIBB,company,False,SEC names
+K1430602,SCRIPPS NETWORKS INTERACTIVE,company,False,SEC names
+K1437107,DISCOVERY,company,True,SEC names; ordinary lowercase word in 360 other companies' 10-Ks
+K1437107,DISCOVERY COMMUNICATIONS,company,False,SEC names
+K1437107,WARNER BROS DISCOVERY,company,False,SEC names
+K1441634,AVAGO TECHNOLOGIES,company,False,SEC names
+K1441634,BROADCOM,company,False,SEC names
+K1441634,BROADCOM PTE,company,False,SEC names
+K1441634,PAVONIA,company,False,SEC names
+K1442145,VERISK ANALYTICS,company,False,SEC names
+K1451505,TRANSOCEAN,company,False,SEC names
+K1452575,MEAD JOHNSON NUTRITION,company,False,SEC names
+K1457543,CAREFUSION,company,False,SEC names
+K1458891,NOBLE,company,False,SEC names
+K1458891,NOBLE HOLDING,company,False,SEC names
+K1458891,NOBLE SWITZERLAND,company,False,SEC names
+K1463101,ENPHASE ENERGY,company,False,SEC names
+K1465112,DIRECTV,company,False,SEC names
+K1466258,INGERSOLL-RAND,company,False,SEC names
+K1466258,TRANE TECHNOLOGIES,company,False,SEC names
+K1467373,ACCENTURE,company,False,SEC names
+K1467858,GENERAL MOTORS,company,False,SEC names
+K14693,BROWN FORMAN,company,False,SEC names
+K1474735,GENERAC,company,False,SEC names
+K1474735,GENERAC HOLDINGS,company,False,SEC names
+K1478242,IQVIA,company,False,SEC names
+K1478242,IQVIA HOLDINGS,company,False,SEC names
+K1478242,QUINTILES IMS,company,False,SEC names
+K1478242,QUINTILES IMS HOLDINGS,company,False,SEC names
+K1478242,QUINTILES TRANSNATIONAL,company,False,SEC names
+K1478242,QUINTILES TRANSNATIONAL HOLDINGS,company,False,SEC names
+K1489393,LYONDELLBASELL,company,False,SEC names
+K1489393,LYONDELLBASELL INDUSTRIES,company,False,SEC names
+K1491675,COCA-COLA,company,False,SEC names
+K1491675,COCA-COLA ENTERPRISES,company,False,SEC names
+K1491675,COCA-COLA EUROPEAN PARTNERS US,company,False,SEC names
+K1491675,INTERNATIONAL CCE,company,False,SEC names
+K1492633,NIELSEN,company,False,SEC names
+K1492633,NIELSEN HOLDINGS,company,False,SEC names
+K1492633,NIELSEN HOLDINGS B.V,company,False,SEC names
+K1495569,MOTOROLA MOBILITY,company,False,SEC names
+K1495569,MOTOROLA MOBILITY HOLDINGS,company,False,SEC names
+K1495569,MOTOROLA SPINCO,company,False,SEC names
+K1495569,MOTOROLA SPINCO HOLDINGS,company,False,SEC names
+K1496048,BROOKFIELD PROPERTY REIT,company,False,SEC names
+K1496048,GENERAL GROWTH PROPERTIES,company,False,SEC names
+K1496048,GGP,company,False,SEC names
+K1501585,HUNTINGTON INGALLS,company,False,SEC names
+K1501585,HUNTINGTON INGALLS INDUSTRIES,company,False,SEC names
+K1501585,SHIPS,company,True,SEC names; ordinary lowercase word in 99 other companies' 10-Ks
+K1506307,KINDER MORGAN,company,False,SEC names
+K1506307,KINDER MORGAN HOLDCO,company,False,SEC names
+K1510295,MARATHON PETROLEUM,company,False,SEC names
+K1512673,BLOCK,company,True,SEC names; ordinary lowercase word in 297 other companies' 10-Ks
+K1512673,SQUARE,company,True,SEC names; ordinary lowercase word in 505 other companies' 10-Ks
+K1513761,NORWEGIAN CRUISE LINE,company,False,SEC names
+K1513761,NORWEGIAN CRUISE LINE HOLDINGS,company,False,SEC names
+K1518832,WPX ENERGY,company,False,SEC names
+K1519751,FORTUNE BRANDS HOME & SECURITY,company,False,SEC names
+K1519751,FORTUNE BRANDS INNOVATIONS,company,False,SEC names
+K1521332,APTIV,company,False,SEC names
+K1521332,DELPHI AUTOMOTIVE,company,False,SEC names
+K1524472,ITT WCO,company,False,SEC names
+K1524472,XYLEM,company,False,SEC names
+K1526520,TRIPADVISOR,company,False,SEC names
+K1530721,CAPRI,company,False,SEC names
+K1530721,CAPRI HOLDINGS,company,False,SEC names
+K1530721,MICHAEL KORS,company,False,SEC names
+K1530721,MICHAEL KORS HOLDINGS,company,False,SEC names
+K1534701,PHILLIPS 66,company,False,SEC names
+K1535527,CROWDSTRIKE,company,False,SEC names
+K1535527,CROWDSTRIKE HOLDINGS,company,False,SEC names
+K1539838,DIAMONDBACK ENERGY,company,False,SEC names
+K1543151,UBER TECHNOLOGIES,company,False,SEC names
+K1545158,KRAFT FOODS,company,False,SEC names
+K1545158,KRAFT FOODS GROUP,company,False,SEC names
+K1546640,ADT,company,False,SEC names
+K1551152,ABBVIE,company,False,SEC names
+K1551182,EATON,company,False,SEC names
+K1555280,ZOETIS,company,False,SEC names
+K1559720,AIRBNB,company,False,SEC names
+K1561550,DATADOG,company,False,SEC names
+K1564708,NEWS,company,True,SEC names; ordinary lowercase word in 200 other companies' 10-Ks
+K1564708,NEWSCORP,company,False,SEC names
+K1567892,KEENOVA THERAPEUTICS,company,False,SEC names
+K1567892,MALLINCKRODT,company,False,SEC names
+K1579241,ALLEGION,company,False,SEC names
+K1585689,HILTON WORLDWIDE,company,False,SEC names
+K1585689,HILTON WORLDWIDE HOLDINGS,company,False,SEC names
+K1590895,CAESARS ENTERTAINMENT,company,False,SEC names
+K1590895,ECLAIR,company,False,SEC names
+K1590895,ECLAIR HOLDINGS,company,False,SEC names
+K1590895,ELDORADO RESORTS,company,False,SEC names
+K1590955,PAYCOM SOFTWARE,company,False,SEC names
+K1593034,ENDO,company,False,SEC names
+K1593034,ENDO INTERNATIONAL,company,False,SEC names
+K1593538,NAVIENT,company,False,SEC names
+K1596532,ARISTA NETWORKS,company,False,SEC names
+K1596783,CATALENT,company,False,SEC names
+K1596783,PTS,company,True,SEC names; ordinary lowercase word in 38 other companies' 10-Ks
+K1596783,PTS HOLDINGS,company,False,SEC names
+K1598014,IHS MARKIT,company,False,SEC names
+K1598014,MARKIT,company,False,SEC names
+K1601046,KEYSIGHT TECHNOLOGIES,company,False,SEC names
+K1601712,SYNCHRONY,company,False,SEC names
+K1601712,SYNCHRONY FINANCIAL,company,False,SEC names
+K1604778,QORVO,company,False,SEC names
+K1604778,ROCKY,company,False,SEC names
+K1604778,ROCKY HOLDING,company,False,SEC names
+K1609711,GODADDY,company,False,SEC names
+K1620546,BAXALTA,company,False,SEC names
+K1629995,COLUMBIA PIPELINE,company,False,SEC names
+K1629995,COLUMBIA PIPELINE GROUP,company,False,SEC names
+K1633917,PAYPAL,company,False,SEC names
+K1633917,PAYPAL HOLDINGS,company,False,SEC names
+K1633978,LUMENTUM,company,False,SEC names
+K1633978,LUMENTUM HOLDINGS,company,False,SEC names
+K1636023,ROME-MILAN,company,False,SEC names
+K1636023,ROME-MILAN HOLDINGS,company,False,SEC names
+K1636023,WESTROCK,company,False,SEC names
+K1636023,WHISKEY HOLDCO,company,False,SEC names
+K1636023,WRKCO,company,False,SEC names
+K1637459,H.J HEINZ,company,False,SEC names
+K1637459,H.J HEINZ HOLDING,company,False,SEC names
+K1637459,KRAFT HEINZ,company,False,SEC names
+K1645590,HEWLETT PACKARD ENTERPRISE,company,False,SEC names
+K1646383,COMPUTER SCIENCES GOVERNMENT SERVICES,company,False,SEC names
+K1646383,CSRA,company,False,SEC names
+K1659166,FORTIVE,company,False,SEC names
+K1671933,TRADE DESK,company,False,SEC names
+K16732,CAMPBELL SOUP,company,False,SEC names
+K16732,CAMPBELL'S,company,False,SEC names
+K1678531,AMETHYST,company,False,SEC names
+K1678531,ENVISION HEALTHCARE,company,False,SEC names
+K1679273,LAMB WESTON,company,False,SEC names
+K1679273,LAMB WESTON HOLDINGS,company,False,SEC names
+K1679788,COINBASE GLOBAL,company,False,SEC names
+K1682852,MODERNA,company,False,SEC names
+K1682852,MODERNA THERAPEUTICS,company,False,SEC names
+K1685040,BRIGHTHOUSE,company,False,SEC names
+K1685040,BRIGHTHOUSE FINANCIAL,company,False,SEC names
+K1687229,INVITATION HOMES,company,False,SEC names
+K1690820,CARVANA,company,False,SEC names
+K16918,CANANDAIGUA BRANDS,company,False,SEC names
+K16918,CANANDAIGUA WINE,company,False,SEC names
+K16918,CONSTELLATION BRANDS,company,False,SEC names
+K1692819,VISTRA,company,False,SEC names
+K1692819,VISTRA ENERGY,company,False,SEC names
+K1699150,GARDNER DENVER,company,False,SEC names
+K1699150,GARDNER DENVER HOLDINGS,company,False,SEC names
+K1699150,INGERSOLL RAND,company,False,SEC names
+K1701605,BAKER HUGHES,company,False,SEC names
+K1701605,BAKER HUGHES A GE,company,False,SEC names
+K1701605,BEAR NEWCO,company,False,SEC names
+K1705696,VICI PROPERTIES,company,False,SEC names
+K1707925,LINDE,company,False,SEC names
+K1707925,ZAMALIGHT,company,False,SEC names
+K1711269,EVERGY,company,False,SEC names
+K1711269,MONARCH ENERGY,company,False,SEC names
+K1711269,MONARCH ENERGY HOLDING,company,False,SEC names
+K1725057,CERIDIAN HCM,company,False,SEC names
+K1725057,CERIDIAN HCM HOLDING,company,False,SEC names
+K1725057,DAYFORCE,company,False,SEC names
+K1748790,AMCOR,company,False,SEC names
+K1748790,ARCTIC JERSEY,company,False,SEC names
+K1751008,APPLOVIN,company,False,SEC names
+K1751788,DOW,company,False,SEC names
+K1751788,DOW HOLDINGS,company,False,SEC names
+K1754301,FOX,company,False,SEC names
+K1755672,CORTEVA,company,False,SEC names
+K1757898,STERIS,company,False,SEC names
+K1781335,OTIS WORLDWIDE,company,False,SEC names
+K1783180,CARRIER GLOBAL,company,False,SEC names
+K1783879,ROBINHOOD MARKETS,company,False,SEC names
+K1786842,TTF,company,False,SEC names
+K1786842,TTF HOLDINGS,company,False,SEC names
+K1786842,VONTIER,company,False,SEC names
+K1792044,UPJOHN,company,False,SEC names
+K1792044,VIATRIS,company,False,SEC names
+K1792789,DOORDASH,company,False,SEC names
+K1800,ABBOTT LABORATORIES,company,False,SEC names
+K1811074,TEXAS PACIFIC LAND,company,False,SEC names
+K1821825,ORGANON,company,False,SEC names
+K18230,CATERPILLAR,company,False,SEC names
+K1858681,APOLLO GLOBAL MANAGEMENT,company,False,SEC names
+K1858681,TANGO,company,False,SEC names
+K1858681,TANGO HOLDINGS,company,False,SEC names
+K1868275,CONSTELLATION ENERGY,company,False,SEC names
+K1868275,CONSTELLATION NEWHOLDCO,company,False,SEC names
+K18926,CENTURY TELEPHONE,company,False,SEC names
+K18926,CENTURY TELEPHONE ENTERPRISES,company,False,SEC names
+K18926,CENTURYLINK,company,False,SEC names
+K18926,CENTURYTEL,company,False,SEC names
+K18926,LUMEN TECHNOLOGIES,company,False,SEC names
+K1932393,GE HEALTHCARE,company,False,SEC names
+K1932393,GE HEALTHCARE HOLDING,company,False,SEC names
+K1932393,GE HEALTHCARE TECHNOLOGIES,company,False,SEC names
+K1944048,JNTL,company,False,SEC names
+K1944048,KENVUE,company,False,SEC names
+K19617,CHASE MANHATTAN,company,False,SEC names
+K19617,CHEMICAL BANKING,company,False,SEC names
+K19617,J P MORGAN CHASE,company,False,SEC names
+K19617,JPMORGAN CHASE,company,False,SEC names
+K1964738,3M HEALTH CARE,company,False,SEC names
+K1964738,SOLVENTUM,company,False,SEC names
+K1967680,VERALTO,company,False,SEC names
+K1973266,TKO,company,False,SEC names
+K1973266,TKO GROUP HOLDINGS,company,False,SEC names
+K1973266,WHALE,company,False,SEC names
+K1996810,GE VERNOVA,company,False,SEC names
+K1996862,BUNGE GLOBAL,company,False,SEC names
+K200406,JOHNSON & JOHNSON,company,False,SEC names
+K200406,JOHNSON & JOHNSON ET AL,company,False,SEC names
+K2005951,SMURFIT WESTROCK,company,False,SEC names
+K2011286,AMAZON HOLDCO,company,False,SEC names
+K2011286,AMENTUM,company,False,SEC names
+K2011286,AMENTUM HOLDINGS,company,False,SEC names
+K202058,HARRIS,company,False,SEC names
+K202058,L3HARRIS TECHNOLOGIES,company,False,SEC names
+K2023554,SANDISK,company,False,SEC names
+K20286,CINCINNATI,company,False,SEC names
+K20286,CINCINNATI FINANCIAL,company,False,SEC names
+K203077,ST JUDE MEDICAL,company,False,SEC names
+K203527,VARIAN ASSOCIATES,company,False,SEC names
+K203527,VARIAN MEDICAL SYSTEMS,company,False,SEC names
+K2041610,PARAMOUNT SKYDANCE,company,False,SEC names
+K2041610,PLUTO GLOBAL,company,False,SEC names
+K2041610,SKYDANCE,company,False,SEC names
+K20520,CITIZENS COMMUNICATIONS,company,False,SEC names
+K20520,CITIZENS UTILITIES,company,False,SEC names
+K20520,FRONTIER COMMUNICATIONS,company,False,SEC names
+K20520,FRONTIER COMMUNICATIONS PARENT,company,False,SEC names
+K2058873,NOVUS SPINCO 1,company,False,SEC names
+K2058873,QNITY ELECTRONICS,company,False,SEC names
+K2082247,FEDEX FREIGHT,company,False,SEC names
+K2082247,FEDEX FREIGHT HOLDING,company,False,SEC names
+K21076,CLOROX,company,False,SEC names
+K21344,COCA COLA,company,False,SEC names
+K21665,COLGATE PALMOLIVE,company,False,SEC names
+K217346,TEXTRON,company,False,SEC names
+K23082,COMPUTER SCIENCES,company,False,SEC names
+K23082,DXC TECHNOLOGY,company,False,SEC names
+K23082,EVERETT SPINCO,company,False,SEC names
+K23217,CONAGRA,company,False,SEC names
+K23217,CONAGRA BRANDS,company,False,SEC names
+K23217,CONAGRA FOODS,company,False,SEC names
+K24545,COORS ADOLPH,company,False,SEC names
+K24545,MOLSON COORS BEVERAGE,company,False,SEC names
+K24545,MOLSON COORS BREWING,company,False,SEC names
+K24741,CORNING,company,False,SEC names
+K2488,ADVANCED MICRO DEVICES,company,False,SEC names
+K26172,CUMMINS,company,False,SEC names
+K26172,CUMMINS ENGINE,company,False,SEC names
+K27419,DAYTON HUDSON,company,False,SEC names
+K27419,TARGET,company,True,SEC names; ordinary lowercase word in 730 other companies' 10-Ks
+K277135,GRAINGER W W,company,False,SEC names
+K277135,W.W GRAINGER,company,False,SEC names
+K277948,CSX,company,False,SEC names
+K27904,DELTA AIR LINES,company,False,SEC names
+K28412,COMERICA,company,False,SEC names
+K29534,DOLLAR GENERAL,company,False,SEC names
+K29669,DONNELLEY R R & SONS,company,False,SEC names
+K29669,RR DONNELLEY & SONS,company,False,SEC names
+K2969,AIR PRODUCTS & CHEMICALS,company,False,SEC names
+K29905,DOVER,company,False,SEC names
+K29915,DOW CHEMICAL,company,False,SEC names
+K29989,OMNICOM,company,False,SEC names
+K29989,OMNICOM GROUP,company,False,SEC names
+K30554,DOWDUPONT,company,False,SEC names
+K30554,DUPONT DE NEMOURS,company,False,SEC names
+K30554,DUPONT E I DE NEMOURS,company,False,SEC names
+K30554,EIDP,company,False,SEC names
+K30625,DURCO,company,False,SEC names
+K30625,DURCO INTERNATIONAL,company,False,SEC names
+K30625,DURIRON,company,False,SEC names
+K30625,FLOWSERVE,company,False,SEC names
+K310158,MERCK,company,False,SEC names
+K310158,SCHERING PLOUGH,company,False,SEC names
+K310764,STRYKER,company,False,SEC names
+K313616,DANAHER,company,False,SEC names
+K313927,CHURCH & DWIGHT,company,False,SEC names
+K31462,ECOLAB,company,False,SEC names
+K314808,ENERGY SERVICE,company,False,SEC names
+K314808,ENSCO,company,False,SEC names
+K314808,ENSCO INTERNATIONAL,company,False,SEC names
+K314808,ENSCO ROWAN,company,False,SEC names
+K314808,VALARIS,company,False,SEC names
+K315189,DEERE,company,False,SEC names
+K315213,HALF ROBERT,company,False,SEC names
+K315213,HALF ROBERT INTERNATIONAL,company,False,SEC names
+K315213,ROBERT HALF,company,False,SEC names
+K315213,ROBERT HALF INTERNATIONAL,company,False,SEC names
+K315293,AON,company,False,SEC names
+K315852,LOMAK PETROLEUM,company,False,SEC names
+K315852,RANGE RESOURCES,company,False,SEC names
+K316206,HOTEL INVESTORS,company,False,SEC names
+K316206,STARWOOD HOTEL & RESORTS WORLDWIDE,company,False,SEC names
+K316206,STARWOOD HOTELS & RESORTS WORLDWIDE,company,False,SEC names
+K316206,STARWOOD LODGING,company,False,SEC names
+K316709,SCHWAB CHARLES,company,False,SEC names
+K31791,EG&G,company,False,SEC names
+K31791,PERKINELMER,company,False,SEC names
+K31791,REVVITY,company,False,SEC names
+K318154,AMGEN,company,False,SEC names
+K319201,KLA,company,False,SEC names
+K319201,KLA INSTRUMENTS,company,False,SEC names
+K319201,KLA TENCOR,company,False,SEC names
+K320187,NIKE,company,False,SEC names
+K320193,APPLE,company,False,SEC names
+K320193,APPLE COMPUTER,company,False,SEC names
+K320193,APPLE COMPUTER FA,company,False,SEC names
+K320335,GLOBE LIFE,company,False,SEC names
+K320335,TORCHMARK,company,False,SEC names
+K32604,EMERSON ELECTRIC,company,False,SEC names
+K33185,EQUIFAX,company,False,SEC names
+K33213,EQT,company,False,SEC names
+K33213,EQUITABLE RESOURCES,company,False,SEC names
+K34088,EXXON,company,False,SEC names
+K34088,EXXON MOBIL,company,False,SEC names
+K34088,EXXONMOBIL,company,False,SEC names
+K34088,EXXONMOBIL HOLDINGS,company,False,SEC names
+K34408,FAMILY DOLLAR STORES,company,False,SEC names
+K34903,FEDERAL REALTY INVESTMENT,company,False,SEC names
+K34903,FEDERAL REALTY INVESTMENT TRUST,company,False,SEC names
+K350563,TECO ENERGY,company,False,SEC names
+K350698,AUTONATION,company,False,SEC names
+K350698,REPUBLIC,company,False,SEC names
+K350698,REPUBLIC INDUSTRIES,company,False,SEC names
+K350698,REPUBLIC WASTE,company,False,SEC names
+K350698,REPUBLIC WASTE INDUSTRIES,company,False,SEC names
+K352541,ALLIANT ENERGY,company,False,SEC names
+K352541,INTERSTATE ENERGY,company,False,SEC names
+K352541,WPL,company,False,SEC names
+K352541,WPL HOLDINGS,company,False,SEC names
+K352915,UNIVERSAL HEALTH SERVICES,company,False,SEC names
+K353944,INTERNATIONAL GAME TECHNOLOGY,company,False,SEC names
+K354190,ARTHUR J GALLAGHER,company,False,SEC names
+K354190,GALLAGHER ARTHUR J,company,False,SEC names
+K354908,FLIR SYSTEMS,company,False,SEC names
+K354908,TELEDYNE FLIR,company,False,SEC names
+K354950,HOME DEPOT,company,False,SEC names
+K35527,FIFTH THIRD,company,False,SEC names
+K35527,FIFTH THIRD BANCORP,company,False,SEC names
+K356028,CA,company,True,SEC names; general word or two letters
+K356028,COMPUTER ASSOCIATES,company,False,SEC names
+K356028,COMPUTER ASSOCIATES INTERNATIONAL,company,False,SEC names
+K36104,FIRST BANK SYSTEM,company,False,SEC names
+K36104,US BANCORP \DE\,company,False,SEC names
+K36270,FIRST EMPIRE STATE,company,False,SEC names
+K36270,M&T BANK,company,False,SEC names
+K36966,FIRST HORIZON,company,False,SEC names
+K36966,FIRST HORIZON NATIONAL,company,False,SEC names
+K36966,FIRST TENNESSEE NATIONAL,company,False,SEC names
+K37785,FMC,company,False,SEC names
+K37996,FORD MOTOR,company,False,SEC names
+K38074,FOREST LABORATORIES,company,False,SEC names
+K38074,TANGO MERGER SUB 2,company,False,SEC names
+K38777,FRANKLIN RESOURCES,company,False,SEC names
+K38777,FRANKLIN TEMPLETON,company,False,SEC names
+K39899,GANNETT,company,False,SEC names
+K39899,TEGNA,company,False,SEC names
+K39911,GAP,company,True,SEC names; ordinary lowercase word in 134 other companies' 10-Ks
+K40533,GENERAL DYNAMICS,company,False,SEC names
+K40545,GENERAL ELECTRIC,company,False,SEC names
+K40704,GENERAL MILLS,company,False,SEC names
+K40987,GENUINE PARTS,company,False,SEC names
+K4127,ALPHA,company,True,SEC names; ordinary lowercase word in 22 other companies' 10-Ks
+K4127,ALPHA INDUSTRIES,company,False,SEC names
+K4127,SKYWORKS SOLUTIONS,company,False,SEC names
+K42542,GOODRICH,company,False,SEC names
+K42542,GOODRICH B F,company,False,SEC names
+K42582,GOODYEAR TIRE & RUBBER,company,False,SEC names
+K4281,ALCOA,company,False,SEC names
+K4281,ALUMINUM OF AMERICA,company,False,SEC names
+K4281,ARCONIC,company,False,SEC names
+K4281,HOWMET AEROSPACE,company,False,SEC names
+K4447,AMERADA HESS,company,False,SEC names
+K4447,HESS,company,False,SEC names
+K45012,HALLIBURTON,company,False,SEC names
+K46080,HASBRO,company,False,SEC names
+K46640,HEINZ H J,company,False,SEC names
+K46640,KRAFT HEINZ FOODS,company,False,SEC names
+K46765,HELMERICH & PAYNE,company,False,SEC names
+K47111,HERSHEY,company,False,SEC names
+K47111,HERSHEY FOODS,company,False,SEC names
+K47217,HEWLETT PACKARD,company,False,SEC names
+K47217,HP,company,True,SEC names; general word or two letters
+K48039,HOLLY,company,False,SEC names
+K48039,HOLLYFRONTIER,company,False,SEC names
+K48465,HORMEL FOODS,company,False,SEC names
+K48465,HORMEL GEO A,company,False,SEC names
+K48898,HUBBELL,company,False,SEC names
+K4904,AMERICAN ELECTRIC POWER,company,False,SEC names
+K49071,HUMANA,company,False,SEC names
+K49196,HUNTINGTON BANCSHARES,company,False,SEC names
+K4962,AMERICAN EXPRESS,company,False,SEC names
+K4977,AFLAC,company,False,SEC names
+K49826,ILLINOIS TOOL WORKS,company,False,SEC names
+K50104,ANDEAVOR,company,False,SEC names
+K50104,TESORO,company,False,SEC names
+K50104,TESORO PETROLEUM,company,False,SEC names
+K50863,INTEL,company,False,SEC names
+K51143,INTERNATIONAL BUSINESS MACHINES,company,False,SEC names
+K51253,INTERNATIONAL FLAVORS & FRAGRANCES,company,False,SEC names
+K51434,INTERNATIONAL PAPER,company,False,SEC names
+K51644,INTERPUBLIC GROUP OF,company,False,SEC names
+K51644,INTERPUBLIC GROUP OF COMPANIES,company,False,SEC names
+K5272,AMERICAN,company,True,SEC names; general word or two letters
+K5272,AMERICAN INTERNATIONAL GROUP,company,False,SEC names
+K52988,JACOBS ENGINEERING,company,False,SEC names
+K52988,JACOBS ENGINEERING GROUP,company,False,SEC names
+K52988,JACOBS SOLUTIONS,company,False,SEC names
+K54480,KANSAS CITY SOUTHERN,company,False,SEC names
+K54480,KANSAS CITY SOUTHERN INDUSTRIES,company,False,SEC names
+K55067,KELLANOVA,company,False,SEC names
+K55067,KELLOGG,company,False,SEC names
+K5513,PROVIDENT,company,False,SEC names
+K5513,PROVIDENT COMPANIES,company,False,SEC names
+K5513,PROVIDENT LIFE & ACCIDENT INSURANCE OF AMERICA,company,False,SEC names
+K5513,UNUM,company,False,SEC names
+K5513,UNUM GROUP,company,False,SEC names
+K5513,UNUMPROVIDENT,company,False,SEC names
+K55785,KIMBERLY CLARK,company,False,SEC names
+K56873,KROGER,company,False,SEC names
+K58492,LEGGETT & PLATT,company,False,SEC names
+K59478,ELI LILLY,company,False,SEC names
+K59478,LILLY ELI,company,False,SEC names
+K59478,LILLY ELI & ET AL,company,False,SEC names
+K59558,LINCOLN NATIONAL,company,False,SEC names
+K59558,LINCOLN NATIONAL ET AL,company,False,SEC names
+K60086,LOEWS,company,False,SEC names
+K60667,LOWES,company,False,SEC names
+K60667,LOWES COMPANIES,company,False,SEC names
+K6201,AMERICAN AIRLINES,company,False,SEC names
+K6201,AMERICAN AIRLINES GROUP,company,False,SEC names
+K6201,AMR,company,False,SEC names
+K62709,MARSH & MCLENNAN,company,False,SEC names
+K62709,MARSH & MCLENNAN COMPANIES,company,False,SEC names
+K6281,ANALOG DEVICES,company,False,SEC names
+K62996,MASCO,company,False,SEC names
+K63276,MATTEL,company,False,SEC names
+K63754,MCCORMICK,company,False,SEC names
+K63908,MCDONALDS,company,False,SEC names
+K64040,MCGRAW HILL,company,False,SEC names
+K64040,MCGRAW HILL FINANCIAL,company,False,SEC names
+K64040,MCGRAW-HILL,company,False,SEC names
+K64040,MCGRAW-HILL COMPANIES,company,False,SEC names
+K64040,S&P GLOBAL,company,False,SEC names
+K64670,MEDTRONIC,company,False,SEC names
+K64670,MEDTRONIC HOLDINGS,company,False,SEC names
+K64803,CVS,company,False,SEC names
+K64803,CVS CAREMARK,company,False,SEC names
+K64803,CVS EMARK,company,False,SEC names
+K64803,CVS HEALTH,company,False,SEC names
+K64803,MELVILLE,company,False,SEC names
+K65984,ENTERGY,company,False,SEC names
+K66740,3M,company,False,SEC names
+K66740,MINNESOTA MINING & MANUFACTURING,company,False,SEC names
+K67472,MOLEX,company,False,SEC names
+K6769,APA,company,False,SEC names
+K6769,APACHE,company,False,SEC names
+K68505,MOTOROLA,company,False,SEC names
+K68505,MOTOROLA SOLUTIONS,company,False,SEC names
+K69499,MOON B.V,company,False,SEC names
+K69499,MYLAN,company,False,SEC names
+K69499,MYLAN II B.V,company,False,SEC names
+K69499,MYLAN LABORATORIES,company,False,SEC names
+K6951,APPLIED MATERIALS,company,False,SEC names
+K701221,CIGNA,company,False,SEC names
+K701221,CIGNA GROUP,company,False,SEC names
+K701221,CIGNA HOLDING,company,False,SEC names
+K701221,HALFMOON PARENT,company,False,SEC names
+K701985,BATH & BODY WORKS,company,False,SEC names
+K701985,BRANDS,company,True,SEC names; ordinary lowercase word in 428 other companies' 10-Ks
+K701985,L BRANDS,company,False,SEC names
+K702165,NORFOLK SOUTHERN,company,False,SEC names
+K70318,NATIONAL MEDICAL,company,False,SEC names
+K70318,NATIONAL MEDICAL ENTERPRISES,company,False,SEC names
+K70318,TENET HEALTHCARE,company,False,SEC names
+K703360,LSI,company,False,SEC names
+K703360,LSI LOGIC,company,False,SEC names
+K704051,LEGG MASON,company,False,SEC names
+K707549,LAM RESEARCH,company,False,SEC names
+K7084,ARCHER DANIELS MIDLAND,company,False,SEC names
+K7084,ARCHER-DANIELS-MIDLAND,company,False,SEC names
+K70858,BANK OF AMERICA,company,False,SEC names
+K70858,BANKAMERICA,company,False,SEC names
+K70858,NATIONSBANK,company,False,SEC names
+K711404,COOPER,company,False,SEC names
+K711404,COOPER COMPANIES,company,False,SEC names
+K712515,ELECTRONIC ARTS,company,False,SEC names
+K713676,PNC BANK,company,False,SEC names
+K713676,PNC FINANCIAL SERVICES,company,False,SEC names
+K713676,PNC FINANCIAL SERVICES GROUP,company,False,SEC names
+K715957,DOMINION ENERGY,company,False,SEC names
+K715957,DOMINION RESOURCES,company,False,SEC names
+K717423,MURPHY OIL,company,False,SEC names
+K718877,ACTIVISION,company,False,SEC names
+K718877,ACTIVISION BLIZZARD,company,False,SEC names
+K719739,SILICON VALLEY BANCSHARES,company,False,SEC names
+K719739,SVB,company,False,SEC names
+K719739,SVB FINANCIAL GROUP,company,False,SEC names
+K719955,WILLIAMS SONOMA,company,False,SEC names
+K720005,RAYMOND JAMES,company,False,SEC names
+K720005,RAYMOND JAMES FINANCIAL,company,False,SEC names
+K721371,CARDINAL DISTRIBUTION,company,False,SEC names
+K721371,CARDINAL HEALTH,company,False,SEC names
+K721683,TOTAL SYSTEM SERVICES,company,False,SEC names
+K72207,NOBLE AFFILIATES,company,False,SEC names
+K72207,NOBLE ENERGY,company,False,SEC names
+K723125,MICRON TECHNOLOGY,company,False,SEC names
+K723254,CINTAS,company,False,SEC names
+K72331,NORDSON,company,False,SEC names
+K72333,NORDSTROM,company,False,SEC names
+K723531,PAYCHEX,company,False,SEC names
+K726728,REALTY INCOME,company,False,SEC names
+K726958,CASEYS GENERAL STORES,company,False,SEC names
+K72741,EVERSOURCE ENERGY,company,False,SEC names
+K72741,NORTHEAST UTILITIES,company,False,SEC names
+K72741,NORTHEAST UTILITIES SYSTEM,company,False,SEC names
+K728535,HUNT J B TRANSPORT SERVICES,company,False,SEC names
+K72903,NORTHERN STATES POWER,company,False,SEC names
+K72903,XCEL ENERGY,company,False,SEC names
+K72971,NORWEST,company,False,SEC names
+K72971,WELLS FARGO,company,False,SEC names
+K730464,ADTALEM GLOBAL EDUCATION,company,False,SEC names
+K730464,COVISTA,company,False,SEC names
+K730464,DEVRY,company,False,SEC names
+K730464,DEVRY EDUCATION,company,False,SEC names
+K730464,DEVRY EDUCATION GROUP,company,False,SEC names
+K73124,NORTHERN,company,True,SEC names; general word or two letters
+K73124,NORTHERN TRUST,company,False,SEC names
+K731766,UNITED HEALTHCARE,company,False,SEC names
+K731766,UNITEDHEALTH,company,False,SEC names
+K731766,UNITEDHEALTH GROUP,company,False,SEC names
+K731802,ATMOS ENERGY,company,False,SEC names
+K732712,BELL ATLANTIC,company,False,SEC names
+K732712,VERIZON COMMUNICATIONS,company,False,SEC names
+K732717,AT&T,company,False,SEC names
+K732717,SBC COMMUNICATIONS,company,False,SEC names
+K732717,SOUTHWESTERN BELL,company,False,SEC names
+K73309,NUCOR,company,False,SEC names
+K7332,SOUTHWESTERN ENERGY,company,False,SEC names
+K740260,VENCOR,company,False,SEC names
+K740260,VENTAS,company,False,SEC names
+K74208,UDR,company,False,SEC names
+K74208,UNITED DOMINION REALTY,company,False,SEC names
+K74208,UNITED DOMINION REALTY TRUST,company,False,SEC names
+K743316,MAXIM INTEGRATED PRODUCTS,company,False,SEC names
+K743988,XILINX,company,False,SEC names
+K745732,ROSS STORES,company,False,SEC names
+K746515,EXPEDITORS INTERNATIONAL OF WASHINGTON,company,False,SEC names
+K749251,GARTNER,company,False,SEC names
+K749251,GARTNER GROUP,company,False,SEC names
+K750556,SUNTRUST BANKS,company,False,SEC names
+K753308,FPL,company,False,SEC names
+K753308,FPL GROUP,company,False,SEC names
+K753308,NEXTERA ENERGY,company,False,SEC names
+K75362,PACCAR,company,False,SEC names
+K754737,SCANA,company,False,SEC names
+K75677,PACKAGING OF AMERICA,company,False,SEC names
+K75829,PALL,company,False,SEC names
+K759944,CITIZENS,company,True,SEC names; ordinary lowercase word in 155 other companies' 10-Ks
+K759944,CITIZENS FINANCIAL GROUP,company,False,SEC names
+K76334,PARKER HANNIFIN,company,False,SEC names
+K76334,PARKER-HANNIFIN,company,False,SEC names
+K764065,CLEVELAND CLIFFS,company,False,SEC names
+K764065,CLEVELAND-CLIFFS,company,False,SEC names
+K764065,CLIFFS NATURAL RESOURCES,company,False,SEC names
+K764180,ALTRIA,company,False,SEC names
+K764180,ALTRIA GROUP,company,False,SEC names
+K764180,PHILIP MORRIS,company,False,SEC names
+K764180,PHILIP MORRIS COMPANIES,company,False,SEC names
+K764478,BEST BUY,company,False,SEC names
+K764622,PINNACLE WEST CAPITAL,company,False,SEC names
+K765880,HCP,company,False,SEC names
+K765880,HEALTH CARE PROPERTY INVESTORS,company,False,SEC names
+K765880,HEALTHPEAK PROPERTIES,company,False,SEC names
+K766421,ALASKA AIR,company,False,SEC names
+K766421,ALASKA AIR GROUP,company,False,SEC names
+K766704,HEALTH CARE REIT,company,False,SEC names
+K766704,WELLTOWER,company,False,SEC names
+K768251,ALTERA,company,False,SEC names
+K768835,BIG LOTS,company,False,SEC names
+K768835,CONSOLIDATED STORES,company,False,SEC names
+K768835,FORMER BL STORES,company,False,SEC names
+K769397,AUTODESK,company,False,SEC names
+K77360,PENTAIR,company,False,SEC names
+K773840,ALLIED SIGNAL,company,False,SEC names
+K773840,ALLIEDSIGNAL,company,False,SEC names
+K773840,HONEYWELL,company,False,SEC names
+K773840,HONEYWELL INTERNATIONAL,company,False,SEC names
+K773910,ANADARKO PETROLEUM,company,False,SEC names
+K77476,PEPSICO,company,False,SEC names
+K779152,HENRY JACK & ASSOCIATES,company,False,SEC names
+K779152,JACK HENRY & ASSOCIATES,company,False,SEC names
+K78003,PFIZER,company,False,SEC names
+K78239,PHILLIPS VAN HEUSEN,company,False,SEC names
+K78239,PVH,company,False,SEC names
+K783280,DUKE REALTY,company,False,SEC names
+K783280,DUKE REALTY INVESTMENTS,company,False,SEC names
+K783280,DUKE WEEKS REALTY,company,False,SEC names
+K783325,WEC ENERGY,company,False,SEC names
+K783325,WEC ENERGY GROUP,company,False,SEC names
+K783325,WISCONSIN ENERGY,company,False,SEC names
+K78814,PITNEY BOWES,company,False,SEC names
+K788784,PUBLIC SERVICE ENTERPRISE,company,False,SEC names
+K788784,PUBLIC SERVICE ENTERPRISE GROUP,company,False,SEC names
+K789019,MICROSOFT,company,False,SEC names
+K789073,AMERICAN BRANDS,company,False,SEC names
+K789073,BEAM,company,True,SEC names; ordinary lowercase word in 22 other companies' 10-Ks
+K789073,BEAM SUNTORY,company,False,SEC names
+K789073,FORTUNE BRANDS,company,False,SEC names
+K789570,MGM GRAND,company,False,SEC names
+K789570,MGM MIRAGE,company,False,SEC names
+K789570,MGM RESORTS,company,False,SEC names
+K789570,MGM RESORTS INTERNATIONAL,company,False,SEC names
+K790070,EMC,company,False,SEC names
+K791519,STAPLES,company,True,SEC names; ordinary lowercase word in 16 other companies' 10-Ks
+K791907,LINEAR TECHNOLOGY,company,False,SEC names
+K79282,BROWN & BROWN,company,False,SEC names
+K79282,POE & BROWN,company,False,SEC names
+K793952,HARLEY DAVIDSON,company,False,SEC names
+K793952,HARLEY-DAVIDSON,company,False,SEC names
+K794323,KIEWIT PETER SONS,company,False,SEC names
+K794323,LEVEL 3 COMMUNICATIONS,company,False,SEC names
+K794323,LEVEL 3 PARENT,company,False,SEC names
+K794367,FEDERATED DEPARTMENT STORES,company,False,SEC names
+K794367,MACY'S,company,False,SEC names
+K796343,ADOBE,company,False,SEC names
+K796343,ADOBE SYSTEMS,company,False,SEC names
+K797468,OCCIDENTAL PETROLEUM,company,False,SEC names
+K798354,FISERV,company,False,SEC names
+K79879,PPG,company,False,SEC names
+K79879,PPG INDUSTRIES,company,False,SEC names
+K79958,PRECISION CASTPARTS,company,False,SEC names
+K800459,HARMAN,company,False,SEC names
+K800459,HARMAN INTERNATIONAL INDUSTRIES,company,False,SEC names
+K801898,HARNISCHFEGER,company,False,SEC names
+K801898,HARNISCHFEGER INDUSTRIES,company,False,SEC names
+K801898,JOY GLOBAL,company,False,SEC names
+K804212,AIRGAS,company,False,SEC names
+K80424,PROCTER & GAMBLE,company,False,SEC names
+K804328,QUALCOMM,company,False,SEC names
+K804753,CERNER,company,False,SEC names
+K80661,PROGRESSIVE,company,True,SEC names; ordinary lowercase word in 90 other companies' 10-Ks
+K808362,BAKER HUGHES,company,False,SEC names
+K808362,BAKER HUGHES A GE,company,False,SEC names
+K808362,BAKER HUGHES HOLDINGS,company,False,SEC names
+K811156,CMS ENERGY,company,False,SEC names
+K812074,O-I GLASS,company,False,SEC names
+K812074,OWENS ILLINOIS,company,False,SEC names
+K813672,CADENCE DESIGN SYSTEMS,company,False,SEC names
+K813828,CBS,company,False,SEC names
+K813828,PARAMOUNT GLOBAL,company,False,SEC names
+K813828,VIACOM,company,False,SEC names
+K813828,VIACOMCBS,company,False,SEC names
+K814453,NEWELL,company,False,SEC names
+K814453,NEWELL BRANDS,company,False,SEC names
+K814453,NEWELL RUBBERMAID,company,False,SEC names
+K814547,FAIR ISAAC,company,False,SEC names
+K815094,ABIOMED,company,False,SEC names
+K815097,CARNIVAL,company,False,SEC names
+K815097,CARNIVAL CRUISE LINES,company,False,SEC names
+K815556,FASTENAL,company,False,SEC names
+K816284,CELGENE,company,False,SEC names
+K816761,TERADATA,company,False,SEC names
+K818479,DENTSPLY,company,False,SEC names
+K818479,DENTSPLY INTERNATIONAL,company,False,SEC names
+K818479,DENTSPLY SIRONA,company,False,SEC names
+K820027,AMERICAN EXPRESS,company,False,SEC names
+K820027,AMERICAN EXPRESS FINANCIAL,company,False,SEC names
+K820027,AMERICAN EXPRESS FINANCIAL ADVISORS,company,False,SEC names
+K820027,AMERIPRISE,company,False,SEC names
+K820027,AMERIPRISE FINANCIAL,company,False,SEC names
+K820027,IDS,company,False,SEC names
+K820027,IDS FINANCIAL,company,False,SEC names
+K820096,PERRIGO,company,False,SEC names
+K820313,AMPHENOL,company,False,SEC names
+K820318,COHERENT,company,False,SEC names
+K820318,II-VI,company,False,SEC names
+K821189,ENRON OIL & GAS,company,False,SEC names
+K821189,EOG RESOURCES,company,False,SEC names
+K822416,PULTE,company,False,SEC names
+K822416,PULTE HOMES,company,False,SEC names
+K822416,PULTEGROUP,company,False,SEC names
+K823768,USA WASTE SERVICES,company,False,SEC names
+K823768,WASTE MANAGEMENT,company,False,SEC names
+K826083,DELL,company,False,SEC names
+K826083,DELL COMPUTER,company,False,SEC names
+K826083,DELL TECHNOLOGIES,company,False,SEC names
+K826083,DENALI,company,False,SEC names
+K826083,DENALI HOLDING,company,False,SEC names
+K827052,EDISON,company,False,SEC names
+K827052,EDISON INTERNATIONAL,company,False,SEC names
+K827052,SCECORP,company,False,SEC names
+K827054,MICROCHIP TECHNOLOGY,company,False,SEC names
+K829224,STARBUCKS,company,False,SEC names
+K831001,CITIGROUP,company,False,SEC names
+K831001,TRAVELERS,company,True,SEC names; ordinary lowercase word in 37 other companies' 10-Ks
+K831001,TRAVELERS GROUP,company,False,SEC names
+K831259,FREEPORT MCMORAN COPPER & GOLD,company,False,SEC names
+K831259,FREEPORT-MCMORAN,company,False,SEC names
+K832101,IDEX,company,False,SEC names
+K832988,SIGNET,company,False,SEC names
+K832988,SIGNET GROUP,company,False,SEC names
+K832988,SIGNET JEWELERS,company,False,SEC names
+K833444,ADT,company,False,SEC names
+K833444,JOHNSON CONTROLS,company,False,SEC names
+K833444,JOHNSON CONTROLS INTERNATIONAL,company,False,SEC names
+K833444,TYCO,company,False,SEC names
+K833444,TYCO INTERNATIONAL,company,False,SEC names
+K835729,BMC SOFTWARE,company,False,SEC names
+K836106,NOVELLUS SYSTEMS,company,False,SEC names
+K842023,BIO-TECHNE,company,False,SEC names
+K842023,TECHNE,company,False,SEC names
+K84839,ROLLINS,company,False,SEC names
+K849213,PLUM CREEK TIMBER,company,False,SEC names
+K849213,PLUM CREEK TIMBER L P,company,False,SEC names
+K849395,CRH PUBLIC,company,False,SEC names
+K849399,GEN DIGITAL,company,False,SEC names
+K849399,NORTONLIFELOCK,company,False,SEC names
+K849399,SYMANTEC,company,False,SEC names
+K850209,FOOT LOCKER,company,False,SEC names
+K850209,VENATOR,company,False,SEC names
+K850209,VENATOR GROUP,company,False,SEC names
+K850209,WOOLWORTH,company,False,SEC names
+K850693,ALLERGAN,company,False,SEC names
+K851968,MOHAWK,company,False,SEC names
+K851968,MOHAWK INDUSTRIES,company,False,SEC names
+K85408,ROWAN,company,False,SEC names
+K85408,ROWAN COMPANIES,company,False,SEC names
+K857005,PARAMETRIC TECHNOLOGY,company,False,SEC names
+K857005,PTC,company,False,SEC names
+K858470,CABOT OIL & GAS,company,False,SEC names
+K858470,COTERRA ENERGY,company,False,SEC names
+K858877,CISCO SYSTEMS,company,False,SEC names
+K85961,RYDER SYSTEM,company,False,SEC names
+K859737,HOLOGIC,company,False,SEC names
+K860730,COLUMBIA HCA HEALTHCARE,company,False,SEC names
+K860730,COLUMBIA HEALTHCARE,company,False,SEC names
+K860730,HCA,company,False,SEC names
+K860730,HCA HEALTHCARE,company,False,SEC names
+K860730,HCA HOLDINGS,company,False,SEC names
+K860730,HCA-THE HEALTHCARE,company,False,SEC names
+K860731,TYLER,company,False,SEC names
+K860731,TYLER TECHNOLOGIES,company,False,SEC names
+K86144,SAFEWAY,company,False,SEC names
+K861878,STERICYCLE,company,False,SEC names
+K86312,ST PAUL,company,False,SEC names
+K86312,ST PAUL COMPANIES,company,False,SEC names
+K86312,ST PAUL FIRE & MARINE INSURANCE,company,False,SEC names
+K86312,ST PAUL TRAVELERS,company,False,SEC names
+K86312,ST PAUL TRAVELERS COMPANIES,company,False,SEC names
+K86312,TRAVELERS,company,True,SEC names; ordinary lowercase word in 37 other companies' 10-Ks
+K86312,TRAVELERS COMPANIES,company,False,SEC names
+K863157,PETSMART,company,False,SEC names
+K864749,TRIMBLE,company,False,SEC names
+K864749,TRIMBLE NAVIGATION,company,False,SEC names
+K865436,WHOLE FOODS MARKET,company,False,SEC names
+K865752,HANSEN NATURAL,company,False,SEC names
+K865752,MONSTER BEVERAGE,company,False,SEC names
+K866787,AUTOZONE,company,False,SEC names
+K8670,AUTOMATIC DATA PROCESSING,company,False,SEC names
+K872589,REGENERON PHARMACEUTICALS,company,False,SEC names
+K87347,SCHLUMBERGER,company,False,SEC names
+K87347,SLB,company,False,SEC names
+K874716,IDEXX LABORATORIES,company,False,SEC names
+K874761,AES,company,False,SEC names
+K874766,HARTFORD FINANCIAL SERVICES,company,False,SEC names
+K874766,HARTFORD FINANCIAL SERVICES GROUP,company,False,SEC names
+K874766,HARTFORD INSURANCE,company,False,SEC names
+K874766,HARTFORD INSURANCE GROUP,company,False,SEC names
+K874766,ITT HARTFORD,company,False,SEC names
+K874766,ITT HARTFORD GROUP,company,False,SEC names
+K875045,BIOGEN,company,False,SEC names
+K875045,BIOGEN IDEC,company,False,SEC names
+K875045,IDEC PHARMACEUTICALS CA,company,False,SEC names
+K875045,IDEC PHARMACEUTICALS DE,company,False,SEC names
+K875159,EXEL,company,False,SEC names
+K875159,XL,company,True,SEC names; general word or two letters
+K875159,XL CAPITAL,company,False,SEC names
+K875159,XL GROUP,company,False,SEC names
+K875320,VERTEX PHARMACEUTICALS MA,company,False,SEC names
+K877212,ZEBRA TECHNOLOGIES,company,False,SEC names
+K877890,CITRIX SYSTEMS,company,False,SEC names
+K878927,DOMINION FREIGHT LINE,company,False,SEC names
+K879101,KIMCO REALTY,company,False,SEC names
+K879169,INCYTE,company,False,SEC names
+K879169,INCYTE GENOMICS,company,False,SEC names
+K879169,INCYTE PHARMACEUTICALS,company,False,SEC names
+K8818,AVERY DENNISON,company,False,SEC names
+K882095,GILEAD SCIENCES,company,False,SEC names
+K882184,HORTON D R,company,False,SEC names
+K882835,ROPER,company,False,SEC names
+K882835,ROPER INDUSTRIES,company,False,SEC names
+K882835,ROPER TECHNOLOGIES,company,False,SEC names
+K883241,SYNOPSYS,company,False,SEC names
+K883569,FOSSIL,company,True,SEC names; ordinary lowercase word in 143 other companies' 10-Ks
+K883569,FOSSIL GROUP,company,False,SEC names
+K884629,ACTAVIS,company,False,SEC names
+K884629,ALLERGAN,company,False,SEC names
+K884629,ALLERGAN FINANCE,company,False,SEC names
+K884629,WATSON PHARMACEUTICALS,company,False,SEC names
+K884887,ROYAL CARIBBEAN CRUISES,company,False,SEC names
+K884905,LINDE,company,False,SEC names
+K884905,PRAXAIR,company,False,SEC names
+K885639,KOHLS,company,False,SEC names
+K885721,ARISTOTLE,company,False,SEC names
+K885721,ARISTOTLE HOLDING,company,False,SEC names
+K885721,EXPRESS SCRIPTS,company,False,SEC names
+K885721,EXPRESS SCRIPTS HOLDING,company,False,SEC names
+K885725,BOSTON SCIENTIFIC,company,False,SEC names
+K886158,20230930-DK-BUTTERFLY-1,company,False,SEC names
+K886158,BED BATH & BEYOND,company,False,SEC names
+K8868,AVON PRODUCTS,company,False,SEC names
+K886982,GOLDMAN SACHS,company,False,SEC names
+K886982,GOLDMAN SACHS GROUP,company,False,SEC names
+K891024,PATTERSON,company,False,SEC names
+K891024,PATTERSON COMPANIES,company,False,SEC names
+K891024,PATTERSON DENTAL,company,False,SEC names
+K891103,HSN,company,False,SEC names
+K891103,IAC ERACTIVECORP,company,False,SEC names
+K891103,INTERACTIVECORP,company,False,SEC names
+K891103,MATCH,company,True,SEC names; ordinary lowercase word in 470 other companies' 10-Ks
+K891103,MATCH GROUP,company,False,SEC names
+K891103,SILVER KING COMMUNICATIONS,company,False,SEC names
+K891103,USA INTERACTIVE,company,False,SEC names
+K891103,USA NETWORKS,company,False,SEC names
+K895126,CHESAPEAKE ENERGY,company,False,SEC names
+K895126,EXPAND ENERGY,company,False,SEC names
+K895421,DEAN WITTER DISCOVER,company,False,SEC names
+K895421,MORGAN STANLEY,company,False,SEC names
+K895421,MORGAN STANLEY DEAN WITTER,company,False,SEC names
+K895421,MORGAN STANLEY DEAN WITTER DISCOVER,company,False,SEC names
+K896159,ACE,company,False,SEC names
+K896159,CHUBB,company,False,SEC names
+K896878,INTUIT,company,False,SEC names
+K89800,SHERWIN WILLIAMS,company,False,SEC names
+K898173,O REILLY AUTOMOTIVE,company,False,SEC names
+K898173,OREILLY AUTOMOTIVE,company,False,SEC names
+K898293,JABIL,company,False,SEC names
+K898293,JABIL CIRCUIT,company,False,SEC names
+K899051,ALLSTATE,company,False,SEC names
+K899689,VORNADO REALTY,company,False,SEC names
+K899689,VORNADO REALTY TRUST,company,False,SEC names
+K899866,ALEXION PHARMACEUTICALS,company,False,SEC names
+K900075,COPART,company,False,SEC names
+K90185,SIGMA ALDRICH,company,False,SEC names
+K906107,EQUITY RESIDENTIAL,company,False,SEC names
+K906107,EQUITY RESIDENTIAL PROPERTIES,company,False,SEC names
+K906107,EQUITY RESIDENTIAL PROPERTIES TRUST,company,False,SEC names
+K906107,VIVMARK RESIDENTIAL,company,False,SEC names
+K906163,NVR,company,False,SEC names
+K906345,CAMDEN PROPERTY,company,False,SEC names
+K906345,CAMDEN PROPERTY TRUST,company,False,SEC names
+K906709,INHALE THERAPEUTIC SYSTEMS,company,False,SEC names
+K906709,NEKTAR THERAPEUTICS,company,False,SEC names
+K908255,BORG WARNER AUTOMOTIVE,company,False,SEC names
+K908255,BORGWARNER,company,False,SEC names
+K909832,COSTCO,company,False,SEC names
+K909832,COSTCO COMPANIES,company,False,SEC names
+K909832,COSTCO WHOLESALE,company,False,SEC names
+K909832,PRICE TCO,company,False,SEC names
+K909954,GREEN MOUNTAIN COFFEE,company,False,SEC names
+K909954,GREEN MOUNTAIN COFFEE ROASTERS,company,False,SEC names
+K909954,KEURIG GREEN MOUNTAIN,company,False,SEC names
+K910521,DECKERS OUTDOOR,company,False,SEC names
+K910606,REGENCY CENTERS,company,False,SEC names
+K910606,REGENCY REALTY,company,False,SEC names
+K91142,SMITH A O,company,False,SEC names
+K912093,JDS UNIPHASE,company,False,SEC names
+K912093,UNIPHASE,company,False,SEC names
+K912093,VIAVI SOLUTIONS,company,False,SEC names
+K912242,MACERICH,company,False,SEC names
+K912595,MID AMERICA APARTMENT COMMUNITIES,company,False,SEC names
+K912615,URBAN OUTFITTERS,company,False,SEC names
+K912750,NEWFIELD EXPLORATION,company,False,SEC names
+K91419,J M SMUCKER,company,False,SEC names
+K91419,SMUCKER J M,company,False,SEC names
+K914208,AMVESCAP DON,company,False,SEC names
+K914208,INVESCO,company,False,SEC names
+K914208,INVESCO ASSET MANAGEMENT DEUTSCHLAND GMBH,company,False,SEC names
+K914208,INVESCO DON,company,False,SEC names
+K91440,SNAP ON,company,False,SEC names
+K91440,SNAP ON TOOLS,company,False,SEC names
+K91440,SNAP-ON,company,False,SEC names
+K915389,EASTMAN CHEMICAL,company,False,SEC names
+K91576,KEYCORP,company,False,SEC names
+K91576,SOCIETY,company,True,SEC names; ordinary lowercase word in 109 other companies' 10-Ks
+K915912,AVALON BAY COMMUNITIES,company,False,SEC names
+K915912,AVALONBAY COMMUNITIES,company,False,SEC names
+K915912,BAY APARTMENT COMMUNITIES,company,False,SEC names
+K915913,ALBEMARLE,company,False,SEC names
+K916076,MARTIN MARIETTA MATERIALS,company,False,SEC names
+K916365,TRACTOR SUPPLY,company,False,SEC names
+K916863,INTEGRYS,company,False,SEC names
+K916863,INTEGRYS ENERGY,company,False,SEC names
+K916863,INTEGRYS ENERGY GROUP,company,False,SEC names
+K916863,INTEGRYS HOLDING,company,False,SEC names
+K916863,WPS RESOURCES,company,False,SEC names
+K920148,LABCORP,company,False,SEC names
+K920148,LABCORP HOLDINGS,company,False,SEC names
+K920148,LABORATORY OF AMERICA,company,False,SEC names
+K920148,LABORATORY OF AMERICA HOLDINGS,company,False,SEC names
+K920148,NATIONAL HEALTH LABORATORIES,company,False,SEC names
+K920148,NATIONAL HEALTH LABORATORIES HOLDINGS,company,False,SEC names
+K920522,ESSEX PORTFOLIO,company,False,SEC names
+K920522,ESSEX PROPERTY,company,False,SEC names
+K920522,ESSEX PROPERTY TRUST,company,False,SEC names
+K920760,LENNAR,company,False,SEC names
+K920760,PACIFIC GREYSTONE,company,False,SEC names
+K92122,SOUTHERN,company,True,SEC names; general word or two letters
+K921738,PENN ENTERTAINMENT,company,False,SEC names
+K921738,PENN NATIONAL GAMING,company,False,SEC names
+K921847,HUDSON CITY,company,False,SEC names
+K921847,HUDSON CITY BANCORP,company,False,SEC names
+K922224,PP&L RESOURCES,company,False,SEC names
+K922224,PPL,company,False,SEC names
+K92230,BB&T,company,False,SEC names
+K92230,SOUTHERN NATIONAL,company,False,SEC names
+K92230,TRUIST,company,False,SEC names
+K92230,TRUIST FINANCIAL,company,False,SEC names
+K922621,ERIE INDEMNITY,company,False,SEC names
+K922864,APARTMENT INVESTMENT & MANAGEMENT,company,False,SEC names
+K92380,SOUTHWEST AIRLINES,company,False,SEC names
+K927066,DAVITA,company,False,SEC names
+K927066,DAVITA HEALTHCARE PARTNERS,company,False,SEC names
+K927066,TOTAL RENAL CARE,company,False,SEC names
+K927066,TOTAL RENAL CARE HOLDINGS,company,False,SEC names
+K927628,CAPITAL ONE,company,False,SEC names
+K927628,CAPITAL ONE FINANCIAL,company,False,SEC names
+K927653,MCKESSON,company,False,SEC names
+K927653,MCKESSON HBOC,company,False,SEC names
+K929887,APOLLO,company,False,SEC names
+K929887,APOLLO EDUCATION,company,False,SEC names
+K929887,APOLLO EDUCATION GROUP,company,False,SEC names
+K929887,APOLLO GROUP,company,False,SEC names
+K931336,DEAN FOODS,company,False,SEC names
+K931336,SUIZA FOODS,company,False,SEC names
+K93410,CHEVRON,company,False,SEC names
+K93410,CHEVRONTEXACO,company,False,SEC names
+K93556,STANLEY BLACK & DECKER,company,False,SEC names
+K93556,STANLEY WORKS,company,False,SEC names
+K935703,DOLLAR TREE,company,False,SEC names
+K935703,DOLLAR TREE STORES,company,False,SEC names
+K936340,DTE,company,False,SEC names
+K936340,DTE ENERGY,company,False,SEC names
+K936340,DTE HOLDINGS,company,False,SEC names
+K936468,LOCKHEED MARTIN,company,False,SEC names
+K93751,STATE STREET,company,False,SEC names
+K93751,STATE STREET BOSTON,company,False,SEC names
+K9389,BALL,company,False,SEC names
+K940944,DARDEN RESTAURANTS,company,False,SEC names
+K941548,CAMERON,company,False,SEC names
+K941548,CAMERON INTERNATIONAL,company,False,SEC names
+K941548,COOPER CAMERON,company,False,SEC names
+K943452,WABTEC,company,False,SEC names
+K943452,WESTINGHOUSE AIR BRAKE,company,False,SEC names
+K943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES,company,False,SEC names
+K943819,RESMED,company,False,SEC names
+K945764,DENBURY,company,False,SEC names
+K945764,DENBURY RESOURCES,company,False,SEC names
+K945841,POOL,company,True,SEC names; ordinary lowercase word in 365 other companies' 10-Ks
+K945841,SCP POOL,company,False,SEC names
+K946581,TAKE TWO INTERACTIVE SOFTWARE,company,False,SEC names
+K947484,ARCH CAPITAL,company,False,SEC names
+K947484,ARCH CAPITAL GROUP,company,False,SEC names
+K947484,RISK CAPITAL,company,False,SEC names
+K947484,RISK CAPITAL HOLDINGS,company,False,SEC names
+K949039,DIAMOND OFFSHORE DRILLING,company,False,SEC names
+K95304,SUN,company,True,SEC names; ordinary lowercase word in 16 other companies' 10-Ks
+K95304,SUNOCO,company,False,SEC names
+K95521,SUPERVALU,company,False,SEC names
+K96021,SYSCO,company,False,SEC names
+K96223,JEFFERIES,company,False,SEC names
+K96223,JEFFERIES FINANCIAL GROUP,company,False,SEC names
+K96223,LEUCADIA NATIONAL,company,False,SEC names
+K96943,TELEFLEX,company,False,SEC names
+K97210,TERADYNE,company,False,SEC names
+K97476,TEXAS INSTRUMENTS,company,False,SEC names
+K97745,THERMO ELECTRON,company,False,SEC names
+K97745,THERMO FISHER SCIENTIFIC,company,False,SEC names
+K98246,TIFFANY,company,False,SEC names
+K9892,BARD C R,company,False,SEC names
+K2023554,SNDK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1000180,SNDK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1000228,HSIC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1000697,WAT,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1001039,DIS,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K1001082,DISH,ticker,False,SEC tickers; in other companies' 10-Ks: 12
+K1001250,EL,ticker,True,SEC tickers; in other companies' 10-Ks: 8
+K1001288,LXK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1002047,NTAP,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1002910,AEE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1004155,GAS,ticker,True,SEC tickers; in other companies' 10-Ks: 34
+K1004434,AMG,ticker,False,SEC tickers; in other companies' 10-Ks: 8
+K1004434,MGRB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1004434,MGRE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1004434,MGRD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1004434,MGR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1004440,CEG,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1868275,CEG,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K100493,TSN,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1004980,PCG,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K100517,UAL,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K100885,UNP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1011006,AABA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1011657,TIE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1012100,SEE,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K1013237,FDS,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1013462,ANSS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1013871,NRG,ticker,True,SEC tickers; in other companies' 10-Ks: 18
+K1014473,VRSN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1015780,ETFC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K101778,MRO,ticker,True,SEC tickers; in other companies' 10-Ks: 23
+K101829,UTX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K101829,UTX;RTX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K101829,RTX,ticker,True,SEC tickers; in other companies' 10-Ks: 20
+K101830,S,ticker,True,SEC tickers; in other companies' 10-Ks: 764
+K1018724,AMZN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1018840,ANF,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1018963,ATI,ticker,False,SEC tickers; in other companies' 10-Ks: 10
+K1020569,IRM,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K1021860,NOV,ticker,True,SEC tickers; in other companies' 10-Ks: 27
+K1022079,DGX,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1022671,STLD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1024305,COTY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1024478,ROK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1031296,FE,ticker,True,SEC tickers; in other companies' 10-Ks: 1
+K1032033,SLMBP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1032033,SLM,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K1032208,SREA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1032208,SRE,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K103379,VFC,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1034054,SBAC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1035002,VLO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1035267,ISRG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1035443,ARE,ticker,True,SEC tickers; in other companies' 10-Ks: 17
+K1035983,FIX,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K1037038,RL,ticker,True,SEC tickers; in other companies' 10-Ks: 5
+K1037540,BXP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1037646,MTD,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1037868,AME,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1038357,PXD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1039101,LLL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1039684,OKE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1040971,SLG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1041061,YUM,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K104169,WMT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K104207,WBA,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1043277,CHRW,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1043604,JNPR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K10456,BAX,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1045609,PLDGP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1045609,PLD,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K1045810,NVDA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1047122,RTN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1047862,ED,ticker,True,SEC tickers; in other companies' 10-Ks: 20
+K1048286,MAR,ticker,False,SEC tickers; in other companies' 10-Ks: 8
+K1048695,FFIV,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K104889,GHC,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1048911,FDX,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1050915,PWR,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1051470,CCI,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K1053112,CVC,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1053507,AMT,ticker,True,SEC tickers; in other companies' 10-Ks: 34
+K1054374,BRCM,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1054833,CVH,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1056288,FII,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1056288,FHI,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K105634,EME,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K1057352,CSGP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K105770,WST,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1058090,CMG,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K1058290,CTSH,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1059556,MCO,ticker,False,SEC tickers; in other companies' 10-Ks: 12
+K1060391,RSG,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K106040,WDC,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1063761,SPG,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1063761,SPGJ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1064728,BTUUQ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1064728,BTU,ticker,False,SEC tickers; in other companies' 10-Ks: 15
+K1065088,EBAY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1065280,NFLX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K106535,WY,ticker,True,SEC tickers; in other companies' 10-Ks: 11
+K1065696,LKQ,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K1066107,EP,ticker,True,SEC tickers; in other companies' 10-Ks: 27
+K106640,WHR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1067701,URI,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1067983,BRK-B,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1067983,BRK-A,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1067983,BRK.B,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1069183,AXON,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1069202,LII,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1070412,CNX,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1070750,HST,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1071739,CNC,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K107263,WMB,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1073431,LIFE,ticker,False,SEC tickers; in other companies' 10-Ks: 15
+K1075531,BKNG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K10795,BDX,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1086222,AKAM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1087423,RHT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K108772,XRX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K108772,XRXDW,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1090012,DVN,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1090727,UPS,ticker,False,SEC tickers; in other companies' 10-Ks: 14
+K1090872,A,ticker,True,SEC tickers; in other companies' 10-Ks: 764
+K1091667,CHTR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1091667,CHTRP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K109198,TJX,ticker,False,SEC tickers; in other companies' 10-Ks: 11
+K1093557,DXCM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K109380,ZIONP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K109380,ZION,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1094093,PGN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1094285,TDY,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1095073,EG,ticker,True,SEC tickers; in other companies' 10-Ks: 19
+K1095073,RE;EG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1095073,RE,ticker,True,SEC tickers; in other companies' 10-Ks: 28
+K1097149,ALGN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1097864,ON,ticker,True,SEC tickers; in other companies' 10-Ks: 418
+K1099219,MET,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K1099800,EW,ticker,True,SEC tickers; in other companies' 10-Ks: 8
+K1100682,CRL,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K1101215,BFH,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1101215,ADS,ticker,True,SEC tickers; in other companies' 10-Ks: 17
+K1101239,EQIX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1103982,MDLZ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1105705,TWX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1108524,CRM,ticker,True,SEC tickers; in other companies' 10-Ks: 39
+K1108827,QEP,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K1109357,EXC,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1110783,MON,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1110803,ILMN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1111711,NI,ticker,True,SEC tickers; in other companies' 10-Ks: 9
+K1111928,IPGP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1113169,TROW,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1115222,DNB,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K1116132,TPR,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K11199,BMS,ticker,True,SEC tickers; in other companies' 10-Ks: 17
+K1120193,NDAQ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1121788,GRMN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1122304,AET,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1123360,GPN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1124198,FLR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1126328,PFG,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1130310,CNP,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1133421,NOC,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K1135152,FTI,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K1135971,POM,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1136869,ZBH,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1136893,FIS,ticker,False,SEC tickers; in other companies' 10-Ks: 10
+K1137411,COL,ticker,False,SEC tickers; in other companies' 10-Ks: 9
+K1137774,PRS,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1137774,PRH,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1137774,PFH,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1137774,PRU,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1137789,STX,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K1138118,CBRE,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K1140536,WLTW,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1140536,WLTW;WTW,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1140536,WTW,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1140859,ABC;COR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1140859,COR,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K1140859,ABC,ticker,True,SEC tickers; in other companies' 10-Ks: 28
+K1141391,MA,ticker,True,SEC tickers; in other companies' 10-Ks: 113
+K1141982,CBE,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1144215,AYI,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1145197,PODD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K11544,WRB,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1156039,ANTM;ELV,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1156039,ANTM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1156039,ELV,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1156375,CME,ticker,True,SEC tickers; in other companies' 10-Ks: 30
+K1158449,AAP,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1159297,MWV,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1163165,COP,ticker,False,SEC tickers; in other companies' 10-Ks: 9
+K1163302,X,ticker,True,SEC tickers; in other companies' 10-Ks: 323
+K1163739,NBR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1164727,NEMCL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1164727,NEM,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K1166126,JCP,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K1166691,CMCSA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1166691,CMCSA;CMCSK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1166691,CCZ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1166691,CMCSK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1168054,XEC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1170010,KMX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1170650,MHS,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1174746,ICE,ticker,True,SEC tickers; in other companies' 10-Ks: 47
+K1174922,WYNN,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1175454,FLT,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1175454,FLT;CPAY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1175454,CPAY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1176948,ARES,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1179929,MOH,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K12208,BIO-B,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K12208,BIO,ticker,False,SEC tickers; in other companies' 10-Ks: 9
+K1260221,TDG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1262039,FTNT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K12659,HRB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1267238,AIZN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1267238,AIZ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1274057,HSP,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1274494,FSLR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1275283,RAI,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1276520,GNW,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1278021,MKTX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1279363,WCG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1280452,MPWR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1281761,RF,ticker,True,SEC tickers; in other companies' 10-Ks: 47
+K1282266,WIN,ticker,False,SEC tickers; in other companies' 10-Ks: 11
+K1283699,TMUSL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1283699,TMUSI,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1283699,TMUS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1283699,TMUSZ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1285785,MOS,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K1286681,DPZ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1288776,GOOG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1288776,GOOGN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1288776,GOOGL;GOOG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1288776,GOOGL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1288776,GOOGM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1289490,EXR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K12927,BA,ticker,True,SEC tickers; in other companies' 10-Ks: 11
+K1297996,DLR,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1300514,LVS,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1301063,ANRZQ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1306830,CE,ticker,True,SEC tickers; in other companies' 10-Ks: 54
+K1754301,FOX,ticker,False,SEC tickers; in other companies' 10-Ks: 10
+K1308161,FOX,ticker,False,SEC tickers; in other companies' 10-Ks: 10
+K1754301,FOXA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1308161,FOXA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1308161,FOXA;FOX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1310067,SHLD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1316835,BLDR,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1318605,TSLA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1321655,PLTR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1324404,CF,ticker,True,SEC tickers; in other companies' 10-Ks: 23
+K1324424,EXPE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1326160,DUKU,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1326160,DUKB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1326160,DUK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1326380,GME,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1326801,FB;META,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1326801,METAM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1326801,FB,ticker,True,SEC tickers; in other companies' 10-Ks: 0
+K1326801,META,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1327567,PANW,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1327811,WDAY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1335258,LYV,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1336917,UA,ticker,True,SEC tickers; in other companies' 10-Ks: 9
+K1336917,UAA,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1336917,UAA;UA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1336920,LDOS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1339947,VIAB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1341439,ORCL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1352010,EPAM,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1358071,CXO,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1359841,HBI,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1361658,WYND,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1361658,TNL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1364742,BLK,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1365135,WU,ticker,True,SEC tickers; in other companies' 10-Ks: 0
+K1368007,NYX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1370637,ETSY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1373715,NOW,ticker,True,SEC tickers; in other companies' 10-Ks: 23
+K1373835,SE,ticker,True,SEC tickers; in other companies' 10-Ks: 81
+K1374310,CBOE,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K1375365,SMCIP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1375365,SMCI,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1377013,TWC,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K1378946,PBCT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1381197,IBKR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1383312,BR,ticker,True,SEC tickers; in other companies' 10-Ks: 82
+K1385157,TEL,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1385187,COV,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1389170,TRGP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1390777,BNY,ticker,True,SEC tickers; in other companies' 10-Ks: 18
+K1390777,BK;BNY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1390777,BK,ticker,True,SEC tickers; in other companies' 10-Ks: 5
+K1393311,PSA,ticker,True,SEC tickers; in other companies' 10-Ks: 32
+K1393612,DFS,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K1393818,BX,ticker,True,SEC tickers; in other companies' 10-Ks: 3
+K1396009,VMC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1397187,LULU,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1402057,CDW,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1403161,V,ticker,True,SEC tickers; in other companies' 10-Ks: 432
+K1403568,ULTA,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1404912,KKRT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1404912,KKR,ticker,False,SEC tickers; in other companies' 10-Ks: 15
+K1404912,KKRS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1408198,MSCI,ticker,True,SEC tickers; in other companies' 10-Ks: 43
+K1410636,AWK,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1413329,PM,ticker,True,SEC tickers; in other companies' 10-Ks: 28
+K1413447,NXPI,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1418091,TWTR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1418135,KDP,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1419612,SEDG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1424847,LO,ticker,True,SEC tickers; in other companies' 10-Ks: 3
+K14272,BMY,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1430602,SNI,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1437107,WBD,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1437107,DISCA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1437107,DISCK,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1437107,DISCA;DISCK;WBD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1441634,AVGO,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1442145,VRSK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1451505,RIG,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1452575,MJN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1457543,CFN,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1458891,NE,ticker,True,SEC tickers; in other companies' 10-Ks: 172
+K1463101,ENPH,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1465112,DTV,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K1466258,TT,ticker,True,SEC tickers; in other companies' 10-Ks: 6
+K1466258,IR,ticker,True,SEC tickers; in other companies' 10-Ks: 37
+K1699150,IR,ticker,True,SEC tickers; in other companies' 10-Ks: 37
+K1466258,IR;TT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1467373,ACN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1467858,GM,ticker,True,SEC tickers; in other companies' 10-Ks: 25
+K14693,BF.B,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K14693,BF-B,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K14693,BF-A,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1474735,GNRC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1478242,IQV,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1489393,LYB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1491675,CCEP,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1491675,CCE,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K1491675,CCE;CCEP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1492633,NLSN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1495569,MMI,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K1496048,GGP,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1501585,HII,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1506307,KMI,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1510295,MPC,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K1512673,BSQKZ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1512673,XYZ,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1513761,NCLH,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1518832,WPX,ticker,False,SEC tickers; in other companies' 10-Ks: 8
+K1519751,FBIN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1519751,FBHS,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1521332,APTV,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1524472,XYL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1526520,TRIP,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K1530721,KORS,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1530721,CPRI,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1530721,KORS;CPRI,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1534701,PSX,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1535527,CRWD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1539838,FANG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1543151,UBER,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1545158,KRFT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1546640,ADT,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K1551152,ABBV,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1551182,ETN,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1555280,ZTS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1559720,ABNB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1561550,DDOG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1564708,NWSA,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1564708,NWSA;NWS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1564708,NWSLL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1564708,NWS,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1567892,MNK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1579241,ALLE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1585689,HLT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1590895,CZR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1590955,PAYC,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1593034,ENDP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1593538,NAVI,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1596532,ANET,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1596783,CTLT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1598014,INFO,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1601046,KEYS,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1601712,SYF,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1604778,QRVO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1609711,GDDY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1620546,BXLT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1629995,CPGX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1633917,PYPL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1633978,LITE,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1636023,WRK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1637459,KHC,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1645590,HPE,ticker,False,SEC tickers; in other companies' 10-Ks: 9
+K1646383,CSRA,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K1659166,FTV,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1671933,TTD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K16732,CPB,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1678531,EVHC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1679273,LW,ticker,True,SEC tickers; in other companies' 10-Ks: 3
+K1679788,COIN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1682852,MRNA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1685040,BHFAO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1685040,BHFAL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1685040,BHFAM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1685040,BHF,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1685040,BHFAN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1685040,BHFAP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1687229,INVH,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1690820,CVNA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K16918,STZ,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1692819,VST,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1701605,BHGE,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K808362,BHGE,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1701605,BKR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1701605,BHGE;BKR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1705696,VICI,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K1707925,LIN,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1711269,EVRG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1725057,CDAY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1725057,DAY,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1725057,CDAY;DAY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1748790,AMCCF,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1748790,AMCR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1751008,APP,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K29915,DOW,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K1751788,DOW,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K1754301,FOX;FOXA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1755672,CTVA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1757898,STE,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1781335,OTIS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1783180,CARR,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1783879,HOOD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1786842,VNT,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1792044,VTRS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1792789,DASH,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1800,ABT,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1811074,TPL,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K1821825,OGN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K18230,CAT,ticker,True,SEC tickers; in other companies' 10-Ks: 18
+K1858681,APO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1858681,APOS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K18926,CTL;LUMN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K18926,CTL,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K18926,LUMN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1932393,GEHC,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1944048,KVUE,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K19617,AMJB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K19617,JPM,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K19617,VYLD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1964738,SOLV,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1967680,VLTO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K1973266,TKO,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K1996810,GEV,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K1996862,BG,ticker,True,SEC tickers; in other companies' 10-Ks: 11
+K200406,JNJ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K2005951,SW,ticker,True,SEC tickers; in other companies' 10-Ks: 7
+K2011286,AMTM,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K202058,HRS;LHX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K202058,HRS,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K202058,LHX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K20286,CINF,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K203077,STJ,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K203527,VAR,ticker,True,SEC tickers; in other companies' 10-Ks: 24
+K2041610,SKYD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K2041610,PSKY,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K20520,FTR,ticker,False,SEC tickers; in other companies' 10-Ks: 11
+K2058873,Q,ticker,True,SEC tickers; in other companies' 10-Ks: 734
+K2082247,FDXF,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K21076,CLX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K21344,KO,ticker,True,SEC tickers; in other companies' 10-Ks: 2
+K21665,CL,ticker,True,SEC tickers; in other companies' 10-Ks: 17
+K217346,TXT,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K23082,DXC,ticker,False,SEC tickers; in other companies' 10-Ks: 11
+K23217,CAG,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K24545,TAP,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K24545,TAP-A,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K24741,GLW,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K2488,AMD,ticker,True,SEC tickers; in other companies' 10-Ks: 19
+K26172,CMI,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K27419,TGT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K277135,GWW,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K277948,CSX,ticker,False,SEC tickers; in other companies' 10-Ks: 12
+K27904,DAL,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K28412,CMA,ticker,True,SEC tickers; in other companies' 10-Ks: 22
+K29534,DG,ticker,True,SEC tickers; in other companies' 10-Ks: 4
+K29669,RRD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K2969,APD,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K29905,DOV,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K29989,OMC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K30554,DD,ticker,True,SEC tickers; in other companies' 10-Ks: 39
+K30554,DWDP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K30554,DD;DWDP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K30625,FLS,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K310158,MRK,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K310764,SYK,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K313616,DHR,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K313927,CHD,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K31462,ECL,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K314808,VAL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K314808,ESV,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K315189,DE,ticker,True,SEC tickers; in other companies' 10-Ks: 171
+K315213,RHI,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K315293,AON,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K315852,RRC,ticker,False,SEC tickers; in other companies' 10-Ks: 8
+K316206,HOT,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K316709,SCHW,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K31791,PKI;RVTY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K31791,RVTY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K31791,PKI,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K318154,AMGN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K319201,KLAC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K320187,NKE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K320193,AAPL,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K320335,GL,ticker,True,SEC tickers; in other companies' 10-Ks: 4
+K320335,TMK;GL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K320335,TMK,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K32604,EMR,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K33185,EFX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K33213,EQT,ticker,False,SEC tickers; in other companies' 10-Ks: 9
+K34088,XOM,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K34408,FDO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K34903,FRT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K350563,TE,ticker,True,SEC tickers; in other companies' 10-Ks: 22
+K350698,AN,ticker,True,SEC tickers; in other companies' 10-Ks: 31
+K352541,LNT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K352915,UHS,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K353944,IGT,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K354190,AJG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K354908,FLIR,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K354950,HD,ticker,True,SEC tickers; in other companies' 10-Ks: 51
+K35527,FITB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K356028,CA,ticker,True,SEC tickers; in other companies' 10-Ks: 371
+K36104,USB,ticker,True,SEC tickers; in other companies' 10-Ks: 27
+K36270,MTB,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K36966,FHN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K37785,FMC,ticker,True,SEC tickers; in other companies' 10-Ks: 22
+K37996,F,ticker,True,SEC tickers; in other companies' 10-Ks: 578
+K38074,FRX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K38777,BEN,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K39899,TGNA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K39911,GPS,ticker,True,SEC tickers; in other companies' 10-Ks: 44
+K39911,GAP,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K40533,GD,ticker,True,SEC tickers; in other companies' 10-Ks: 0
+K40545,GE,ticker,True,SEC tickers; in other companies' 10-Ks: 112
+K40704,GIS,ticker,False,SEC tickers; in other companies' 10-Ks: 15
+K40987,GPC,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K4127,SWKS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K42542,GR,ticker,True,SEC tickers; in other companies' 10-Ks: 4
+K42582,GT,ticker,True,SEC tickers; in other companies' 10-Ks: 20
+K4281,ARNC;HWM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K4281,ARNC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K4281,HWM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K4447,HES,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K45012,HAL,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K46080,HAS,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K46640,HNZ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K46765,HP,ticker,True,SEC tickers; in other companies' 10-Ks: 46
+K47111,HSY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K47217,HPQ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K48039,HFC,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K48465,HRL,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K48898,HUBB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K4904,AEP,ticker,False,SEC tickers; in other companies' 10-Ks: 11
+K49071,HUM,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K49196,HBANP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K49196,HBANM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K49196,HBANL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K49196,HBAN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K49196,HBANZ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K4962,AXP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K4977,AFL,ticker,True,SEC tickers; in other companies' 10-Ks: 17
+K49826,ITW,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K50104,ANDV,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K50863,INTC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K51143,IBM,ticker,True,SEC tickers; in other companies' 10-Ks: 98
+K51253,IFF,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K51434,INPAP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K51434,IP,ticker,True,SEC tickers; in other companies' 10-Ks: 157
+K51644,IPG,ticker,False,SEC tickers; in other companies' 10-Ks: 11
+K5272,AIG,ticker,True,SEC tickers; in other companies' 10-Ks: 19
+K52988,J,ticker,True,SEC tickers; in other companies' 10-Ks: 555
+K52988,JEC;J,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K52988,JEC,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K54480,KSU,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K55067,K,ticker,True,SEC tickers; in other companies' 10-Ks: 764
+K5513,UNMA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K5513,UNM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K55785,KMB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K56873,KR,ticker,True,SEC tickers; in other companies' 10-Ks: 41
+K58492,LEG,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K59478,LLY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K59558,LNC,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K60086,L,ticker,True,SEC tickers; in other companies' 10-Ks: 583
+K60667,LOW,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K6201,AAL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K62709,MMC,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K62709,MMC;MRSH,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K62709,MRSH,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K6281,ADI,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K62996,MAS,ticker,True,SEC tickers; in other companies' 10-Ks: 16
+K63276,MAT,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K63754,MKC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K63754,MKC-V,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K63908,MCD,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K64040,SPGI,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K64670,MDT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K64803,CVS,ticker,True,SEC tickers; in other companies' 10-Ks: 39
+K65984,ETR,ticker,True,SEC tickers; in other companies' 10-Ks: 24
+K66740,MMM,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K67472,MOLX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K6769,APA,ticker,True,SEC tickers; in other companies' 10-Ks: 20
+K68505,MSI,ticker,False,SEC tickers; in other companies' 10-Ks: 9
+K69499,MYL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K6951,AMAT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K701221,CI,ticker,True,SEC tickers; in other companies' 10-Ks: 18
+K701985,LB,ticker,True,SEC tickers; in other companies' 10-Ks: 5
+K701985,LB;BBWI,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K701985,BBWI,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K702165,NSC,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K70318,THC,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K703360,LSI,ticker,False,SEC tickers; in other companies' 10-Ks: 12
+K704051,LM,ticker,True,SEC tickers; in other companies' 10-Ks: 8
+K707549,LRCX,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K7084,ADM,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K70858,BAC,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K70858,BACRP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K711404,COO,ticker,True,SEC tickers; in other companies' 10-Ks: 27
+K712515,EA,ticker,True,SEC tickers; in other companies' 10-Ks: 20
+K713676,PNC,ticker,True,SEC tickers; in other companies' 10-Ks: 43
+K715957,D,ticker,True,SEC tickers; in other companies' 10-Ks: 758
+K717423,MUR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K718877,ATVI,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K719739,SIVB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K719955,WSM,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K720005,RJF,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K721371,CAH,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K721683,TSS,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K72207,NBL,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K723125,MU,ticker,True,SEC tickers; in other companies' 10-Ks: 1
+K723254,CTAS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K72331,NDSN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K72333,JWN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K723531,PAYX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K726728,O,ticker,True,SEC tickers; in other companies' 10-Ks: 406
+K726958,CASY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K72741,ES,ticker,True,SEC tickers; in other companies' 10-Ks: 50
+K728535,JBHT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K72903,XEL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K72903,XELLL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K72971,WFCNP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K72971,WFC,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K730464,ATGE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K730464,CVSA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K73124,NTRSO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K73124,NTRS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K731766,UNH,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K731802,ATO,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K732712,VZ,ticker,True,SEC tickers; in other companies' 10-Ks: 0
+K732717,T,ticker,True,SEC tickers; in other companies' 10-Ks: 764
+K732717,TBB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K73309,NUE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K7332,SWN,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K740260,VTR,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K74208,UDR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K743316,MXIM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K743988,XLNX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K745732,ROST,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K746515,EXPD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K749251,IT,ticker,True,SEC tickers; in other companies' 10-Ks: 455
+K750556,STI,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K753308,NEE,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K75362,PCAR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K754737,SCG,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K75677,PKG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K75829,PLL,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K759944,CFG,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K76334,PH,ticker,True,SEC tickers; in other companies' 10-Ks: 19
+K764065,CLF,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K764180,MO,ticker,True,SEC tickers; in other companies' 10-Ks: 52
+K764478,BBY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K764622,PNW,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K765880,PEAK,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K765880,HCP,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K765880,DOC,ticker,True,SEC tickers; in other companies' 10-Ks: 17
+K765880,HCP;PEAK;DOC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K766421,ALK,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K766704,WELL,ticker,False,SEC tickers; in other companies' 10-Ks: 12
+K768251,ALTR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K768835,BIG,ticker,False,SEC tickers; in other companies' 10-Ks: 11
+K769397,ADSK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K77360,PNR,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K773840,HON,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K773910,APC,ticker,False,SEC tickers; in other companies' 10-Ks: 9
+K77476,PEP,ticker,False,SEC tickers; in other companies' 10-Ks: 9
+K779152,JKHY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K78003,PFE,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K78239,PVH,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K783280,DRE,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K783325,WEC,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K78814,PBI,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K788784,PEG,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K789019,MSFT,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K789073,BEAM,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K789570,MGM,ticker,False,SEC tickers; in other companies' 10-Ks: 10
+K790070,EMC,ticker,True,SEC tickers; in other companies' 10-Ks: 31
+K791519,SPLS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K791907,LLTC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K79282,BRO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K793952,HOG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K794323,LVLT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K794367,M,ticker,True,SEC tickers; in other companies' 10-Ks: 589
+K796343,ADBE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K797468,OXY,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K798354,FISV;FI,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K798354,FISV,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K798354,FI,ticker,True,SEC tickers; in other companies' 10-Ks: 9
+K79879,PPG,ticker,True,SEC tickers; in other companies' 10-Ks: 17
+K79958,PCP,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K800459,HAR,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K801898,JOY,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K804212,ARG,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K80424,PG,ticker,True,SEC tickers; in other companies' 10-Ks: 32
+K804328,QCOM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K804753,CERN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K80661,PGR,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K811156,CMSD,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K811156,CMSA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K811156,CMSC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K811156,CMS,ticker,True,SEC tickers; in other companies' 10-Ks: 97
+K812074,OI,ticker,True,SEC tickers; in other companies' 10-Ks: 5
+K813672,CDNS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K813828,PARA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K813828,CBS,ticker,True,SEC tickers; in other companies' 10-Ks: 23
+K813828,VIAC,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K813828,CBS;VIAC;PARA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K814453,NWL,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K814547,FICO,ticker,True,SEC tickers; in other companies' 10-Ks: 38
+K815094,ABMD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K815097,CCL,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K815556,FAST,ticker,True,SEC tickers; in other companies' 10-Ks: 23
+K816284,CELG,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K816761,TDC,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K818479,XRAY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K820027,AMP,ticker,True,SEC tickers; in other companies' 10-Ks: 24
+K820096,PRGO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K820313,APH,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K820318,COHR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K821189,EOG,ticker,False,SEC tickers; in other companies' 10-Ks: 15
+K822416,PHM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K823768,WM,ticker,True,SEC tickers; in other companies' 10-Ks: 8
+K826083,DELL,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K827052,EIX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K827054,MCHPP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K827054,MCHP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K829224,SBUX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K831001,C,ticker,True,SEC tickers; in other companies' 10-Ks: 762
+K831259,FCX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K832101,IEX,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K832988,SIG,ticker,False,SEC tickers; in other companies' 10-Ks: 6
+K833444,JCI,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K835729,BMC,ticker,False,SEC tickers; in other companies' 10-Ks: 13
+K836106,NVLS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K842023,TECH,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K84839,ROL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K849213,PCL,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K849395,CRH,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K849399,GEN,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K849399,NLOK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K849399,GENVR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K849399,SYMC;NLOK;GEN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K849399,SYMC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K850209,FL,ticker,True,SEC tickers; in other companies' 10-Ks: 109
+K850693,AGN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K884629,AGN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K851968,MHK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K85408,RDC,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K857005,PTC,ticker,True,SEC tickers; in other companies' 10-Ks: 35
+K858470,CTRA,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K858470,COG;CTRA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K858470,COG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K858877,CSCO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K85961,R,ticker,True,SEC tickers; in other companies' 10-Ks: 741
+K859737,HOLX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K860730,HCA,ticker,False,SEC tickers; in other companies' 10-Ks: 10
+K860731,TYL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K86144,SWY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K861878,SRCL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K86312,TRV,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K863157,PETM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K864749,TRMB,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K865436,WFM,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K865752,MNST,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K866787,AZO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K8670,ADP,ticker,True,SEC tickers; in other companies' 10-Ks: 16
+K872589,REGN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K87347,SLB,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K874716,IDXX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K874761,AES,ticker,False,SEC tickers; in other companies' 10-Ks: 12
+K874766,HIG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K875045,BIIB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K875159,XL,ticker,True,SEC tickers; in other companies' 10-Ks: 24
+K875320,VRTX,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K877212,ZBRA,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K877890,CTXS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K878927,ODFL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K879101,KIM,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K879169,INCY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K8818,AVY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K882095,GILD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K882184,DHI,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K882835,ROP,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K883241,SNPS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K883569,FOSL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K884887,RCL,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K884905,PX,ticker,True,SEC tickers; in other companies' 10-Ks: 5
+K885639,KSS,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K885721,ESRX,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K885725,BSX,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K886158,BBBY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K8868,AVP,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K886982,GS,ticker,True,SEC tickers; in other companies' 10-Ks: 18
+K886982,GSCE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K891024,PDCO,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K891103,MTCH,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K895126,CHK;EXE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K895126,EXE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K895126,CHK,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K895421,MS,ticker,True,SEC tickers; in other companies' 10-Ks: 68
+K896159,CB,ticker,True,SEC tickers; in other companies' 10-Ks: 17
+K896878,INTU,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K89800,SHW,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K898173,ORLY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K898293,JBL,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K899051,ALL,ticker,True,SEC tickers; in other companies' 10-Ks: 52
+K899689,VNO,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K899689,VNORP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K899866,ALXN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K900075,CPRT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K90185,SIAL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K906107,EQR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K906107,EQR;VMRK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K906107,VMRK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K906163,NVR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K906345,CPT,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K906709,NKTR,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K908255,BWA,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K909832,COST,ticker,True,SEC tickers; in other companies' 10-Ks: 52
+K909954,GMCR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K910521,DECK,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K910606,REGCO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K910606,REGCP,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K910606,REG,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K91142,AOS,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K912093,VIAV,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K912242,MAC,ticker,True,SEC tickers; in other companies' 10-Ks: 22
+K912595,MAA,ticker,False,SEC tickers; in other companies' 10-Ks: 13
+K912615,URBN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K912750,NFX,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K91419,SJM,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K914208,IVZ,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K91440,SNA,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K915389,EMN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K91576,KEY,ticker,True,SEC tickers; in other companies' 10-Ks: 48
+K915912,AVB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K915913,ALB,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K916076,MLM,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K916365,TSCO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K916863,TEG,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K920148,LH,ticker,True,SEC tickers; in other companies' 10-Ks: 2
+K920522,ESS,ticker,False,SEC tickers; in other companies' 10-Ks: 8
+K920760,LEN,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K920760,LEN-B,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K92122,SOJD,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K92122,SOJC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K92122,SOJE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K92122,SOJF,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K92122,SOMN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K92122,SO,ticker,True,SEC tickers; in other companies' 10-Ks: 44
+K921738,PENN,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K921847,HCBK,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K922224,PPL,ticker,False,SEC tickers; in other companies' 10-Ks: 5
+K922224,PPLC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K92230,TFC,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K92230,BBT;TFC,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K92230,BBT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K922621,ERIE,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K922864,AIV,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K92380,LUV,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K927066,DVA,ticker,False,SEC tickers; in other companies' 10-Ks: 7
+K927628,COF,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K927653,MCK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K929887,APOL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K931336,DF,ticker,True,SEC tickers; in other companies' 10-Ks: 3
+K93410,CVX,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K93556,SWK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K935703,DLTR,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K936340,DTW,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K936340,DTK,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K936340,DTB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K936340,DTG,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K936340,DTE,ticker,False,SEC tickers; in other companies' 10-Ks: 11
+K936468,LMT,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K93751,STT,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K9389,BALL,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K9389,BLL;BALL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K9389,BLL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K940944,DRI,ticker,False,SEC tickers; in other companies' 10-Ks: 4
+K941548,CAM,ticker,True,SEC tickers; in other companies' 10-Ks: 22
+K943452,WAB,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K943819,RSMDF,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K943819,RMD,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K945764,DNR,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K945841,POOL,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K946581,TTWO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K947484,ACGLN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K947484,ACGL,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K947484,ACGLO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K949039,DO,ticker,True,SEC tickers; in other companies' 10-Ks: 17
+K95304,SUN,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K95521,SVU,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K96021,SYY,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K96223,JEF,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K96943,TFX,ticker,False,SEC tickers; in other companies' 10-Ks: 1
+K97210,TER,ticker,False,SEC tickers; in other companies' 10-Ks: 3
+K97476,TXN,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K97745,TMO,ticker,False,SEC tickers; in other companies' 10-Ks: 0
+K98246,TIF,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K9892,BCR,ticker,False,SEC tickers; in other companies' 10-Ks: 2
+K779152,HENRY,company,False,"word of the SEC name; 51 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 105"
+K1000228,SCHEIN,company,False,"word of the SEC name; 52 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 8"
+K1001039,TWDC,company,False,"word of the SEC name; 8 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 1"
+K1001039,WALT,company,False,"word of the SEC name; 38 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 27"
+K1001039,DISNEY,company,False,"word of the SEC name; 231 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 46"
+K1001082,DISH,company,False,"word of the SEC name; 190 uses per 10-K; other companies' 10-Ks: lowercase 12, capitalized 18"
+K1001250,ESTEE,company,False,"word of the SEC name; 17 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 7"
+K1001250,LAUDER,company,False,"word of the SEC name; 127 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 16"
+K16918,CONSTELLATION,company,False,"word of the SEC name; 61 uses per 10-K; other companies' 10-Ks: lowercase 7, capitalized 27"
+K1004440,CONSTELLATION,company,False,"word of the SEC name; 142 uses per 10-K; other companies' 10-Ks: lowercase 7, capitalized 27"
+K1868275,CONSTELLATION,company,False,"word of the SEC name; 48 uses per 10-K; other companies' 10-Ks: lowercase 7, capitalized 27"
+K100493,TYSON,company,False,"word of the SEC name; 83 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 22"
+K101778,MARATHON,company,False,"word of the SEC name; 72 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 34"
+K1510295,MARATHON,company,False,"word of the SEC name; 102 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 34"
+K101830,NEXTEL,company,False,"word of the SEC name; 128 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 17"
+K1018724,AMAZON,company,False,"word of the SEC name; 93 uses per 10-K; other companies' 10-Ks: lowercase 2, capitalized 155"
+K1018840,ABERCROMBIE,company,False,"word of the SEC name; 118 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 10"
+K1018840,FITCH,company,False,"word of the SEC name; 118 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 234"
+K1018963,ALLEGHENY,company,False,"word of the SEC name; 35 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 21"
+K1094285,TELEDYNE,company,False,"word of the SEC name; 100 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 8"
+K354908,TELEDYNE,company,False,"word of the SEC name; 15 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 8"
+K1021860,OILWELL,company,False,"word of the SEC name; 26 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 7"
+K1021860,VARCO,company,False,"word of the SEC name; 25 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 8"
+K1022079,QUEST,company,False,"word of the SEC name; 59 uses per 10-K; other companies' 10-Ks: lowercase 4, capitalized 22"
+K1035002,VALERO,company,False,"word of the SEC name; 116 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 10"
+K1035443,ALEXANDRIA,company,False,"word of the SEC name; 36 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 17"
+K1037038,POLO,company,False,"word of the SEC name; 41 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"
+K1037038,RALPH,company,False,"word of the SEC name; 194 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 42"
+K1037038,LAUREN,company,False,"word of the SEC name; 235 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 25"
+K1037646,METTLER,company,False,"word of the SEC name; 70 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 1"
+K104169,MART,company,False,"word of the SEC name; 14 uses per 10-K; other companies' 10-Ks: lowercase 2, capitalized 16"
+K104207,WALGREENS,company,False,"word of the SEC name; 78 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 25"
+K104207,BOOTS,company,False,"word of the SEC name; 111 uses per 10-K; other companies' 10-Ks: lowercase 7, capitalized 16"
+K1043277,ROBINSON,company,False,"word of the SEC name; 73 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 30"
+K1043604,JUNIPER,company,False,"word of the SEC name; 73 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 16"
+K1050915,QUANTA,company,False,"word of the SEC name; 28 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"
+K1051470,CROWN,company,False,"word of the SEC name; 17 uses per 10-K; other companies' 10-Ks: lowercase 8, capitalized 42"
+K1051470,CASTLE,company,False,"word of the SEC name; 15 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 34"
+K1053112,CABLEVISION,company,False,"word of the SEC name; 189 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K1054833,COVENTRY,company,False,"word of the SEC name; 40 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K1056288,FEDERATED,company,False,"word of the SEC name; 312 uses per 10-K; other companies' 10-Ks: lowercase 4, capitalized 9"
+K1058090,CHIPOTLE,company,False,"word of the SEC name; 108 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K1058090,MEXICAN,company,False,"word of the SEC name; 51 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 170"
+K1058290,COGNIZANT,company,False,"word of the SEC name; 101 uses per 10-K; other companies' 10-Ks: lowercase 3, capitalized 11"
+K1115222,BRADSTREET,company,False,"word of the SEC name; 64 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 16"
+K1063761,SIMON,company,False,"word of the SEC name; 242 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 33"
+K1064728,PEABODY,company,False,"word of the SEC name; 20 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 16"
+K1066107,PASO,company,False,"word of the SEC name; 89 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 47"
+K1067983,BERKSHIRE,company,False,"word of the SEC name; 146 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 41"
+K1067983,HATHAWAY,company,False,"word of the SEC name; 43 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 35"
+K1069183,AXON,company,False,"word of the SEC name; 91 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 9"
+K1070412,CONSOL,company,False,"word of the SEC name; 219 uses per 10-K; other companies' 10-Ks: lowercase 2, capitalized 15"
+K10795,BECTON,company,False,"word of the SEC name; 46 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 25"
+K10795,DICKINSON,company,False,"word of the SEC name; 42 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 37"
+K1086222,AKAMAI,company,False,"word of the SEC name; 72 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K1090012,DEVON,company,False,"word of the SEC name; 392 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 23"
+K1090872,AGILENT,company,False,"word of the SEC name; 114 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 18"
+K109380,ZIONS,company,False,"word of the SEC name; 56 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K1099800,EDWARDS,company,False,"word of the SEC name; 157 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 32"
+K316709,CHARLES,company,False,"word of the SEC name; 86 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 162"
+K1100682,CHARLES,company,False,"word of the SEC name; 81 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 162"
+K1637459,KRAFT,company,False,"word of the SEC name; 84 uses per 10-K; other companies' 10-Ks: lowercase 7, capitalized 50"
+K1103982,KRAFT,company,False,"word of the SEC name; 80 uses per 10-K; other companies' 10-Ks: lowercase 7, capitalized 50"
+K1545158,KRAFT,company,False,"word of the SEC name; 97 uses per 10-K; other companies' 10-Ks: lowercase 7, capitalized 50"
+K908255,WARNER,company,False,"word of the SEC name; 18 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 48"
+K1377013,WARNER,company,False,"word of the SEC name; 116 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 48"
+K1105705,WARNER,company,False,"word of the SEC name; 356 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 48"
+K1437107,WARNER,company,False,"word of the SEC name; 16 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 48"
+K1108827,QUESTAR,company,False,"word of the SEC name; 36 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K1113169,ROWE,company,False,"word of the SEC name; 174 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 16"
+K1133421,NORTHROP,company,False,"word of the SEC name; 97 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 26"
+K1133421,GRUMMAN,company,False,"word of the SEC name; 97 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 26"
+K1136869,BIOMET,company,False,"word of the SEC name; 41 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K1137411,COLLINS,company,False,"word of the SEC name; 81 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 67"
+K1137789,SEAGATE,company,False,"word of the SEC name; 86 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K884629,WATSON,company,False,"word of the SEC name; 38 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 46"
+K1140536,WATSON,company,False,"word of the SEC name; 97 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 46"
+K11544,BERKLEY,company,False,"word of the SEC name; 113 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K1156039,ELEVANCE,company,False,"word of the SEC name; 5 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K27904,DELTA,company,False,"word of the SEC name; 149 uses per 10-K; other companies' 10-Ks: lowercase 12, capitalized 57"
+K1164727,GOLDCORP,company,False,"word of the SEC name; 21 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 0"
+K1166126,PENNEY,company,False,"word of the SEC name; 76 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 18"
+K1168054,CIMAREX,company,False,"word of the SEC name; 96 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"
+K46765,HELMERICH,company,False,"word of the SEC name; 72 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K46765,PAYNE,company,False,"word of the SEC name; 70 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 16"
+K1170650,MEDCO,company,False,"word of the SEC name; 132 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"
+K1174746,INTERCONTINENTAL,company,False,"word of the SEC name; 9 uses per 10-K; other companies' 10-Ks: lowercase 5, capitalized 37"
+K1174922,WYNN,company,False,"word of the SEC name; 442 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 4"
+K1175454,FLEETCOR,company,False,"word of the SEC name; 30 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 1"
+K1176948,ARES,company,False,"word of the SEC name; 110 uses per 10-K; other companies' 10-Ks: lowercase 5, capitalized 3"
+K1179929,MOLINA,company,False,"word of the SEC name; 94 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K1275283,REYNOLDS,company,False,"word of the SEC name; 39 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 27"
+K1280452,MONOLITHIC,company,False,"word of the SEC name; 20 uses per 10-K; other companies' 10-Ks: lowercase 8, capitalized 7"
+K1316835,FIRSTSOURCE,company,False,"word of the SEC name; 7 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 0"
+K1321655,PALANTIR,company,False,"word of the SEC name; 26 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K783280,DUKE,company,False,"word of the SEC name; 80 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 55"
+K1326160,DUKE,company,False,"word of the SEC name; 647 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 55"
+K1326801,META,company,False,"word of the SEC name; 20 uses per 10-K; other companies' 10-Ks: lowercase 2, capitalized 19"
+K1327567,PALO,company,False,"word of the SEC name; 19 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 40"
+K1327567,ALTO,company,False,"word of the SEC name; 19 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 35"
+K1336917,ARMOUR,company,False,"word of the SEC name; 39 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 12"
+K1352010,EPAM,company,False,"word of the SEC name; 77 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K1358071,CONCHO,company,False,"word of the SEC name; 7 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 7"
+K1361658,WYNDHAM,company,False,"word of the SEC name; 200 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 8"
+K1368007,EURONEXT,company,False,"word of the SEC name; 420 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 21"
+K1373835,SPECTRA,company,False,"word of the SEC name; 178 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 16"
+K1383312,BROADRIDGE,company,False,"word of the SEC name; 104 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 10"
+K1389170,TARGA,company,False,"word of the SEC name; 63 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K1390777,MELLON,company,False,"word of the SEC name; 194 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 130"
+K1396009,VULCAN,company,False,"word of the SEC name; 75 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 8"
+K1403568,ULTA,company,False,"word of the SEC name; 159 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K764180,PHILIP,company,False,"word of the SEC name; 8 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 44"
+K1413329,PHILIP,company,False,"word of the SEC name; 34 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 44"
+K764180,MORRIS,company,False,"word of the SEC name; 8 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 52"
+K1413329,MORRIS,company,False,"word of the SEC name; 34 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 52"
+K1418135,PEPPER,company,False,"word of the SEC name; 73 uses per 10-K; other companies' 10-Ks: lowercase 4, capitalized 15"
+K1418135,SNAPPLE,company,False,"word of the SEC name; 43 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K1418135,KEURIG,company,False,"word of the SEC name; 21 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"
+K909954,KEURIG,company,False,"word of the SEC name; 242 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"
+K1419612,SOLAREDGE,company,False,"word of the SEC name; 14 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 0"
+K14272,BRISTOL,company,False,"word of the SEC name; 22 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 38"
+K14272,MYERS,company,False,"word of the SEC name; 22 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 37"
+K14272,SQUIBB,company,False,"word of the SEC name; 20 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 27"
+K1430602,SCRIPPS,company,False,"word of the SEC name; 133 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 12"
+K1441634,AVAGO,company,False,"word of the SEC name; 6 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"
+K1442145,VERISK,company,False,"word of the SEC name; 56 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K1452575,MEAD,company,False,"word of the SEC name; 62 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 14"
+K1452575,JOHNSON,company,False,"word of the SEC name; 62 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 174"
+K833444,JOHNSON,company,False,"word of the SEC name; 60 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 174"
+K200406,JOHNSON,company,False,"word of the SEC name; 68 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 174"
+K1463101,ENPHASE,company,False,"word of the SEC name; 101 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 3"
+K1466258,TRANE,company,False,"word of the SEC name; 112 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 14"
+K14693,BROWN,company,False,"word of the SEC name; 65 uses per 10-K; other companies' 10-Ks: lowercase 4, capitalized 100"
+K79282,BROWN,company,False,"word of the SEC name; 109 uses per 10-K; other companies' 10-Ks: lowercase 4, capitalized 100"
+K14693,FORMAN,company,False,"word of the SEC name; 56 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 3"
+K1478242,QUINTILES,company,False,"word of the SEC name; 8 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 3"
+K1496048,BROOKFIELD,company,False,"word of the SEC name; 31 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 15"
+K1501585,HUNTINGTON,company,False,"word of the SEC name; 15 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 32"
+K49196,HUNTINGTON,company,False,"word of the SEC name; 147 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 32"
+K1501585,INGALLS,company,False,"word of the SEC name; 59 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 8"
+K1506307,KINDER,company,False,"word of the SEC name; 60 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 12"
+K895421,MORGAN,company,False,"word of the SEC name; 66 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 222"
+K1506307,MORGAN,company,False,"word of the SEC name; 59 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 222"
+K1513761,NORWEGIAN,company,False,"word of the SEC name; 121 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 44"
+K1519751,FORTUNE,company,False,"word of the SEC name; 67 uses per 10-K; other companies' 10-Ks: lowercase 2, capitalized 146"
+K1521332,DELPHI,company,False,"word of the SEC name; 114 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 14"
+K1530721,MICHAEL,company,False,"word of the SEC name; 157 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 323"
+K1530721,KORS,company,False,"word of the SEC name; 159 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 7"
+K1534701,PHILLIPS,company,False,"word of the SEC name; 106 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 44"
+K78239,PHILLIPS,company,False,"word of the SEC name; 38 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 44"
+K1539838,DIAMONDBACK,company,False,"word of the SEC name; 14 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 3"
+K1543151,UBER,company,False,"word of the SEC name; 52 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 14"
+K1585689,HILTON,company,False,"word of the SEC name; 250 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 21"
+K1590895,CAESARS,company,False,"word of the SEC name; 165 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"
+K1590895,ELDORADO,company,False,"word of the SEC name; 6 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 4"
+K1590955,PAYCOM,company,False,"word of the SEC name; 62 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 0"
+K1596532,ARISTA,company,False,"word of the SEC name; 33 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"
+K1601046,KEYSIGHT,company,False,"word of the SEC name; 111 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K46640,HEINZ,company,False,"word of the SEC name; 145 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 30"
+K1637459,HEINZ,company,False,"word of the SEC name; 97 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 30"
+K1645590,HEWLETT,company,False,"word of the SEC name; 88 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 33"
+K47217,HEWLETT,company,False,"word of the SEC name; 33 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 33"
+K1645590,PACKARD,company,False,"word of the SEC name; 88 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 34"
+K47217,PACKARD,company,False,"word of the SEC name; 33 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 34"
+K16732,CAMPBELL,company,False,"word of the SEC name; 106 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 64"
+K1679273,LAMB,company,False,"word of the SEC name; 116 uses per 10-K; other companies' 10-Ks: lowercase 2, capitalized 8"
+K1679273,WESTON,company,False,"word of the SEC name; 115 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 13"
+K1679788,COINBASE,company,False,"word of the SEC name; 93 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 3"
+K1687229,INVITATION,company,False,"word of the SEC name; 21 uses per 10-K; other companies' 10-Ks: lowercase 9, capitalized 3"
+K1699150,GARDNER,company,False,"word of the SEC name; 8 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 22"
+K1699150,INGERSOLL,company,False,"word of the SEC name; 54 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 16"
+K1701605,BAKER,company,False,"word of the SEC name; 140 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 57"
+K808362,BAKER,company,False,"word of the SEC name; 189 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 57"
+K1701605,HUGHES,company,False,"word of the SEC name; 140 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 37"
+K808362,HUGHES,company,False,"word of the SEC name; 186 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 37"
+K1705696,VICI,company,False,"word of the SEC name; 236 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K1711269,MONARCH,company,False,"word of the SEC name; 5 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 7"
+K1725057,CERIDIAN,company,False,"word of the SEC name; 21 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K1781335,OTIS,company,False,"word of the SEC name; 206 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 8"
+K1783879,ROBINHOOD,company,False,"word of the SEC name; 182 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 1"
+K1800,ABBOTT,company,False,"word of the SEC name; 748 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 47"
+K18926,LUMEN,company,False,"word of the SEC name; 18 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 4"
+K19617,CHASE,company,False,"word of the SEC name; 112 uses per 10-K; other companies' 10-Ks: lowercase 6, capitalized 254"
+K1996810,VERNOVA,company,False,"word of the SEC name; 80 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 3"
+K1996862,BUNGE,company,False,"word of the SEC name; 186 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 11"
+K2005951,SMURFIT,company,False,"word of the SEC name; 152 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K203077,JUDE,company,False,"word of the SEC name; 128 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 10"
+K203527,VARIAN,company,False,"word of the SEC name; 20 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 7"
+K2041610,PLUTO,company,False,"word of the SEC name; 8 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K2058873,QNITY,company,False,"word of the SEC name; 136 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K21344,COCA,company,False,"word of the SEC name; 117 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K21344,COLA,company,False,"word of the SEC name; 117 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 13"
+K21665,COLGATE,company,False,"word of the SEC name; 137 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 8"
+K21665,PALMOLIVE,company,False,"word of the SEC name; 121 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K23082,EVERETT,company,False,"word of the SEC name; 6 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 24"
+K24545,COORS,company,False,"word of the SEC name; 89 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"
+K24545,MOLSON,company,False,"word of the SEC name; 69 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 8"
+K921847,HUDSON,company,False,"word of the SEC name; 236 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 56"
+K277135,GRAINGER,company,False,"word of the SEC name; 482 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 10"
+K29669,DONNELLEY,company,False,"word of the SEC name; 63 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K30554,NEMOURS,company,False,"word of the SEC name; 22 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 19"
+K310158,SCHERING,company,False,"word of the SEC name; 17 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 7"
+K310158,PLOUGH,company,False,"word of the SEC name; 17 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 3"
+K313927,CHURCH,company,False,"word of the SEC name; 44 uses per 10-K; other companies' 10-Ks: lowercase 4, capitalized 26"
+K313927,DWIGHT,company,False,"word of the SEC name; 44 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 12"
+K316206,STARWOOD,company,False,"word of the SEC name; 79 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 10"
+K316709,SCHWAB,company,False,"word of the SEC name; 270 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 11"
+K319201,TENCOR,company,False,"word of the SEC name; 23 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 0"
+K32604,EMERSON,company,False,"word of the SEC name; 117 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 29"
+K34088,MOBIL,company,False,"word of the SEC name; 43 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 27"
+K350563,TECO,company,False,"word of the SEC name; 403 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K352541,ALLIANT,company,False,"word of the SEC name; 253 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K354190,GALLAGHER,company,False,"word of the SEC name; 21 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 16"
+K354908,FLIR,company,False,"word of the SEC name; 93 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K37996,FORD,company,False,"word of the SEC name; 436 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 90"
+K38777,FRANKLIN,company,False,"word of the SEC name; 95 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 67"
+K38777,TEMPLETON,company,False,"word of the SEC name; 31 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K4127,SKYWORKS,company,False,"word of the SEC name; 37 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K42582,GOODYEAR,company,False,"word of the SEC name; 164 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 15"
+K4281,HOWMET,company,False,"word of the SEC name; 106 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K48465,HORMEL,company,False,"word of the SEC name; 58 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K51644,INTERPUBLIC,company,False,"word of the SEC name; 21 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K52988,JACOBS,company,False,"word of the SEC name; 69 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 21"
+K55785,KIMBERLY,company,False,"word of the SEC name; 138 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 28"
+K55785,CLARK,company,False,"word of the SEC name; 137 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 62"
+K58492,LEGGETT,company,False,"word of the SEC name; 39 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 3"
+K58492,PLATT,company,False,"word of the SEC name; 30 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"
+K59478,LILLY,company,False,"word of the SEC name; 53 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 25"
+K59558,LINCOLN,company,False,"word of the SEC name; 61 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 55"
+K62709,MARSH,company,False,"word of the SEC name; 143 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 24"
+K64803,CAREMARK,company,False,"word of the SEC name; 33 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 15"
+K702165,NORFOLK,company,False,"word of the SEC name; 207 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 30"
+K704051,LEGG,company,False,"word of the SEC name; 147 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 7"
+K704051,MASON,company,False,"word of the SEC name; 146 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 32"
+K7084,ARCHER,company,False,"word of the SEC name; 66 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 14"
+K7084,DANIELS,company,False,"word of the SEC name; 67 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 17"
+K7084,MIDLAND,company,False,"word of the SEC name; 66 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 49"
+K715957,DOMINION,company,False,"word of the SEC name; 497 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 49"
+K878927,DOMINION,company,False,"word of the SEC name; 84 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 49"
+K74208,DOMINION,company,False,"word of the SEC name; 11 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 49"
+K717423,MURPHY,company,False,"word of the SEC name; 231 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 38"
+K718877,BLIZZARD,company,False,"word of the SEC name; 96 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K719955,SONOMA,company,False,"word of the SEC name; 64 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 12"
+K720005,RAYMOND,company,False,"word of the SEC name; 99 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 32"
+K720005,JAMES,company,False,"word of the SEC name; 101 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 286"
+K721371,CARDINAL,company,False,"word of the SEC name; 178 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 47"
+K723125,MICRON,company,False,"word of the SEC name; 66 uses per 10-K; other companies' 10-Ks: lowercase 8, capitalized 15"
+K72741,EVERSOURCE,company,False,"word of the SEC name; 116 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K728535,HUNT,company,False,"word of the SEC name; 44 uses per 10-K; other companies' 10-Ks: lowercase 7, capitalized 21"
+K72903,XCEL,company,False,"word of the SEC name; 315 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 10"
+K731802,ATMOS,company,False,"word of the SEC name; 90 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 4"
+K732717,BELL,company,False,"word of the SEC name; 6 uses per 10-K; other companies' 10-Ks: lowercase 3, capitalized 61"
+K732712,VERIZON,company,False,"word of the SEC name; 142 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 57"
+K743316,MAXIM,company,False,"word of the SEC name; 73 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 10"
+K745732,ROSS,company,False,"word of the SEC name; 154 uses per 10-K; other companies' 10-Ks: lowercase 8, capitalized 31"
+K746515,EXPEDITORS,company,False,"word of the SEC name; 153 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 1"
+K76334,PARKER,company,False,"word of the SEC name; 84 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 28"
+K76334,HANNIFIN,company,False,"word of the SEC name; 63 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K764065,CLIFFS,company,False,"word of the SEC name; 81 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 14"
+K764622,PINNACLE,company,False,"word of the SEC name; 119 uses per 10-K; other companies' 10-Ks: lowercase 5, capitalized 26"
+K773910,ANADARKO,company,False,"word of the SEC name; 271 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 32"
+K779152,JACK,company,False,"word of the SEC name; 51 uses per 10-K; other companies' 10-Ks: lowercase 2, capitalized 56"
+K78239,HEUSEN,company,False,"word of the SEC name; 59 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K78814,PITNEY,company,False,"word of the SEC name; 119 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 8"
+K78814,BOWES,company,False,"word of the SEC name; 119 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 8"
+K789073,SUNTORY,company,False,"word of the SEC name; 7 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K789570,MIRAGE,company,False,"word of the SEC name; 11 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K793952,HARLEY,company,False,"word of the SEC name; 149 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K793952,DAVIDSON,company,False,"word of the SEC name; 145 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 11"
+K797468,OCCIDENTAL,company,False,"word of the SEC name; 522 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 23"
+K80424,PROCTER,company,False,"word of the SEC name; 113 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 58"
+K80424,GAMBLE,company,False,"word of the SEC name; 113 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 65"
+K812074,OWENS,company,False,"word of the SEC name; 81 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 24"
+K814453,RUBBERMAID,company,False,"word of the SEC name; 41 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 4"
+K814547,ISAAC,company,False,"word of the SEC name; 20 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 24"
+K818479,SIRONA,company,False,"word of the SEC name; 124 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K827054,MICROCHIP,company,False,"word of the SEC name; 36 uses per 10-K; other companies' 10-Ks: lowercase 6, capitalized 6"
+K831259,FREEPORT,company,False,"word of the SEC name; 49 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 18"
+K836106,NOVELLUS,company,False,"word of the SEC name; 111 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K849213,PLUM,company,False,"word of the SEC name; 196 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K850209,LOCKER,company,False,"word of the SEC name; 112 uses per 10-K; other companies' 10-Ks: lowercase 3, capitalized 7"
+K858470,CABOT,company,False,"word of the SEC name; 21 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 20"
+K858470,COTERRA,company,False,"word of the SEC name; 14 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K858877,CISCO,company,False,"word of the SEC name; 111 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 53"
+K85961,RYDER,company,False,"word of the SEC name; 93 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 23"
+K865752,HANSEN,company,False,"word of the SEC name; 48 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 15"
+K865752,MONSTER,company,False,"word of the SEC name; 231 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 18"
+K872589,REGENERON,company,False,"word of the SEC name; 42 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 7"
+K874716,IDEXX,company,False,"word of the SEC name; 112 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 4"
+K874766,HARTFORD,company,False,"word of the SEC name; 75 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 40"
+K875045,IDEC,company,False,"word of the SEC name; 15 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 10"
+K875320,VERTEX,company,False,"word of the SEC name; 26 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 11"
+K877212,ZEBRA,company,False,"word of the SEC name; 46 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 5"
+K877890,CITRIX,company,False,"word of the SEC name; 131 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K879101,KIMCO,company,False,"word of the SEC name; 78 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 0"
+K8818,AVERY,company,False,"word of the SEC name; 20 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 15"
+K8818,DENNISON,company,False,"word of the SEC name; 20 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 12"
+K882095,GILEAD,company,False,"word of the SEC name; 47 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 12"
+K882184,HORTON,company,False,"word of the SEC name; 64 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"
+K884887,ROYAL,company,False,"word of the SEC name; 87 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 110"
+K884887,CARIBBEAN,company,False,"word of the SEC name; 101 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 100"
+K8868,AVON,company,False,"word of the SEC name; 200 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 20"
+K886982,GOLDMAN,company,False,"word of the SEC name; 147 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 117"
+K886982,SACHS,company,False,"word of the SEC name; 147 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 114"
+K895126,CHESAPEAKE,company,False,"word of the SEC name; 73 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 25"
+K931336,DEAN,company,False,"word of the SEC name; 75 uses per 10-K; other companies' 10-Ks: lowercase 3, capitalized 52"
+K895421,STANLEY,company,False,"word of the SEC name; 66 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 117"
+K93556,STANLEY,company,False,"word of the SEC name; 57 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 117"
+K89800,SHERWIN,company,False,"word of the SEC name; 42 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K898173,REILLY,company,False,"word of the SEC name; 107 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"
+K899689,VORNADO,company,False,"word of the SEC name; 202 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K899866,ALEXION,company,False,"word of the SEC name; 66 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 2"
+K90185,SIGMA,company,False,"word of the SEC name; 53 uses per 10-K; other companies' 10-Ks: lowercase 5, capitalized 32"
+K90185,ALDRICH,company,False,"word of the SEC name; 52 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 4"
+K906345,CAMDEN,company,False,"word of the SEC name; 358 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 12"
+K906709,NEKTAR,company,False,"word of the SEC name; 36 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 6"
+K910521,DECKERS,company,False,"word of the SEC name; 56 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 1"
+K910606,REGENCY,company,False,"word of the SEC name; 95 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 14"
+K91142,SMITH,company,False,"word of the SEC name; 90 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 183"
+K912750,NEWFIELD,company,False,"word of the SEC name; 50 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 8"
+K91419,SMUCKER,company,False,"word of the SEC name; 50 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 11"
+K91440,SNAP,company,False,"word of the SEC name; 508 uses per 10-K; other companies' 10-Ks: lowercase 1, capitalized 20"
+K915389,EASTMAN,company,False,"word of the SEC name; 246 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 18"
+K915912,AVALON,company,False,"word of the SEC name; 142 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 10"
+K916076,MARTIN,company,False,"word of the SEC name; 72 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 130"
+K916076,MARIETTA,company,False,"word of the SEC name; 71 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"
+K920522,ESSEX,company,False,"word of the SEC name; 134 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 8"
+K921738,PENN,company,False,"word of the SEC name; 90 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 38"
+K922621,ERIE,company,False,"word of the SEC name; 48 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 20"
+K93556,DECKER,company,False,"word of the SEC name; 69 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 23"
+K936468,LOCKHEED,company,False,"word of the SEC name; 22 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 32"
+K940944,DARDEN,company,False,"word of the SEC name; 68 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 7"
+K943452,WESTINGHOUSE,company,False,"word of the SEC name; 31 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 17"
+K947484,ARCH,company,False,"word of the SEC name; 207 uses per 10-K; other companies' 10-Ks: lowercase 6, capitalized 14"
+K96223,LEUCADIA,company,False,"word of the SEC name; 29 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 1"
+K97745,THERMO,company,False,"word of the SEC name; 121 uses per 10-K; other companies' 10-Ks: lowercase 2, capitalized 24"
+K97745,FISHER,company,False,"word of the SEC name; 130 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 48"
+K9892,BARD,company,False,"word of the SEC name; 193 uses per 10-K; other companies' 10-Ks: lowercase 0, capitalized 9"

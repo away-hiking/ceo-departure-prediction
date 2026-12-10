@@ -1,0 +1,57 @@
+# Secrets: never commit. Copy .env.example to .env and fill it in.
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Claude Code's local settings and hooks (machine-specific)
+.claude/
+
+# Kept out of the repository (author's decision, Dec 6): the submitted proposal and the Claude Code instructions file
+*Project_Proposal.pdf
+CLAUDE.md
+# Early working files not needed to reproduce anything (author's decision: be conservative)
+oct31_ceo_project_chat.md
+proposal.md
+project_brainstorming.md
+# Course assignment text (course material, kept for reference only)
+CPSC1710_Final_Project_Assignment.docx
+# Presentation slides and speaker notes (submitted in Canvas, not part of the repository)
+presentation/
+# Showcase Report, its figures and build script (submitted in Canvas, not part of the repository)
+report/
+# Superseded figure folder (copied to report/figures; to be deleted)
+docs/
+# Project planning and working documents (author's decision, Dec 10: kept out of the public repository)
+Project_Plan.md
+Project_Log.md
+Handover.md
+AI_Feature_Plan.md
+Report_Notes.md
+# Run logs: they can contain local file paths
+*.log
+data/*/processed/*log*.txt
+
+# Data: SEC filings as downloaded (about 80 GB; re-downloadable with the Module 2 scripts)
+data/*/raw/
+
+# Data: large derived text, rebuilt from raw/ by the scripts
+data/*/processed/filing_text/
+data/*/processed/text/
+data/*/processed/full_ai_inputs/
+data/*/processed/full_ai_inputs_unmasked/
+data/*/processed/full_test_ai_inputs/
+data/*/processed/ai_inputs/
+data/*/processed/ai_inputs_unmasked/
+# Raw Claude API responses (the parsed answers are kept in the CSVs)
+data/*/processed/api_results/
+# Lock files from batch runs
+*.lock
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

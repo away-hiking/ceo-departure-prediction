@@ -1,0 +1,18 @@
+company_id,filed,accession,expected_counted,basis
+C0001,2013-07-01,0001001039-13-000098,no,contract extension only (rule 1)
+C0001,2020-02-25,0001744489-20-000054,yes,Iger to Chapek; handover table
+C0001,2022-11-21,0001744489-22-000200,yes,Chapek to Iger; handover table
+C0001,2026-02-03,0001744489-26-000022,yes,Iger transition out; handover table says appears correct
+C0002,2016-12-01,0001193125-16-782502,yes,Schultz to executive chair; missed by first screen
+C0002,2018-06-05,0001193125-18-183697,no,chair not CEO; handover table
+C0002,2021-01-26,0001193125-21-017711,no,COO leaves to be CEO elsewhere; handover table
+C0002,2022-03-16,0001193125-22-076780,yes,Johnson retires; handover table
+C0002,2022-09-01,0001193125-22-236650,no,successor to interim Schultz; handover table
+C0002,2023-03-21,0000829224-23-000022,no,interim handover follow-up; handover table
+C0002,2023-03-28,0000829224-23-000025,no,severance plan change; handover table
+C0002,2024-08-14,0001193125-24-200724,yes,Niccol replaces Narasimhan; handover table
+C0002,2024-09-16,0000829224-24-000044,no,division CEO; handover table
+C0003,2016-01-11,0001571049-16-010648,yes,Hugin to executive chair; missed by first screen
+C0008,2015-10-20,0001193125-15-347459,no,medical leave with acting CEO (rule 2)
+C0006,2014-12-10,0001193125-14-439128,no,retirement tied to merger (rule 4)
+C0016,2026-09-15,0001140361-26-036566,yes,departure announced without date or successor (rule 3)

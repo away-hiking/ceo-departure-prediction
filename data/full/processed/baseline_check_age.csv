@@ -1,0 +1,216 @@
+company_id,year,surname,source,age,votes,context
+C0001,2012,Iger,10-K,61,1,Title Executive Officer Since Robert A. Iger 61 Chairman and Chief Executive Officer (1
+C0001,2013,Iger,10-K,62,1,Title Executive Officer Since Robert A. Iger 62 Chairman and Chief Executive Officer (1
+C0001,2014,Iger,10-K,63,1,Title Executive Officer Since Robert A. Iger 63 Chairman and Chief Executive Officer (1
+C0001,2015,Iger,10-K,64,1,Title Executive Officer Since Robert A. Iger 64 Chairman and Chief Executive Officer (1
+C0001,2016,Iger,10-K,65,1,Title Executive Officer Since Robert A. Iger 65 Chairman and Chief Executive Officer (1
+C0001,2017,Iger,10-K,66,1,Title Executive Officer Since Robert A. Iger 66 Chairman and Chief Executive Officer (1
+C0001,2018,Iger,10-K,67,1,Title Executive Officer Since Robert A. Iger 67 Chairman and Chief Executive Officer (1
+C0001,2019,Iger,10-K,68,1,Title Executive Officer Since Robert A. Iger 68 Chairman and Chief Executive Officer (1
+C0001,2020,Chapek,10-K,61,1,9 Executive Chairman (1) 2000 Robert A. Chapek 61 Chief Executive Officer (2) 2020 Alan N
+C0001,2021,Chapek,10-K,62,1,0 Executive Chairman (1) 2000 Robert A. Chapek 62 Chief Executive Officer (2) 2020 Alan N
+C0001,2022,Iger,10-K,71,1,Title Executive Officer Since Robert A. Iger 71 Chief Executive Officer (1) 11/20/2022 
+C0001,2023,Iger,10-K,72,1,Title Executive Officer Since Robert A. Iger 72 Chief Executive Officer (1) 2022 Kevin 
+C0001,2024,Iger,10-K,73,1,Title Executive Officer Since Robert A. Iger 73 Chief Executive Officer (1) 2022 Hugh F
+C0001,2025,Iger,10-K,74,1,Title Executive Officer Since Robert A. Iger 74 Chief Executive Officer (1) 2022 Hugh F
+C0002,2012,Schultz,10-K,59,1,"the registrant Name Age Position Howard Schultz 59 chairman, president and chief executive"
+C0002,2013,Schultz,10-K,60,1,"the Registrant Name Age Position Howard Schultz 60 chairman, president and chief executive"
+C0002,2014,Schultz,10-K,61,1,"the Registrant Name Age Position Howard Schultz 61 chairman, president and chief executive"
+C0002,2015,Schultz,10-K,62,1,the Registrant Name Age Position Howard Schultz 62 chairman and chief executive officer Ke
+C0002,2016,Schultz,10-K,63,1,the Registrant Name Age Position Howard Schultz 63 chairman and chief executive officer Ke
+C0002,2017,Johnson,10-K,57,1, Schultz 64 executive chairman Kevin R. Johnson 57 president and chief executive officer R
+C0002,2018,Johnson,10-K,58,1,e Registrant Name Age Position Kevin R. Johnson 58 president and chief executive officer R
+C0002,2019,Johnson,10-K,59,1,ive Officers Name Age Position Kevin R. Johnson 59 president and chief executive officer R
+C0002,2020,Johnson,10-K,60,1,ive Officers Name Age Position Kevin R. Johnson 60 president and chief executive officer R
+C0002,2021,Johnson,10-K,61,1,ive Officers Name Age Position Kevin R. Johnson 61 president and chief executive officer J
+C0002,2022,Schultz,10-K,69,1,utive Officers Name Age Position Howard Schultz 69 interim chief executive officer Laxman 
+C0002,2023,Narasimhan,10-K,56,1,utive Officers Name Age Position Laxman Narasimhan 56 chief executive officer Michael Conway 
+C0002,2024,Niccol,10-K,50,1,cutive Officers Name Age Position Brian Niccol 50 chairman and chief executive officer Ra
+C0002,2025,Niccol,10-K,51,1,cutive Officers Name Age Position Brian Niccol 51 chairman and chief executive officer Ca
+C0002,2026,Niccol,10-K,52,1,cutive Officers Name Age Position Brian Niccol 52 chairman and chief executive officer Ca
+C0003,2012,Hugin,proxy 2011-05-02,56,2,rectors. Name Age(1) Position Robert J. Hugin 56 Chief Executive Officer and Director Mi
+C0003,2013,Hugin,proxy 2012-04-30,57,2,rectors. Name Age(1) Position Robert J. Hugin 57 Chairman of the Board and Chief Executi
+C0003,2014,Hugin,proxy 2013-05-01,58,2,rectors. Name Age(1) Position Robert J. Hugin 58 Chairman of the Board and Chief Executi
+C0003,2015,Hugin,proxy 2014-04-28,59,2,rectors. Name Age(1) Position Robert J. Hugin 59 Chairman of the Board and Chief Executi
+C0003,2016,Hugin,proxy 2015-04-30,60,2,rectors. Name Age(1) Position Robert J. Hugin 60 Chairman of the Board and Chief Executi
+C0003,2017,Alles,proxy 2016-04-28,57,2,Executive Chairman of the Board Mark J. Alles 57 Director and Chief Executive Officer Ri
+C0003,2018,Alles,proxy 2017-04-27,58,3,"ecutive Robert J. Hugin 62 2001 Mark J. Alles 58 2016 Richard W. Barker, D.Phil., OBE 68"
+C0003,2019,Alles,proxy 2018-04-30,59,3,"minating Compensation Executive Mark J. Alles 59 2016 Richard W. Barker, D.Phil., OBE 69"
+C0004,2019,Dorsey,proxy 2018-04-11,41,3,6 2018 2021 X Continuing Directors Jack Dorsey III 41 Chief Executive Officer and Director 20
+C0004,2020,Dorsey,proxy 2019-04-08,42,3,ing at the Annual Meeting/Nominees Jack Dorsey III 42 Chief Executive Officer and Director 20
+C0004,2021,Dorsey,proxy 2020-04-15,43,3,n (1) II 39 Director 2020 2021 — X Jack Dorsey III 43 Chief Executive Officer and Director 20
+C0004,2022,Agrawal,8-K 2021-11-29,37,1,"t the 2022 meeting of stockholders. Mr. Agrawal, 37, has served as the Company’s Chief Tech"
+C0005,2012,Murphy,10-K,50,1,"d Brands, Inc. from 2004 to 2006. Glenn Murphy , 50, Chairman and Chief Executive Officer s"
+C0005,2013,Murphy,10-K,51,1,"s & Mauritz AB from 2005 to 2007. Glenn Murphy , 51, Chairman and Chief Executive Officer s"
+C0005,2014,Murphy,10-K,52,1,"s & Mauritz AB from 2005 to 2007. Glenn Murphy , 52, Chairman and Chief Executive Officer s"
+C0005,2015,Peck,10-K,59,1,"ition, and Principal Occupation: Arthur Peck , 59, Director and Chief Executive Officer s"
+C0005,2016,Peck,10-K,60,1,"ition, and Principal Occupation: Arthur Peck , 60, Director and Chief Executive Officer s"
+C0005,2017,Peck,10-K,61,1,"ition, and Principal Occupation: Arthur Peck , 61, Director, and President and Chief Exec"
+C0005,2018,Peck,10-K,62,1,"ition, and Principal Occupation: Arthur Peck , 62, Director, and President and Chief Exec"
+C0005,2019,Peck,10-K,63,1,"ition, and Principal Occupation: Arthur Peck , 63, Director, and President and Chief Exec"
+C0005,2020,Fisher,10-K,65,1,"istics from 2012 to August 2015. Robert Fisher , 65, Interim President and Chief Executive "
+C0005,2021,Syngal,10-K,51,1,"Inc. from 2013 to January 2017. 7 Sonia Syngal , 51, Chief Executive Officer effective Marc"
+C0006,2012,Wasson,10-K,54,1,xperience Age Office(s) Held Gregory D. Wasson 54 President and Chief Executive Officer P
+C0006,2013,Wasson,10-K,54,1,son. Name Age Office(s) Held Gregory D. Wasson 54 President and Chief Executive Officer S
+C0006,2014,Wasson,10-K,55,1,son. Name Age Office(s) Held Gregory D. Wasson 55 President and Chief Executive Officer T
+C0006,2015,Pessina,10-K,74,1,Executive Chairman of the Board Stefano Pessina 74 Executive Vice Chairman and Chief Execu
+C0006,2016,Pessina,10-K,75,1,Executive Chairman of the Board Stefano Pessina 75 Executive Vice Chairman and Chief Execu
+C0006,2017,Pessina,10-K,76,1,Executive Chairman of the Board Stefano Pessina 76 Executive Vice Chairman and Chief Execu
+C0006,2018,Pessina,10-K,77,1,Executive Chairman of the Board Stefano Pessina 77 Executive Vice Chairman and Chief Execu
+C0006,2019,Pessina,10-K,78,1,Executive Chairman of the Board Stefano Pessina 78 Executive Vice Chairman and Chief Execu
+C0006,2020,Pessina,10-K,79,1,Executive Chairman of the Board Stefano Pessina 79 Executive Vice Chairman and Chief Execu
+C0006,2021,Brewer,10-K,58,1,xecutive Chairman of the Board Rosalind Brewer 58 Chief Executive Officer Ornella Barra 6
+C0006,2022,Brewer,10-K,60,1,xecutive Chairman of the Board Rosalind Brewer 60 Chief Executive Officer Ornella Barra 6
+C0006,2023,Graham,10-K,67,1,ecutive Chairman of the Board Ginger L. Graham 67 Interim Chief Executive Officer Ornella
+C0006,2024,Wentworth,10-K,64,1, 83 Executive Chairman of the Board Tim Wentworth 64 Chief Executive Officer Manmohan Mahaja
+C0007,2012,Ward,10-K,61,1,"ience During Past Five Years Michael J. Ward, 61 Chairman, President and Chief Executive"
+C0007,2013,Ward,10-K,62,1,"ience During Past Five Years Michael J. Ward, 62 Chairman, President and Chief Executive"
+C0007,2014,Ward,10-K,63,1,"ience During Past Five Years Michael J. Ward, 63 Chairman, President and Chief Executive"
+C0007,2015,Ward,10-K,64,1," and Age Business Experience Michael J. Ward, 64 Chairman, President and Chief Executive"
+C0007,2016,Ward,10-K,65,1,"ience During Past Five Years Michael J. Ward, 65 Chairman and Chief Executive Officer A "
+C0007,2017,Ward,10-K,66,1,"ience During Past Five Years Michael J. Ward, 66 Chairman and Chief Executive Officer A "
+C0007,2018,Foote,10-K,64,1,"erience During Past Five Years James M. Foote, 64 President and Chief Executive Officer F"
+C0007,2019,Foote,10-K,65,1,"erience During Past Five Years James M. Foote, 65 President and Chief Executive Officer F"
+C0007,2020,Foote,10-K,66,1,"erience During Past Five Years James M. Foote, 66 President and Chief Executive Officer F"
+C0007,2021,Foote,10-K,67,1,"erience During Past Five Years James M. Foote, 67 President and Chief Executive Officer F"
+C0007,2022,Foote,10-K,68,1,"erience During Past Five Years James M. Foote, 68 President and Chief Executive Officer F"
+C0007,2023,Hinrichs,10-K,56,1,"rience During Past Five Years Joseph R. Hinrichs, 56 President and Chief Executive Officer H"
+C0007,2024,Hinrichs,10-K,57,1,"rience During Past Five Years Joseph R. Hinrichs, 57 President and Chief Executive Officer H"
+C0007,2025,Hinrichs,10-K,58,1,"rience During Past Five Years Joseph R. Hinrichs, 58 President and Chief Executive Officer M"
+C0007,2026,Angel,10-K,70,1,"ience During Past Five Years Stephen F. Angel, 70 President and Chief Executive Officer M"
+C0008,2016,Munoz,10-K,57,1,"s, finance and aircraft programs. Oscar Munoz. Age 57. Mr. Munoz was named President and Chie"
+C0008,2017,Munoz,10-K,58,1,"apital and ValuJet Airlines, Inc. Oscar Munoz. Age 58. Mr. Munoz has served as Chief Executiv"
+C0008,2018,Munoz,10-K,59,1,"apital and ValuJet Airlines, Inc. Oscar Munoz. Age 59. Mr. Munoz has served as Chief Executiv"
+C0008,2019,Munoz,10-K,60,1,"s, finance and aircraft programs. Oscar Munoz. Age 60. Mr. Munoz has served as Chief Executiv"
+C0008,2020,Munoz,10-K,61,1,"s, finance and aircraft programs. Oscar Munoz. Age 61. Mr. Munoz has served as Chief Executiv"
+C0008,2021,Kirby,10-K,53,1,ny joined Continental in 1997. J. Scott Kirby. Age 53. Mr. Kirby has served as Chief Executiv
+C0008,2022,Kirby,10-K,54,1,y and Chief Digital Officer 56 J. Scott Kirby Chief Executive Officer 54 Gerald Laderman Executive Vice Presiden
+C0008,2023,Kirby,10-K,55,1, and Chief Customer Officer 57 J. Scott Kirby Chief Executive Officer 55 Gerald Laderman Executive Vice Presiden
+C0008,2024,Kirby,10-K,56,1, and Chief Customer Officer 58 J. Scott Kirby Chief Executive Officer 56 Michael Leskinen Executive Vice Preside
+C0008,2025,Kirby,10-K,57,1, 56 Brett J. Hart President 55 J. Scott Kirby Chief Executive Officer 57 Michael Leskinen Executive Vice Preside
+C0008,2026,Kirby,10-K,58,1, 57 Brett J. Hart President 56 J. Scott Kirby Chief Executive Officer 58 Michael Leskinen Executive Vice Preside
+C0009,2012,Lawrie,10-K,58,1,gistrant Family Relationship J. Michael Lawrie 58 2012 Indefinite President and Chief Exe
+C0009,2013,Lawrie,10-K,59,1,ing date Family Relationship J. Michael Lawrie 59 2012 Indefinite President and Chief Exe
+C0009,2014,Lawrie,10-K,60,1,ing date Family Relationship J. Michael Lawrie 60 2012 Indefinite President and Chief Exe
+C0009,2015,Lawrie,10-K,61,1,ing date Family Relationship J. Michael Lawrie 61 2012 Indefinite President and Chief Exe
+C0009,2017,Lawrie,proxy 2016-06-24,63,3,Sachin Lawande 49 2015 • 1 M J. Michael Lawrie 63 2012 1 EO EO EO Brian P. MacDonald 50 2
+C0009,2018,Lawrie,10-K,64,1,"ing date Family Relationship J. Michael Lawrie 64 2017 Indefinite Chairman, President and"
+C0009,2019,Lawrie,10-K,65,1,"ing date Family Relationship J. Michael Lawrie 65 2017 Indefinite Chairman, President and"
+C0009,2020,Salvino,10-K,54,1,ing date Family Relationship Michael J. Salvino 54 2019 Indefinite President and Chief Exe
+C0009,2021,Salvino,10-K,55,1,ing date Family Relationship Michael J. Salvino 55 2019 Indefinite President and Chief Exe
+C0009,2022,Salvino,10-K,56,1,ing date Family Relationship Michael J. Salvino 56 2019 Indefinite President and Chief Exe
+C0009,2023,Salvino,10-K,57,1,"ing date Family Relationship Michael J. Salvino 57 2019 Indefinite Chairman, President and"
+C0010,2012,Craighead,10-K,52,1,loyed by the Company in 2004. Martin S. Craighead 52 Chief Executive Officer of the Company 
+C0010,2013,Craighead,10-K,53,1,ices presently held. Name Age Martin S. Craighead 53 Chief Executive Officer since January 2
+C0010,2014,Craighead,10-K,54,1, executive officers. Name Age Martin S. Craighead 54 Chairman of the Board of Directors of t
+C0010,2015,Craighead,10-K,55,1,officers. Name Age Background Martin S. Craighead 55 Chairman of the Board of Directors of t
+C0010,2016,Craighead,10-K,56,1,officers. Name Age Background Martin S. Craighead 56 Chairman of the Board of Directors of t
+C0010,2017,Craighead,10-K,57,1,officers. Name Age Background Martin S. Craighead 57 Chairman of the Board of Directors of t
+C0011,2018,Simonelli,10-K,44,1,"ame Age Position and Background Lorenzo Simonelli 44 Chairman, President and Chief Executive"
+C0011,2019,Simonelli,10-K,45,1,"ame Age Position and Background Lorenzo Simonelli 45 Chairman, President and Chief Executive"
+C0011,2020,Simonelli,10-K,46,1,"ame Age Position and Background Lorenzo Simonelli 46 Chairman, President and Chief Executive"
+C0011,2021,Simonelli,10-K,47,1,"ame Age Position and Background Lorenzo Simonelli 47 Chairman, President and Chief Executive"
+C0011,2022,Simonelli,10-K,48,1,"ame Age Position and Background Lorenzo Simonelli 48 Chairman, President and Chief Executive"
+C0011,2023,Simonelli,10-K,49,1,"ame Age Position and Background Lorenzo Simonelli 49 Chairman, President and Chief Executive"
+C0011,2024,Simonelli,10-K,50,1,"ame Age Position and Background Lorenzo Simonelli 50 Chairman, President and Chief Executive"
+C0011,2025,Simonelli,10-K,51,1,"ame Age Position and Background Lorenzo Simonelli 51 Chairman, President and Chief Executive"
+C0011,2026,Simonelli,10-K,52,1,"ame Age Position and Background Lorenzo Simonelli 52 Chairman, President and Chief Executive"
+C0012,2025,Rowan,proxy 2024-04-26,61,2,w York 10019. Name Age Position(s) Marc Rowan 61 Chief Executive Officer and Director Ja
+C0012,2026,Rowan,proxy 2025-04-25,62,2,w York 10019. Name Age Position(s) Marc Rowan 62 Chair and Chief Executive Officer James
+C0013,2018,Tan,10-K,58,1,: Name Age Positions and Offices Lip-Bu Tan 58 Chief Executive Officer and Director Jo
+C0013,2019,Tan,10-K,59,1,: Name Age Positions and Offices Lip-Bu Tan 59 Chief Executive Officer and Director Jo
+C0013,2020,Tan,10-K,60,1,: Name Age Positions and Offices Lip-Bu Tan 60 Chief Executive Officer and Director Jo
+C0013,2021,Tan,10-K,61,1,: Name Age Positions and Offices Lip-Bu Tan 61 Chief Executive Officer and Director Jo
+C0013,2022,Devgan,10-K,52,1, Name Age Positions and Offices Anirudh Devgan 52 President and Chief Executive Officer J
+C0013,2023,Devgan,10-K,53,1, Name Age Positions and Offices Anirudh Devgan 53 President and Chief Executive Officer J
+C0013,2024,Devgan,10-K,54,1, Name Age Positions and Offices Anirudh Devgan 54 President and Chief Executive Officer J
+C0013,2025,Devgan,10-K,55,1, Name Age Positions and Offices Anirudh Devgan 55 President and Chief Executive Officer J
+C0013,2026,Devgan,10-K,56,1, Name Age Positions and Offices Anirudh Devgan 56 President and Chief Executive Officer J
+C0014,2012,Wallace,later proxy 2013-09-26,53,1,porate governance expertise. Richard P. Wallace Director since 2006 Age: 53 Board Committees : None Other Public Co
+C0014,2013,Wallace,later proxy 2013-09-26,53,1,porate governance expertise. Richard P. Wallace Director since 2006 Age: 53 Board Committees : None Other Public Co
+C0014,2014,Wallace,proxy 2013-09-26,53,1,porate governance expertise. Richard P. Wallace Director since 2006 Age: 53 Board Committees : None Other Public Co
+C0014,2015,Wallace,proxy 2014-09-25,54,1,ns as a member of our Board. Richard P. Wallace Director since 2006 Age: 54 Board Committees: None Other Public Com
+C0014,2016,Wallace,proxy 2015-09-24,55,1,ns as a member of our Board. Richard P. Wallace Director since 2006 Age : 55 Board Committees : None Other Public Co
+C0014,2017,Wallace,proxy 2016-09-23,56,1,ns as a member of our Board. Richard P. Wallace Director since: 2006 Age : 56 Board Committees : None Other U.S. Publ
+C0014,2018,Wallace,proxy 2017-09-21,57,2,as a member of our Board. 17 Richard P. Wallace Director since : 2006 Age : 57 Board Committees : None Other U.S. Publ
+C0014,2019,Wallace,proxy 2018-09-28,58,2,ns as a member of our Board. Richard P. Wallace Director since : 2006 Age : 58 Board Committees : None Other U.S. Publ
+C0014,2020,Wallace,proxy 2019-09-20,59,2,tions as a member of our Board. Richard Wallace Director since : 2006 Age : 59 Board Committees : None Other U.S. Publ
+C0014,2021,Wallace,proxy 2020-09-23,60,2,tions as a member of our Board. Richard Wallace Director since : 2006 Age : 60 Board Committees : None Other U.S. Publ
+C0014,2022,Wallace,proxy 2021-09-24,61,2,tions as a member of our Board. Richard Wallace Director since: 2006 Age: 61 Board Committees: None Other U.S. Publi
+C0014,2023,Wallace,proxy 2022-09-22,62,3, Statement Table of Contents 17 Richard Wallace Director Since: 2006 Age: 62 Board Committees: None Background Mr. W
+C0014,2024,Wallace,proxy 2023-09-21,63,3, Statement Table of Contents 19 Richard Wallace Director Since: 2006 Age: 63 Board Committees: None Background Mr. W
+C0014,2025,Wallace,proxy 2024-09-24,64,3, Statement Table of Contents 19 Richard Wallace Director Since: 2006 Age: 64 Board Committees: None Background Mr. W
+C0014,2026,Wallace,proxy 2025-09-23,65,3,of Directors and its Committees Richard Wallace Director Since: 2006 Age: 65 Board Committees: None Background Mr. W
+C0015,2019,Werner,10-K,53,1,"July 15, 2019: Name Title Age Thomas P. Werner Director, President and Chief Executive Officer 53 Robert M. McNutt Senior Vice President "
+C0015,2020,Werner,10-K,54,1,"July 20, 2020: Name Title Age Thomas P. Werner Director, President and Chief Executive Officer 54 Robert M. McNutt Senior Vice President "
+C0015,2021,Werner,10-K,55,1,"July 19, 2021: Name Title Age Thomas P. Werner Director, President and Chief Executive Officer 55 Robert M. McNutt* Senior Vice President"
+C0015,2022,Werner,10-K,56,1,"July 18, 2022: Name Title Age Thomas P. Werner Director, President and Chief Executive Officer 56 Bernadette M. Madarieta Senior Vice Pre"
+C0015,2023,Werner,10-K,57,1,"July 17, 2023: Name Title Age Thomas P. Werner Director, President and Chief Executive Officer 57 Bernadette M. Madarieta Chief Financial"
+C0015,2024,Werner,10-K,58,1,"July 17, 2024: Name Title Age Thomas P. Werner Director, President and Chief Executive Officer 58 Bernadette M. Madarieta Chief Financial"
+C0015,2025,Smith,10-K,48,1,"uly 17, 2025: Name Title Age Michael J. Smith Director, President and Chief Executive Officer 48 Michael C. Crowley President, North Ame"
+C0016,2021,Marks,later proxy 2021-03-12,57,1,"n, Otis Worldwide Corporation Judith F. Marks , 57 President & CEO, Otis Worldwide Corpora"
+C0016,2022,Marks,proxy 2021-03-12,57,1,"n, Otis Worldwide Corporation Judith F. Marks , 57 President & CEO, Otis Worldwide Corpora"
+C0016,2023,Marks,proxy 2022-04-08,58,1,"ormer Chairman, SPX FLOW Inc. Judith F. Marks , 58 Chair, Chief Executive Officer and Pres"
+C0016,2024,Marks,proxy 2023-04-06,59,1,"nc. Director since April 2020 Judith F. Marks , 59 Chair, Chief Executive Officer and Pres"
+C0016,2025,Marks,proxy 2024-04-05,60,1,"nc. Director since April 2020 Judith F. Marks , 60 Chair, Chief Executive Officer and Pres"
+C0016,2026,Marks,proxy 2025-04-04,61,1,"ce April 2020 NON-INDEPENDENT Judith F. Marks , 61 Chair, Chief Executive Officer and Pres"
+C0017,2012,Spence,10-K,54,1,dent August 2005 - July 2011 William H. Spence (b) 54 President and Chief Executive Officer N
+C0017,2013,Spence,10-K,55,1,"ng the Past Five Years Dates William H. Spence (a) 55 Chairman, President and Chief Executive"
+C0017,2014,Spence,10-K,56,1,"ng the Past Five Years Dates William H. Spence 56 Chairman, President and Chief Executive"
+C0017,2015,Spence,10-K,57,1,"ng the Past Five Years Dates William H. Spence 57 Chairman, President and Chief Executive"
+C0017,2016,Spence,10-K,58,1,"ng the Past Five Years Dates William H. Spence 58 Chairman, President and Chief Executive"
+C0017,2017,Spence,10-K,59,1,"ng the Past Five Years Dates William H. Spence 59 Chairman, President and Chief Executive"
+C0017,2018,Spence,10-K,60,1,"ng the Past Five Years Dates William H. Spence 60 Chairman, President and Chief Executive"
+C0017,2019,Spence,10-K,61,1,"ng the Past Five Years Dates William H. Spence 61 Chairman, President and Chief Executive"
+C0017,2020,Spence,10-K,62,1,ng the Past Five Years Dates William H. Spence 62 Chairman and Chief Executive Officer Ju
+C0017,2021,Sorgi,10-K,49,1,uring the Past Five Years Dates Vincent Sorgi 49 President and Chief Executive Officer J
+C0017,2022,Sorgi,10-K,50,1,uring the Past Five Years Dates Vincent Sorgi 50 President and Chief Executive Officer J
+C0017,2023,Sorgi,10-K,51,1,uring the Past Five Years Dates Vincent Sorgi 51 President and Chief Executive Officer J
+C0017,2024,Sorgi,10-K,52,1,uring the Past Five Years Dates Vincent Sorgi 52 President and Chief Executive Officer J
+C0017,2025,Sorgi,10-K,53,1,uring the Past Five Years Dates Vincent Sorgi 53 President and Chief Executive Officer J
+C0017,2026,Sorgi,10-K,54,1,uring the Past Five Years Dates Vincent Sorgi 54 President and Chief Executive Officer J
+C0018,2012,Havner,10-K,54,1,"tive officers of the Company: Ronald L. Havner, Jr ., age 54, is Chairman of the Board, President an"
+C0018,2013,Havner,10-K,55,1,"tive officers of the Company: Ronald L. Havner, Jr ., age 55, is Chairman of the Board, President an"
+C0018,2014,Havner,proxy 2013-03-28,55,1,"11, 2013 are set forth below. Ronald L. Havner, Jr ., age 55, is Chairman of the Board, President an"
+C0018,2015,Havner,10-K,57,1,"tive officers of the Company: Ronald L. Havner, Jr ., age 57, has been Chairman and Chief Executive "
+C0018,2016,Havner,10-K,58,1,"tive officers of the Company: Ronald L. Havner, Jr ., age 58, has been Chairman and Chief Executive "
+C0018,2017,Havner,10-K,59,1,"tive officers of the Company: Ronald L. Havner, Jr . , age 59, has been Chairman and Chief Executive "
+C0018,2018,Havner,10-K,60,1,"tive officers of the Company: Ronald L. Havner, Jr . , age 60, has been Chairman and Chief Executive "
+C0018,2019,Russell,10-K,59,1,"tive officers of the Company: Joseph D. Russell, Jr. , age 59, has served as Chief Executive Officer "
+C0018,2020,Russell,10-K,60,1,"tive officers of the Company: Joseph D. Russell, Jr. , age 60, has served as Chief Executive Officer "
+C0018,2021,Russell,10-K,61,1,"tive officers of the Company: Joseph D. Russell, Jr. , age 61, has served as Chief Executive Officer "
+C0018,2022,Russell,10-K,62,1,"tive officers of the Company: Joseph D. Russell, Jr. , age 62, has served as Chief Executive Officer "
+C0018,2023,Russell,10-K,63,1,"tive officers of the Company: Joseph D. Russell, Jr. , age 63, has served as Chief Executive Officer "
+C0018,2024,Russell,10-K,64,1,"tive officers of the Company: Joseph D. Russell, Jr. , age 64, has served as Chief Executive Officer "
+C0018,2025,Russell,10-K,65,1,"tive officers of the Company: Joseph D. Russell, Jr. , age 65, has served as Chief Executive Officer "
+C0018,2026,Russell,10-K,66,1,"tive officers of the Company: Joseph D. Russell, Jr. , age 66, has served as Chief Executive Officer "
+C0019,2012,Mehrotra,10-K,53,1,"ary 15, 2012): Name Age Position Sanjay Mehrotra 53 President and Chief Executive Officer J"
+C0019,2013,Mehrotra,10-K,54,1,"ry 15, 2013 ): Name Age Position Sanjay Mehrotra 54 President and Chief Executive Officer J"
+C0019,2014,Mehrotra,10-K,55,1,"ry 15, 2014 ): Name Age Position Sanjay Mehrotra 55 President and Chief Executive Officer J"
+C0019,2015,Mehrotra,10-K,56,1,"ry 10, 2015 ): Name Age Position Sanjay Mehrotra 56 President and Chief Executive Officer J"
+C0019,2016,Mehrotra,10-K,57,1,"ry 12, 2016 ): Name Age Position Sanjay Mehrotra 57 President and Chief Executive Officer J"
+C0020,2026,Goeckeler,proxy 2025-10-07,63,3,"ies Inc. Committee Membership: David V. Goeckeler, 63 CEO, Sandisk Corporation Director Since"
+C0021,2012,Steinhafel,10-K,57,1,"nancial and Retail Services 59 Gregg W. Steinhafel Chairman of the Board, President and Chief Executive Officer 57 Kathryn A. Tesija Executive Vice Presid"
+C0021,2013,Steinhafel,proxy 2012-04-30,57,1,"t Value of Accumulated Benefit Gregg W. Steinhafel Target Corporation Pension Plan 57 32 $ 1,108,431 Douglas A. Scovanner Tar"
+C0021,2014,Steinhafel,proxy 2013-04-29,58,1,"t Value of Accumulated Benefit Gregg W. Steinhafel Target Corporation Pension Plan 58 33 $1,217,542 John J. Mulligan Target C"
+C0021,2015,Cornell,8-K 2014-07-31,55,2," 12, 2014. Prior to joining Target, Mr. Cornell, 55, served as chief executive officer of P"
+C0021,2016,Cornell,proxy 2015-04-27,56,4,olab Inc. Chairman & CEO Yes 2 Brian C. Cornell 56 2014 Target Corporation Chairman & CEO 
+C0021,2017,Cornell,proxy 2016-04-25,57,4,olab Inc. Chairman & CEO Yes 2 Brian C. Cornell 57 2014 Target Corporation Chairman & CEO 
+C0021,2018,Cornell,proxy 2017-05-01,58,4,olab Inc. Chairman & CEO Yes 2 Brian C. Cornell 58 2014 Target Corporation Chairman & CEO 
+C0021,2019,Cornell,proxy 2018-05-04,59,4,olab Inc. Chairman & CEO Yes 1 Brian C. Cornell 59 2014 Target Corporation Chairman & CEO 
+C0021,2020,Cornell,proxy 2019-04-29,60,4,c. Former Chairman & CEO Yes 0 Brian C. Cornell 60 2014 Target Corporation Chairman & CEO 
+C0021,2021,Cornell,proxy 2020-04-27,61,4,c. Former Chairman & CEO Yes 0 Brian C. Cornell 61 2014 Target Corporation Chairman & CEO 
+C0021,2022,Cornell,proxy 2021-04-26,62,4,c. Former Chairman & CEO Yes 1 Brian C. Cornell 62 2014 Target Corporation Chairman & CEO 
+C0021,2023,Cornell,proxy 2022-04-25,63,4,"em, Inc. President & CEO Yes 1 Brian C. Cornell 63 2014 Target Corporation Chairman & CEO "
+C0021,2024,Cornell,proxy 2023-05-01,64,4,"m, Inc.) President & CEO Yes 2 Brian C. Cornell 64 2014 Target Corporation Chair & CEO No "
+C0021,2025,Cornell,proxy 2024-04-29,65,1,"th, Inc. President & CEO Yes 2 Brian C. Cornell 65 2014 Target Corporation Chair & CEO No "
+C0021,2026,Fiddelke,proxy 2025-04-28,48,1,"ents during last fiscal year Michael J. Fiddelke Target Corporation Pension Plan 48 20 $164,258 $0 A. Christina Hennington "
+C0022,2018,Zelnick,proxy 2017-07-27,60,2,"ch and Management Company ✓ 3 ✓ Strauss Zelnick 60 March 2007 Chairman and CEO, Take-Two I"
+C0022,2019,Zelnick,proxy 2018-07-26,61,2,"cer, Earnest Partners LLC ✓ — ✓ Strauss Zelnick 61 March 2007 Chairman and CEO, Take-Two I"
+C0022,2020,Zelnick,proxy 2019-07-26,62,2,"cer, Earnest Partners LLC ● — ● Strauss Zelnick 62 March 2007 Chairman and CEO, Take-Two I"
+C0022,2021,Zelnick,proxy 2020-07-24,63,2,"cer, Earnest Partners LLC ● — ● Strauss Zelnick 63 March 2007 Chairman and CEO, Take-Two I"
+C0022,2022,Zelnick,proxy 2021-07-27,64,2,"cer, Earnest Partners LLC ● — ● Strauss Zelnick 64 March 2007 Chairman and CEO, Take-Two I"
+C0022,2023,Zelnick,proxy 2022-07-27,65,1,"Officer, Earnest Partners LLC — Strauss Zelnick 65 March 2007 Chairman and CEO, Take-Two I"
+C0022,2024,Zelnick,proxy 2023-07-27,66,1,"Officer, Earnest Partners LLC — Strauss Zelnick 66 March 2007 Chairman and CEO, Take-Two I"
+C0022,2025,Zelnick,proxy 2024-07-25,67,1,"Officer, Earnest Partners LLC 0 Strauss Zelnick 67 March 2007 Chairman and CEO, Take-Two I"
+C0022,2026,Zelnick,proxy 2025-07-28,68,1,"018 CEO, Earnest Partners LLC 0 Strauss Zelnick 68 March 2007 Chairman and CEO, Take-Two I"

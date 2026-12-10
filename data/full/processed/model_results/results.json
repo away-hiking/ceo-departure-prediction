@@ -1,0 +1,143 @@
+{
+  "chosen_C": {
+    "baseline": 0.01778279410038923,
+    "ai": 0.001,
+    "ai_no_successor": 0.001
+  },
+  "train": {
+    "rows": 104,
+    "departures": 11
+  },
+  "test": {
+    "rows": 72,
+    "departures": 13,
+    "companies": 18
+  },
+  "main": {
+    "rows": 72,
+    "departures": 13,
+    "companies": 18,
+    "auc_baseline": 0.634941329856584,
+    "auc_ai": 0.6492829204693612,
+    "auc_diff": 0.014341590612777178,
+    "bootstrap_company": {
+      "lo": -0.11401159147869667,
+      "hi": 0.15476540616246492,
+      "draws_used": 2000,
+      "share_above_zero": 0.5685
+    },
+    "delong": {
+      "diff": 0.014341590612777066,
+      "se": 0.06941156868161671,
+      "lo": -0.12170508400319169,
+      "hi": 0.15038826522874582,
+      "p": 0.8363092017833704
+    }
+  },
+  "check_no_successor": {
+    "rows": 72,
+    "departures": 13,
+    "companies": 18,
+    "auc_baseline": 0.634941329856584,
+    "auc_ai_no_successor": 0.6349413298565841,
+    "auc_diff": 1.1102230246251565e-16,
+    "bootstrap_company": {
+      "lo": -0.11998734698681737,
+      "hi": 0.12810182242000423,
+      "draws_used": 2000,
+      "share_above_zero": 0.454
+    },
+    "delong": {
+      "diff": -1.1102230246251565e-16,
+      "se": 0.06572603243176302,
+      "lo": -0.12882302356625563,
+      "hi": 0.1288230235662554,
+      "p": 0.9999999999999987
+    }
+  },
+  "check_ai_vs_no_successor": {
+    "rows": 72,
+    "departures": 13,
+    "companies": 18,
+    "auc_ai_no_successor": 0.6349413298565841,
+    "auc_ai": 0.6492829204693612,
+    "auc_diff": 0.014341590612777066,
+    "bootstrap_company": {
+      "lo": -0.01824602636169803,
+      "hi": 0.048443955122155775,
+      "draws_used": 2000,
+      "share_above_zero": 0.8275
+    },
+    "delong": {
+      "diff": 0.014341590612777178,
+      "se": 0.016874635177312962,
+      "lo": -0.018732694334756224,
+      "hi": 0.04741587556031058,
+      "p": 0.3953860177007624
+    }
+  },
+  "side_without_2021_2022": {
+    "rows": 41,
+    "departures": 7,
+    "companies": 15,
+    "auc_baseline": 0.5462184873949579,
+    "auc_ai": 0.6722689075630252,
+    "auc_diff": 0.12605042016806722,
+    "bootstrap_company": {
+      "lo": -0.032703081232493096,
+      "hi": 0.3214484126984126,
+      "draws_used": 2000,
+      "share_above_zero": 0.9155
+    },
+    "delong": {
+      "diff": 0.12605042016806733,
+      "se": 0.08770012439469618,
+      "lo": -0.04584182364553718,
+      "hi": 0.29794266398167185,
+      "p": 0.15063590582782882
+    }
+  },
+  "sensitivity_no_filled_rows": {
+    "rows": 47,
+    "departures": 9,
+    "companies": 15,
+    "auc_baseline": 0.7397660818713451,
+    "auc_ai": 0.7134502923976608,
+    "auc_diff": -0.026315789473684292,
+    "bootstrap_company": {
+      "lo": -0.16449718045112782,
+      "hi": 0.12383928571428544,
+      "draws_used": 2000,
+      "share_above_zero": 0.3055
+    },
+    "delong": {
+      "diff": -0.026315789473684292,
+      "se": 0.0704010420536138,
+      "lo": -0.16430183189876735,
+      "hi": 0.11167025295139876,
+      "p": 0.7085543882222791
+    },
+    "train_rows": 70,
+    "train_departures": 10
+  },
+  "calibration": {
+    "baseline": {
+      "brier": 0.15200437835984057,
+      "mean_pred": 0.10134299503593917,
+      "observed": 0.18055555555555555,
+      "brier_constant_train_rate": 0.1535482412886259
+    },
+    "ai": {
+      "brier": 0.1532987520327032,
+      "mean_pred": 0.10541888517589235,
+      "observed": 0.18055555555555555,
+      "brier_constant_train_rate": 0.1535482412886259
+    },
+    "ai_no_successor": {
+      "brier": 0.15331756987074177,
+      "mean_pred": 0.10544051508475721,
+      "observed": 0.18055555555555555,
+      "brier_constant_train_rate": 0.1535482412886259
+    }
+  }
+}

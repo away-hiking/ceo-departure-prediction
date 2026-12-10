@@ -1,0 +1,14 @@
+{
+  "train_rows": 189,
+  "departures": 25,
+  "models": {
+    "baseline": {
+      "C": 0.046415888336127795,
+      "edge_of_grid": false
+    },
+    "ai": {
+      "C": 0.01778279410038923,
+      "edge_of_grid": false
+    }
+  }
+}

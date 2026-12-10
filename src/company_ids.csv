@@ -1,0 +1,56 @@
+company_id,company,kind,value,start,end,evidence,status
+C0001,Disney,sec_id,1001039,,2019-03-19,8-K12B filed 2019-03-20 under the new SEC ID,from SEC index
+C0001,Disney,sec_id,1744489,2019-03-20,,8-K12B filed 2019-03-20,from SEC index
+C0001,Disney,ticker,DIS,,,,current SEC ticker; history from memory
+C0002,Starbucks,sec_id,829224,,,,from SEC index
+C0002,Starbucks,ticker,SBUX,,,,current SEC ticker; history from memory
+C0003,Celgene,sec_id,816284,,2019-11-20,acquired: 8-K Items 2.01 and 5.01 filed 2019-11-20,from SEC index
+C0003,Celgene,ticker,CELG,,2019-11-20,delisting notice (25-NSE) filed 2019-11-20,from memory; end from SEC index
+C0004,Twitter,sec_id,1418091,,2022-10-31,acquired: 8-K Items 2.01 and 5.01 filed 2022-10-31,from SEC index
+C0004,Twitter,ticker,TWTR,2013-11-07,2022-10-28,delisting notice (25-NSE) filed 2022-10-28,from memory; end from SEC index
+C0005,Gap,sec_id,39911,,,,from SEC index
+C0005,Gap,ticker,GPS,,2024-08-21,,from memory
+C0005,Gap,ticker,GAP,2024-08-22,,,current SEC ticker; start from memory
+C0006,Walgreens,sec_id,104207,,2014-12-30,8-K12B filed 2014-12-31 under the new SEC ID,from SEC index
+C0006,Walgreens,sec_id,1618921,2014-12-31,2025-08-28,8-K12B filed 2014-12-31; acquired: 8-K Items 2.01 and 5.01 filed 2025-08-28,from SEC index
+C0006,Walgreens,ticker,WAG,,2014-12-30,,from memory
+C0006,Walgreens,ticker,WBA,2014-12-31,2025-08-28,delisting notice (25-NSE) filed 2025-08-28,from memory; end from SEC index
+C0007,CSX,sec_id,277948,,,,from SEC index
+C0007,CSX,ticker,CSX,,,,current SEC ticker; history from memory
+C0008,United Airlines,sec_id,100517,,,,from SEC index
+C0008,United Airlines,ticker,UAUA,,2010-09-30,,from memory
+C0008,United Airlines,ticker,UAL,2010-10-01,,,current SEC ticker; start from memory
+C0009,DXC,sec_id,23082,,2017-05-31,merger 8-Ks filed 2017-04-06; kept to May 31 so its 2017-05-26 10-K is the 2017 row,from SEC index; user decision
+C0009,DXC,sec_id,1688568,2017-04-01,,merger 8-Ks filed 2017-04-06; overlaps the old SEC ID on purpose,from SEC index; exact day from memory
+C0009,DXC,ticker,CSC,,2017-04-02,delisting notice (25-NSE) filed 2017-04-03,from memory
+C0009,DXC,ticker,DXC,2017-04-03,,,current SEC ticker; start from memory
+C0010,Baker Hughes Inc,sec_id,808362,,2017-07-02,8-K12B filed 2017-07-03 under the new SEC ID,from SEC index
+C0010,Baker Hughes Inc,ticker,BHI,,2017-07-02,,from memory
+C0011,Baker Hughes Co,sec_id,1701605,2017-07-03,,8-K12B filed 2017-07-03,proposed: new company after the GE merger; user to decide
+C0011,Baker Hughes Co,ticker,BHGE,2017-07-03,2019-10-17,8-K Item 5.03 filed 2019-10-17,from memory; end from SEC index
+C0011,Baker Hughes Co,ticker,BKR,2019-10-18,,,current SEC ticker; start from membership list
+C0012,Apollo,sec_id,1411494,,2021-12-31,8-K12B filed 2022-01-03 under the new SEC ID,from SEC index; exact day from memory
+C0012,Apollo,sec_id,1858681,2022-01-01,,8-K12B filed 2022-01-03,from SEC index; exact day from memory
+C0012,Apollo,ticker,APO,,,,current SEC ticker; history from memory
+C0013,Cadence,sec_id,813672,,,,from SEC index
+C0013,Cadence,ticker,CDNS,,,,current SEC ticker; history from memory
+C0014,KLA,sec_id,319201,,,,from SEC index
+C0014,KLA,ticker,KLAC,,,,current SEC ticker; history from memory
+C0015,Lamb Weston,sec_id,1679273,,,spun off: 8-K filed 2016-11-10,from SEC index
+C0015,Lamb Weston,ticker,LW,,,,current SEC ticker
+C0016,Otis,sec_id,1781335,,,spun off: 8-K filed 2020-04-03,from SEC index
+C0016,Otis,ticker,OTIS,,,,current SEC ticker
+C0017,PPL,sec_id,922224,,,,from SEC index
+C0017,PPL,ticker,PPL,,,,current SEC ticker; history from memory
+C0018,Public Storage,sec_id,318380,,2007-06-05,8-K12B filed 2007-06-06 under the new SEC ID,number seen in an accession prefix; index not downloaded
+C0018,Public Storage,sec_id,1393311,2007-06-06,,8-K12B filed 2007-06-06,from SEC index
+C0018,Public Storage,ticker,PSA,,,,current SEC ticker; history from memory
+C0019,SanDisk (old),sec_id,1000180,,2016-05-12,acquired: 8-K Items 2.01 and 5.01 filed 2016-05-12,from SEC index
+C0019,SanDisk (old),ticker,SNDK,,2016-05-12,delisting notice (25-NSE) filed 2016-05-12,from memory; end from SEC index
+C0020,SanDisk (new),sec_id,2023554,,,spun off: 8-K filed 2025-02-24,from SEC index
+C0020,SanDisk (new),tenure_source,106040,,2025-02-23,Western Digital: CEO believed to have moved from there at the spin-off,from memory; confirm from signatures
+C0020,SanDisk (new),ticker,SNDK,2025-02-24,,,current SEC ticker; start approximate
+C0021,Target,sec_id,27419,,,,from SEC index
+C0021,Target,ticker,TGT,,,,current SEC ticker; history from memory
+C0022,Take-Two,sec_id,946581,,,,from SEC index
+C0022,Take-Two,ticker,TTWO,,,,current SEC ticker; history from memory

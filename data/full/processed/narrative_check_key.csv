@@ -1,0 +1,91 @@
+line,case,company,year,outcome,code_check
+1,Case 1,Baker Hughes Co,2023,stayed,ok
+2,Case 1,Baker Hughes Co,2023,stayed,ok
+3,Case 1,Baker Hughes Co,2023,stayed,ok
+4,Case 1,Baker Hughes Co,2023,stayed,ok
+5,Case 1,Baker Hughes Co,2023,stayed,ok
+6,Case 1,Baker Hughes Co,2023,stayed,ok
+7,Case 1,Baker Hughes Co,2023,stayed,ok
+8,Case 1,Baker Hughes Co,2023,stayed,ok
+9,Case 1,Baker Hughes Co,2023,stayed,ok
+10,Case 2,Apollo,2025,stayed,ok
+11,Case 2,Apollo,2025,stayed,ok
+12,Case 2,Apollo,2025,stayed,ok
+13,Case 2,Apollo,2025,stayed,ok
+14,Case 2,Apollo,2025,stayed,ok
+15,Case 2,Apollo,2025,stayed,ok
+16,Case 2,Apollo,2025,stayed,ok
+17,Case 2,Apollo,2025,stayed,ok
+18,Case 2,Apollo,2025,stayed,ok
+19,Case 3,CSX,2025,left,ok
+20,Case 3,CSX,2025,left,ok
+21,Case 3,CSX,2025,left,ok
+22,Case 3,CSX,2025,left,ok
+23,Case 3,CSX,2025,left,ok
+24,Case 3,CSX,2025,left,ok
+25,Case 3,CSX,2025,left,ok
+26,Case 3,CSX,2025,left,ok
+27,Case 3,CSX,2025,left,ok
+28,Case 4,Starbucks,2023,left,ok
+29,Case 4,Starbucks,2023,left,ok
+30,Case 4,Starbucks,2023,left,ok
+31,Case 4,Starbucks,2023,left,ok
+32,Case 4,Starbucks,2023,left,ok
+33,Case 4,Starbucks,2023,left,ok
+34,Case 4,Starbucks,2023,left,ok
+35,Case 4,Starbucks,2023,left,ok
+36,Case 4,Starbucks,2023,left,ok
+37,Case 5,Target,2022,stayed,ok
+38,Case 5,Target,2022,stayed,ok
+39,Case 5,Target,2022,stayed,ok
+40,Case 5,Target,2022,stayed,ok
+41,Case 5,Target,2022,stayed,ok
+42,Case 5,Target,2022,stayed,ok
+43,Case 5,Target,2022,stayed,ok
+44,Case 5,Target,2022,stayed,ok
+45,Case 5,Target,2022,stayed,ok
+46,Case 6,United Airlines,2024,stayed,ok
+47,Case 6,United Airlines,2024,stayed,ok
+48,Case 6,United Airlines,2024,stayed,ok
+49,Case 6,United Airlines,2024,stayed,ok
+50,Case 6,United Airlines,2024,stayed,ok
+51,Case 6,United Airlines,2024,stayed,ok
+52,Case 6,United Airlines,2024,stayed,ok
+53,Case 6,United Airlines,2024,stayed,ok
+54,Case 6,United Airlines,2024,stayed,ok
+55,Case 7,Walgreens,2022,left,ok
+56,Case 7,Walgreens,2022,left,ok
+57,Case 7,Walgreens,2022,left,ok
+58,Case 7,Walgreens,2022,left,ok
+59,Case 7,Walgreens,2022,left,ok
+60,Case 7,Walgreens,2022,left,ok
+61,Case 7,Walgreens,2022,left,ok
+62,Case 7,Walgreens,2022,left,ok
+63,Case 7,Walgreens,2022,left,ok
+64,Case 8,Lamb Weston,2024,left,ok
+65,Case 8,Lamb Weston,2024,left,ok
+66,Case 8,Lamb Weston,2024,left,ok
+67,Case 8,Lamb Weston,2024,left,ok
+68,Case 8,Lamb Weston,2024,left,ok
+69,Case 8,Lamb Weston,2024,left,ok
+70,Case 8,Lamb Weston,2024,left,ok
+71,Case 8,Lamb Weston,2024,left,ok
+72,Case 8,Lamb Weston,2024,left,ok
+73,Case 9,Disney,2021,left,ok
+74,Case 9,Disney,2021,left,ok
+75,Case 9,Disney,2021,left,ok
+76,Case 9,Disney,2021,left,ok
+77,Case 9,Disney,2021,left,ok
+78,Case 9,Disney,2021,left,ok
+79,Case 9,Disney,2021,left,ok
+80,Case 9,Disney,2021,left,ok
+81,Case 9,Disney,2021,left,ok
+82,Case 10,Otis,2024,stayed,ok
+83,Case 10,Otis,2024,stayed,source label not found (quote is in the documents)
+84,Case 10,Otis,2024,stayed,ok
+85,Case 10,Otis,2024,stayed,ok
+86,Case 10,Otis,2024,stayed,ok
+87,Case 10,Otis,2024,stayed,ok
+88,Case 10,Otis,2024,stayed,ok
+89,Case 10,Otis,2024,stayed,ok
+90,Case 10,Otis,2024,stayed,ok

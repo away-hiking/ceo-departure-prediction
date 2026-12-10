@@ -1,0 +1,42 @@
+event_id,company,company_id,departing_ceo,who,date,verdict,filings,successor,reason,accessions
+C0001-E01,Disney,C0001,Robert A. Iger,IGER,2020-02-25,counted,1,Robert Chapek,move_to_executive_chair,0001744489-20-000054
+C0001-E02,Disney,C0001,Robert A. Chapek,CHAPEK,2022-11-21,counted,1,Robert A. Iger,removal_or_forced,0001744489-22-000200
+C0001-E03,Disney,C0001,Robert A. Iger,IGER,2026-02-03,counted,2,Josh D'Amaro,planned_succession,0001744489-26-000022 0001744489-26-000025
+C0002-E01,Starbucks,C0002,Howard Schultz,SCHULTZ,2016-12-01,counted,3,Kevin R. Johnson,move_to_executive_chair,0001193125-16-782502 0000829224-17-000002 0001193125-17-092942
+C0002-E02,Starbucks,C0002,Kevin R. Johnson,JOHNSON,2022-03-16,counted,3,Howard Schultz,retirement,0001193125-22-076780 0000829224-22-000028 0000829224-22-000032
+C0002-E03,Starbucks,C0002,Howard Schultz,SCHULTZ,2022-09-01,excluded: interim CEO's exit,4,Laxman Narasimhan,planned_succession,0001193125-22-236650 0000829224-22-000052 0000829224-23-000022 0000829224-23-000035
+C0002-E04,Starbucks,C0002,Laxman Narasimhan,NARASIMHAN,2024-08-14,counted,2,Brian Niccol,removal_or_forced,0001193125-24-200724 0000829224-24-000051
+C0003-E01,Celgene,C0003,Bob Hugin,HUGIN,2016-01-11,counted,3,Mark Alles,move_to_executive_chair,0001571049-16-010648 0001571049-16-011712 0001571049-16-012645
+C0004-E01,Twitter,C0004,Jack Dorsey,DORSEY,2021-11-29,counted,1,Parag Agrawal,resignation,0001193125-21-342255
+C0005-E01,Gap,C0005,Glenn Murphy,MURPHY,2014-10-08,counted,1,Art Peck,retirement,0000039911-14-000150
+C0005-E02,Gap,C0005,Art Peck,PECK,2019-11-07,counted,3,Robert J. Fisher,removal_or_forced,0000039911-19-000129 0000039911-19-000131 0000039911-20-000003
+C0005-E03,Gap,C0005,Robert J. Fisher,FISHER,2020-03-05,excluded: interim CEO's exit,2,Sonia Syngal,planned_succession,0000039911-20-000009 0000039911-20-000012
+C0006-E01,Walgreens,C0006,Gregory D. Wasson,WASSON,2014-12-10,excluded: tied to a deal,4,Stefano Pessina,retirement,0001193125-14-439128 0001193125-14-453165 0001193125-14-457671 0001193125-15-010639
+C0006-E02,Walgreens,C0006,Stefano Pessina,PESSINA,2015-07-09,excluded: interim CEO's exit,1,Stefano Pessina,other,0001193125-15-248491
+C0006-E03,Walgreens,C0006,Stefano Pessina,PESSINA,2020-07-27,counted,3,Rosalind G. Brewer,move_to_executive_chair,0001193125-20-199204 0001193125-21-023015 0001193125-21-101287
+C0006-E04,Walgreens,C0006,Rosalind Brewer,BREWER,2023-09-01,counted,2,Ginger Graham,other,0001193125-23-226884 0001193125-23-240570
+C0006-E05,Walgreens,C0006,Ginger Graham,GRAHAM,2023-10-11,excluded: interim CEO's exit,2,Timothy Charles Wentworth,not_stated,0001193125-23-253805 0001193125-23-254615
+C0006-E06,Walgreens,C0006,Timothy C. Wentworth,WENTWORTH,2025-08-28,excluded: tied to a deal,1,Mike Motz,merger_or_acquisition,0001193125-25-190603
+C0007-E01,CSX,C0007,Michael J. Ward,WARD,2017-02-21,counted,2,E. Hunter Harrison,retirement,0001193125-17-050573 0000950103-17-002271
+C0007-E02,CSX,C0007,E. Hunter Harrison,HARRISON,2017-12-22,counted,1,James M. Foote,death,0001193125-17-377739
+C0007-E03,CSX,C0007,James M. Foote,FOOTE,2022-09-15,counted,1,Joseph R. Hinrichs,planned_succession,0000950103-22-015759
+C0007-E04,CSX,C0007,Joseph R. Hinrichs,HINRICHS,2025-09-29,counted,1,Stephen Angel,not_stated,0000950103-25-012355
+C0008-E01,United Airlines,C0008,Jeffery A. Smisek,SMISEK,2015-09-08,counted,1,Oscar Munoz,not_stated,0001104659-15-064079
+C0008-E02,United Airlines,C0008,Oscar Munoz,MUNOZ,2019-12-06,counted,3,J. Scott Kirby,move_to_executive_chair,0001104659-19-070590 0001104659-20-059790 0001104659-20-065438
+C0009-E01,DXC,C0009,Michael W. Laphen,LAPHEN,2011-10-19,counted,3,J. Michael Lawrie,retirement,0000023082-11-000092 0001104659-12-007786 0000023082-12-000019
+C0009-E02,DXC,C0009,J. Michael Lawrie,LAWRIE,2017-04-06,excluded: tied to a deal,1,,merger_or_acquisition,0001193125-17-113607
+C0009-E03,DXC,C0009,J. Michael Lawrie,LAWRIE,2019-09-12,counted,2,Michael J. Salvino,retirement,0001193125-19-243125 0001688568-19-000112
+C0009-E04,DXC,C0009,Michael Salvino,SALVINO,2023-12-20,counted,2,Raul J. Fernandez,not_stated,0001193125-23-299393 0001193125-23-302130
+C0009-E05,DXC,C0009,Raul J. Fernandez,FERNANDEZ,2024-02-01,excluded: interim CEO's exit,1,Raul J. Fernandez,other,0001193125-24-021900
+C0010-E01,Baker Hughes Inc,C0010,Chad C. Deaton,DEATON,2011-05-03,counted,2,Martin S. Craighead,move_to_executive_chair,0000950123-11-043463 0001193125-11-347264
+C0011-E01,Baker Hughes Co,C0011,Martin Craighead,CRAIGHEAD,2017-07-03,excluded: tied to a deal,1,Lorenzo Simonelli,merger_or_acquisition,0001193125-17-220852
+C0013-E01,Cadence,C0013,Lip-Bu Tan,TAN,2021-07-26,counted,2,Anirudh Devgan,move_to_executive_chair,0001193125-21-224307 0000813672-21-000040
+C0015-E01,Lamb Weston,C0015,Thomas P. Werner,WERNER,2024-12-23,counted,1,Michael J. Smith,not_stated,0001679273-24-000090
+C0016-E01,Otis,C0016,Judith F. Marks,MARKS,2026-09-15,counted,1,,retirement,0001140361-26-036566
+C0017-E01,PPL,C0017,James H. Miller,MILLER,2011-11-17,counted,2,William H. Spence,retirement,0000922224-11-000197 0000922224-12-000014
+C0017-E02,PPL,C0017,William H. Spence,SPENCE,2020-02-26,counted,2,Vincent Sorgi,retirement,0000922224-20-000010 0000922224-20-000033
+C0018-E01,Public Storage,C0018,"Ronald L. Havner, Jr.",HAVNER,2018-02-21,counted,5,"Joseph D. Russell, Jr.",planned_succession,0001193125-18-050794 0001393311-18-000007 0001393311-18-000019 0001393311-18-000024 0001393311-19-000002
+C0018-E02,Public Storage,C0018,"Joseph D. Russell, Jr.",RUSSELL,2026-02-12,counted,3,H. Thomas Boyle,retirement,0001193125-26-048660 0001628280-26-007684 0001628280-26-027484
+C0021-E01,Target,C0021,Gregg W. Steinhafel,STEINHAFEL,2014-05-05,counted,3,John J. Mulligan,merger_or_acquisition,0001104659-14-034312 0001104659-14-039885 0001104659-14-055192
+C0021-E02,Target,C0021,John Mulligan,MULLIGAN,2014-08-05,excluded: interim CEO's exit,1,Brian Cornell,planned_succession,0001104659-14-056760
+C0021-E03,Target,C0021,Brian Cornell,CORNELL,2025-08-20,counted,3,Michael Fiddelke,planned_succession,0000027419-25-000115 0000027419-25-000114 0000027419-26-000004

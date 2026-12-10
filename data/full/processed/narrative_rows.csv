@@ -1,0 +1,23 @@
+company_id,company,year,tenk_date,status,label,masked,explain,p_ai,base_rate,factors_up,factors_down,chars
+C0001,Disney,2026,2026-11-17,open,,False,app,0.1212,0.1323,total_revenue +0.121; new_risks +0.053; kw_successor_n +0.028,tenure_years -0.072; successor_signals -0.067; strategic_upheaval -0.065,83291
+C0002,Starbucks,2026,2026-11-12,open,,False,app,0.1834,0.1323,kw_pressure_n +0.354; blame_mixed_or_owned +0.265; total_revenue +0.060,ceo_age -0.148; successor_signals -0.067; strategic_upheaval -0.065,57104
+C0007,CSX,2026,2026-02-12,open,,False,app,0.1001,0.1323,ceo_age +0.247; strategic_upheaval +0.072; kw_successor_n +0.028,goodwill_writedown -0.181; new_risks -0.141; tenure_years -0.077,40268
+C0008,United Airlines,2026,2026-02-12,open,,False,app,0.1372,0.1323,total_revenue +0.087; strategic_upheaval +0.072; exec_departures_n +0.051,successor_signals -0.067; guidance_cut -0.057; new_risks -0.044,59788
+C0011,Baker Hughes Co,2026,2026-02-05,open,,False,app,0.1214,0.1323,new_risks +0.150; tenure_years +0.051; total_revenue +0.041,ceo_age -0.148; successor_signals -0.067; strategic_upheaval -0.065,78835
+C0012,Apollo,2026,2026-02-25,open,,False,app,0.0892,0.1323,ceo_age +0.089; new_risks +0.053; kw_pressure_n +0.052,ebitda_not_meaningful -0.321; successor_signals -0.067; ceo_tone -0.059,80600
+C0013,Cadence,2026,2026-02-19,open,,False,app,0.1145,0.1323,new_risks +0.150; exec_departures_n +0.051; director_departures_n +0.030,successor_signals -0.067; ceo_age -0.061; total_revenue -0.060,88590
+C0014,KLA,2026,2026-08-06,open,,False,app,0.1719,0.1323,tenure_years +0.186; ceo_age +0.157; strategic_upheaval +0.072,successor_signals -0.067; ceo_tone -0.059; guidance_cut -0.057,64397
+C0017,PPL,2026,2026-02-20,open,,False,app,0.1159,0.1323,strategic_upheaval +0.072; net_debt_to_ebitda +0.068; new_risks +0.053,ceo_age -0.105; guidance_cut -0.057; say_on_pay_pct -0.041,82034
+C0020,SanDisk (new),2026,2026-08-17,open,,False,app,0.0961,0.1323,ebitda_margin_change_pp +0.135; ceo_age +0.113; new_risks +0.053,net_margin_change_pp -0.194; revenue_growth_1y -0.141; successor_signals -0.067,74004
+C0021,Target,2026,2026-03-11,open,,False,app,0.1509,0.1323,guidance_cut +0.223; total_revenue +0.122; successor_signals +0.120,ceo_age -0.217; exec_departures_n -0.125; tenure_years -0.080,64400
+C0022,Take-Two,2026,2026-05-22,open,,False,app,0.191,0.1323,ceo_age +0.221; tenure_years +0.153; new_risks +0.150,net_margin_change_pp -0.194; net_loss -0.072; successor_signals -0.067,59546
+C0015,Lamb Weston,2024,2024-07-24,labeled,1,True,test,0.1086,0.1058,ceo_tone +0.010; blame_mixed_or_owned +0.008; revenue_cagr_2y +0.005,kw_guidance_cut_n -0.007; total_revenue -0.003; successor_signals -0.002,40842
+C0001,Disney,2021,2021-11-24,labeled,1,True,test,0.1064,0.1058,say_on_pay_pct +0.006; total_revenue +0.006; new_risks +0.004,tenure_years -0.006; blame_outside -0.005; revenue_cagr_2y -0.003,52069
+C0002,Starbucks,2023,2023-11-17,labeled,1,True,test,0.1059,0.1058,new_risks +0.004; total_revenue +0.003; blame_outside +0.003,tenure_years -0.008; ceo_age -0.004; successor_signals -0.002,56361
+C0007,CSX,2025,2025-02-27,labeled,1,True,test,0.1033,0.1058,say_on_pay_pct +0.002; revenue_growth_1y +0.001; kw_guidance_cut_n +0.001,goodwill_writedown -0.012; blame_outside -0.005; tenure_years -0.005,38655
+C0006,Walgreens,2022,2022-10-13,labeled,1,True,test,0.1047,0.1058,total_revenue +0.008; say_on_pay_pct +0.008; net_debt_to_ebitda +0.001,tenure_years -0.006; blame_outside -0.005; new_risks -0.003,66000
+C0008,United Airlines,2024,2024-02-29,labeled,0,True,test,0.1064,0.1058,revenue_cagr_2y +0.011; total_revenue +0.005; kw_pressure_n +0.004,blame_outside -0.005; ceo_age -0.004; new_risks -0.003,74645
+C0021,Target,2022,2022-03-09,labeled,0,True,test,0.1079,0.1058,total_revenue +0.007; ceo_age +0.005; successor_signals +0.004,new_risks -0.003; ceo_tone -0.002; kw_pressure_n -0.001,47503
+C0012,Apollo,2025,2025-02-24,labeled,0,True,test,0.105,0.1058,revenue_cagr_2y +0.013; kw_pressure_n +0.004; successor_signals +0.004,schedule_13d -0.011; ebitda_not_meaningful -0.011; tenure_years -0.004,68939
+C0011,Baker Hughes Co,2023,2023-02-14,labeled,0,True,test,0.1042,0.1058,new_risks +0.004; ceo_tone +0.004; market_value_change_1y +0.002,ceo_age -0.012; net_loss -0.011; blame_outside -0.005,68818
+C0016,Otis,2024,2024-02-02,labeled,0,True,test,0.1053,0.1058,successor_signals +0.004; say_on_pay_pct +0.001; ceo_age +0.001,blame_outside -0.005; new_risks -0.003; tenure_years -0.003,51562

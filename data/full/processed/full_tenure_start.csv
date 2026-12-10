@@ -1,0 +1,766 @@
+company_id,first_row,ceo,result,last_other_signed,first_signed,tenks_read,proxy_since,start,start_basis
+K1000180,2012-02-23,MEHROTRA,found,2010-02-25,2011-02-23,3.0,,2010-08-25,midpoint of 10-K signatures
+K1000228,2016-02-10,BERGMAN,reached the oldest 10-K: start not found,,1997-03-28,19.0,1989.0,1989-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1000697,2012-02-24,BERTHIAUME,two unreadable 10-Ks in a row,,2002-03-28,13.0,1994.0,1994-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1001039,2012-11-21,IGER,found,2004-12-13,2005-12-07,9.0,,2005-06-10,midpoint of 10-K signatures
+K1001082,2018-02-21,CARLSON,found,2017-02-22,2018-02-21,2.0,,2017-08-23,midpoint of 10-K signatures
+K1001250,2012-08-17,FREDA,found,2008-08-21,2009-08-19,5.0,,2009-02-18,midpoint of 10-K signatures
+K1001288,2012-02-28,ROOKE,found,2010-02-26,2011-02-28,3.0,,2010-08-28,midpoint of 10-K signatures
+K1002047,2012-06-19,GEORGENS,found,2009-06-17,2010-06-18,4.0,,2009-12-17,midpoint of 10-K signatures
+K1002910,2012-02-28,VOSS,found,2009-03-02,2010-02-26,4.0,,2009-08-29,midpoint of 10-K signatures
+K1004155,2012-02-22,SOMERHALDER,found,2006-02-10,2007-02-07,7.0,,2006-08-10,midpoint of 10-K signatures
+K1004434,2015-02-23,HEALEY,found,2004-03-15,2005-03-16,12.0,,2004-09-14,midpoint of 10-K signatures
+K1004440,2012-02-29,SHATTUCK,found,2000-03-20,2002-03-29,13.0,,2001-03-24,midpoint of 10-K signatures
+K100493,2012-11-19,SMITH,found,2008-11-20,2009-11-23,5.0,,2009-05-23,midpoint of 10-K signatures
+K1004980,2012-02-16,OF,reached the oldest 10-K: start not found,,1997-03-04,16.0,2005.0,2005-07-01,proxy 'CEO since' year (flagged; mid-year)
+K100517,2016-02-18,HART,found,2015-02-20,2016-02-18,2.0,,2015-08-20,midpoint of 10-K signatures
+K100885,2012-02-03,YOUNG,found,2005-02-25,2006-02-24,8.0,,2005-08-26,midpoint of 10-K signatures
+K1011006,2012-02-29,THOMPSON,found,2011-02-28,2012-02-29,2.0,,2011-08-30,midpoint of 10-K signatures
+K1011657,2012-02-29,O’BRIEN,found,2009-02-27,2010-03-01,4.0,,2009-08-29,midpoint of 10-K signatures
+K1012100,2012-02-29,HICKEY,found,1999-03-30,2000-03-27,14.0,,1999-09-27,midpoint of 10-K signatures
+K1013237,2022-10-21,SNOW,found,2014-10-30,2015-11-02,9.0,,2015-05-02,midpoint of 10-K signatures
+K1013462,2018-02-22,GOPAL,found,2016-02-25,2017-02-23,3.0,,2016-08-25,midpoint of 10-K signatures
+K1013871,2012-02-28,CRANE,found,2003-03-31,2004-03-16,10.0,,2003-09-22,midpoint of 10-K signatures
+K1014473,2012-02-24,BIDZOS,found,2011-02-24,2012-02-24,2.0,,2011-08-25,midpoint of 10-K signatures
+K1015780,2012-02-23,FREIBERG,found,2010-02-24,2011-02-22,3.0,,2010-08-24,midpoint of 10-K signatures
+K101778,2012-02-29,CAZALOT,found,2000-03-13,2002-03-11,13.0,,2001-03-12,midpoint of 10-K signatures
+K101829,2012-02-09,HÊNEVERT,found,2008-02-07,2009-02-11,5.0,,2008-08-10,midpoint of 10-K signatures
+K101830,2012-02-27,HESSE,found,2007-03-01,2008-02-29,6.0,,2007-08-30,midpoint of 10-K signatures
+K1018724,2012-02-01,BEZOS,reached the oldest 10-K: start not found,,1998-03-30,15.0,1996.0,1996-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1018840,2012-03-27,JEFFRIES,two unreadable 10-Ks in a row,,1999-04-26,16.0,1992.0,1992-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1018963,2012-02-27,HARSHMAN,found,2011-02-28,2012-02-27,2.0,,2011-08-29,midpoint of 10-K signatures
+K1020569,2012-02-28,REESE,found,2011-03-01,2012-02-28,2.0,,2011-08-30,midpoint of 10-K signatures
+K1021860,2012-02-23,MILLER,found,2001-03-01,2002-03-28,12.0,,2001-09-13,midpoint of 10-K signatures
+K1022079,2012-02-16,MOHAPATRA,found,2003-02-28,2005-03-10,10.0,,2004-03-04,midpoint of 10-K signatures
+K1022671,2023-02-28,MILLETT,found,2011-02-23,2012-02-27,13.0,,2011-08-26,midpoint of 10-K signatures
+K1024305,2017-08-23,PANE,found,2016-08-18,2017-08-23,2.0,,2017-02-19,midpoint of 10-K signatures
+K1024478,2012-11-19,DORGAN,found,2008-11-21,2009-11-18,5.0,,2009-05-21,midpoint of 10-K signatures
+K1031296,2012-02-28,ALEXANDER,found,2003-03-26,2004-03-15,10.0,,2003-09-19,midpoint of 10-K signatures
+K1032033,2012-02-27,LORD,found,2007-03-01,2008-02-29,6.0,,2007-08-30,midpoint of 10-K signatures
+K1032208,2012-02-28,REED,found,2011-02-24,2012-02-28,2.0,,2011-08-27,midpoint of 10-K signatures
+K103379,2012-02-29,WISEMAN,found,2007-02-27,2008-02-26,6.0,,2007-08-28,midpoint of 10-K signatures
+K1034054,2018-03-01,STOOPS,found,2001-04-02,2002-03-21,18.0,,2001-09-25,midpoint of 10-K signatures
+K1035002,2012-02-24,KLESSE,found,2005-03-14,2006-03-01,8.0,,2005-09-06,midpoint of 10-K signatures
+K1035267,2012-02-06,GUTHART,found,2009-02-06,2010-01-29,4.0,,2009-08-03,midpoint of 10-K signatures
+K1035443,2018-01-30,MARCUS,reached the oldest 10-K: start not found,,1998-03-31,21.0,1997.0,1997-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1035983,2026-02-19,LANE,found,2011-03-02,2012-02-29,16.0,,2011-08-31,midpoint of 10-K signatures
+K1037038,2012-05-24,LAUREN,reached the oldest 10-K: start not found,,1998-06-26,15.0,,1998-06-26,at least: earliest 10-K signed (flagged)
+K1037540,2012-02-28,ZUCKERMAN,found,2001-03-30,2002-03-01,12.0,,2001-09-14,midpoint of 10-K signatures
+K1037646,2017-02-02,FILLIOL,found,2007-02-16,2008-02-15,11.0,,2007-08-17,midpoint of 10-K signatures
+K1037868,2014-02-26,HERMANCE,reached the oldest 10-K: start not found,,2001-03-15,14.0,,2001-03-15,at least: earliest 10-K signed (flagged)
+K1038357,2012-02-29,SHEFFIELD,reached the oldest 10-K: start not found,,1999-03-23,15.0,1997.0,1997-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1039101,2012-02-29,STRIANESE,found,2006-03-28,2007-02-28,7.0,,2006-09-12,midpoint of 10-K signatures
+K1039684,2012-02-21,ROBE,found,2011-02-22,2012-02-21,2.0,,2011-08-23,midpoint of 10-K signatures
+K1040971,2016-02-29,HOLLIDAY,found,2003-03-26,2004-03-15,14.0,,2003-09-19,midpoint of 10-K signatures
+K1041061,2012-02-21,NOVAK,found,1999-03-23,2000-03-06,14.0,,1999-09-13,midpoint of 10-K signatures
+K104169,2012-03-27,DUKE,found,2008-03-31,2009-04-01,5.0,,2008-09-30,midpoint of 10-K signatures
+K104207,2012-10-19,WASSON,found,2008-10-30,2009-10-26,5.0,,2009-04-28,midpoint of 10-K signatures
+K1043277,2012-02-29,WIEHOFF,found,2002-03-15,2003-03-17,11.0,,2002-09-14,midpoint of 10-K signatures
+K1043604,2012-02-24,JOHNSON,found,2008-02-29,2009-03-02,5.0,,2008-08-30,midpoint of 10-K signatures
+K10456,2012-02-23,PARKINSON,found,2004-03-12,2005-03-16,9.0,,2004-09-12,midpoint of 10-K signatures
+K1045609,2012-02-29,MOGHADAM,reached the oldest 10-K: start not found,,1998-03-31,15.0,1997.0,1997-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1045810,2012-03-13,HUANG,reached the oldest 10-K: start not found,,1999-04-29,14.0,,1999-04-29,at least: earliest 10-K signed (flagged)
+K1047122,2012-02-22,SWANSON,found,2003-03-24,2004-03-15,10.0,,2003-09-18,midpoint of 10-K signatures
+K1047862,2012-02-21,BURKE,found,2005-02-25,2006-02-22,8.0,,2005-08-25,midpoint of 10-K signatures
+K1048286,2012-02-16,MARRIOTT,reached the oldest 10-K: start not found,,1998-03-06,15.0,1985.0,1985-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1048695,2012-11-21,MCADAM,found,1999-12-28,2000-12-13,14.0,,2000-06-20,midpoint of 10-K signatures
+K104889,2012-02-29,GRAHAM,two unreadable 10-Ks in a row,,2001-03-23,14.0,1991.0,1991-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1048911,2012-07-16,SMITH,reached the oldest 10-K: start not found,,1998-08-14,15.0,1977.0,1977-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1050915,2012-02-29,O’NEIL,found,2011-03-01,2012-02-29,2.0,,2011-08-30,midpoint of 10-K signatures
+K1051470,2013-02-12,MORELAND,found,2008-02-27,2009-02-26,6.0,,2008-08-27,midpoint of 10-K signatures
+K1053112,2012-02-28,DOLAN,reached the oldest 10-K: start not found,,1998-03-31,15.0,1995.0,1995-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1053507,2012-02-29,TAICLET,found,2003-03-24,2004-03-12,10.0,,2003-09-17,midpoint of 10-K signatures
+K1054374,2012-02-01,GREGOR,found,2004-03-15,2005-03-01,9.0,,2004-09-06,midpoint of 10-K signatures
+K1054833,2012-02-28,WISE,found,2008-02-28,2009-02-27,5.0,,2008-08-28,midpoint of 10-K signatures
+K1056288,2012-02-24,DONAHUE,reached the oldest 10-K: start not found,,1999-03-26,14.0,,1999-03-26,at least: earliest 10-K signed (flagged)
+K105634,2026-02-26,GUZZI,found,2010-02-25,2011-02-25,17.0,,2010-08-26,midpoint of 10-K signatures
+K1057352,2023-02-22,FLORANCE,found,2001-03-30,2002-03-28,23.0,,2001-09-27,midpoint of 10-K signatures
+K105770,2021-02-23,GREEN,found,2015-02-25,2016-02-26,7.0,,2015-08-27,midpoint of 10-K signatures
+K1058090,2012-02-10,ELLS,reached the oldest 10-K: start not found,,2006-03-17,7.0,,2006-03-17,at least: earliest 10-K signed (flagged)
+K1058290,2012-02-27,SOUZA,found,2006-03-15,2007-02-16,7.0,,2006-08-31,midpoint of 10-K signatures
+K1059556,2012-02-27,MCDANIEL,found,2005-03-08,2006-03-01,8.0,,2005-09-03,midpoint of 10-K signatures
+K1060391,2012-02-17,,first row's signer unreadable,,,1.0,,,unknown (flagged)
+K106040,2012-08-20,COYNE,found,2006-11-20,2007-08-28,7.0,,2007-04-09,midpoint of 10-K signatures
+K1063761,2012-02-28,SIMON,reached the oldest 10-K: start not found,,1999-03-31,14.0,1995.0,1995-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1064728,2012-02-27,BOYCE,found,2005-03-16,2006-03-06,8.0,,2005-09-09,midpoint of 10-K signatures
+K1065088,2012-01-31,DONAHOE,found,2008-02-29,2009-02-20,5.0,,2008-08-25,midpoint of 10-K signatures
+K1065280,2012-02-10,HASTINGS,reached the oldest 10-K: start not found,,2003-03-31,10.0,1998.0,1998-07-01,proxy 'CEO since' year (flagged; mid-year)
+K106535,2012-02-22,FULTON,found,2008-02-28,2009-02-27,5.0,,2008-08-28,midpoint of 10-K signatures
+K1065696,2017-02-27,WAGMAN,found,2011-02-25,2012-02-27,7.0,,2011-08-27,midpoint of 10-K signatures
+K1066107,2012-02-27,FOSHEE,found,2003-03-31,2005-03-28,11.0,,2004-03-29,midpoint of 10-K signatures
+K106640,2012-02-22,FETTIG,found,2004-03-12,2005-03-04,9.0,,2004-09-06,midpoint of 10-K signatures
+K1067701,2015-01-21,KNEELAND,found,2007-02-27,2008-02-29,9.0,,2007-08-29,midpoint of 10-K signatures
+K1067983,2012-02-27,BUFFETT,two unreadable 10-Ks in a row,,2003-03-27,12.0,1970.0,1970-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1069183,2024-02-27,SMITH,reached the oldest 10-K: start not found,,2004-03-04,20.0,1993.0,1993-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1069202,2025-02-11,MASKARA,found,2022-02-15,2023-02-21,4.0,,2022-08-19,midpoint of 10-K signatures
+K1070412,2012-02-10,HARVEY,found,1999-09-28,2001-09-28,14.0,,2000-09-27,midpoint of 10-K signatures
+K1070750,2012-02-22,WALTER,found,2007-02-27,2008-02-26,6.0,,2007-08-28,midpoint of 10-K signatures
+K1071739,2017-02-21,NEIDORFF,reached the oldest 10-K: start not found,,2002-03-29,16.0,2004.0,2004-07-01,proxy 'CEO since' year (flagged; mid-year)
+K107263,2012-02-28,ARMSTRONG,found,2010-02-26,2011-02-25,3.0,,2010-08-27,midpoint of 10-K signatures
+K1073431,2012-02-29,LUCIER,found,2003-03-07,2004-03-03,10.0,,2003-09-04,midpoint of 10-K signatures
+K1075531,2012-02-27,BOYD,found,2002-03-29,2003-03-31,11.0,,2002-09-28,midpoint of 10-K signatures
+K10795,2012-11-21,FORLENZA,found,2010-11-24,2011-11-23,3.0,,2011-05-25,midpoint of 10-K signatures
+K1086222,2012-02-29,SAGAN,found,2005-03-16,2006-03-16,8.0,,2005-09-14,midpoint of 10-K signatures
+K1087423,2012-04-25,WHITEHURST,found,2007-04-30,2008-04-29,6.0,,2007-10-29,midpoint of 10-K signatures
+K108772,2012-02-23,BURNS,found,2009-02-13,2010-02-26,4.0,,2009-08-21,midpoint of 10-K signatures
+K1090012,2012-02-24,RICHELS,found,2010-02-25,2011-02-25,3.0,,2010-08-26,midpoint of 10-K signatures
+K1090727,2012-02-27,DAVIS,found,2007-03-01,2008-02-29,6.0,,2007-08-30,midpoint of 10-K signatures
+K1090872,2012-12-20,SULLIVAN,found,2004-12-21,2006-01-17,9.0,,2005-07-05,midpoint of 10-K signatures
+K1091667,2017-02-16,RUTLEDGE,found,2011-03-01,2012-02-27,7.0,,2011-08-29,midpoint of 10-K signatures
+K109198,2012-03-27,GOLDENBERG,found,2011-03-30,2012-03-27,2.0,,2011-09-27,midpoint of 10-K signatures
+K1093557,2021-02-11,SAYER,found,2014-02-20,2015-02-25,8.0,,2014-08-24,midpoint of 10-K signatures
+K109380,2012-02-29,SIMMONS,two unreadable 10-Ks in a row,,1996-03-22,19.0,,1996-03-22,at least: earliest 10-K signed (flagged)
+K1094093,2012-02-29,JOHNSON,found,2007-03-01,2008-02-28,6.0,,2007-08-30,midpoint of 10-K signatures
+K1094285,2021-02-26,PICHELLI,found,2018-02-27,2019-02-25,4.0,,2018-08-27,midpoint of 10-K signatures
+K1095073,2018-03-01,ADDESSO,found,2013-03-01,2014-03-03,6.0,,2013-08-31,midpoint of 10-K signatures
+K1097149,2018-02-28,HOGAN,found,2015-02-26,2016-02-25,4.0,,2015-08-27,midpoint of 10-K signatures
+K1097864,2023-02-06,EL-KHOURY,found,2020-02-19,2021-02-16,4.0,,2020-08-18,midpoint of 10-K signatures
+K1099219,2012-02-28,KANDARIAN,found,2011-02-25,2012-02-28,2.0,,2011-08-28,midpoint of 10-K signatures
+K1099800,2012-02-27,MUSSALLEM,reached the oldest 10-K: start not found,,2001-03-27,12.0,2000.0,2000-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1100682,2022-02-16,FOSTER,reached the oldest 10-K: start not found,,2001-03-30,23.0,1992.0,1992-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1101215,2014-02-28,HEFFERNAN,found,2008-02-28,2009-03-02,7.0,,2008-08-30,midpoint of 10-K signatures
+K1101239,2016-02-26,SMITH,found,2007-02-28,2008-02-27,10.0,,2007-08-29,midpoint of 10-K signatures
+K1103982,2012-02-27,ROSENFELD,found,2006-03-10,2007-03-01,7.0,,2006-09-04,midpoint of 10-K signatures
+K1105705,2012-02-24,BEWKES,found,2007-02-23,2008-02-22,6.0,,2007-08-24,midpoint of 10-K signatures
+K1108524,2012-03-09,BENIOFF,reached the oldest 10-K: start not found,,2005-03-25,8.0,2001.0,2001-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1108827,2012-02-24,STANLEY,found,2002-04-01,2003-03-31,11.0,,2002-09-30,midpoint of 10-K signatures
+K1109357,2012-02-09,ROWE,found,2002-04-01,2003-03-21,11.0,,2002-09-25,midpoint of 10-K signatures
+K1110783,2012-10-19,GRANT,found,2003-03-13,2003-11-25,11.0,,2003-07-19,midpoint of 10-K signatures
+K1110803,2016-03-02,FLATLEY,reached the oldest 10-K: start not found,,2001-03-29,16.0,1999.0,1999-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1111711,2012-02-24,SKAGGS,found,2005-03-09,2006-03-10,8.0,,2005-09-08,midpoint of 10-K signatures
+K1111928,2019-02-27,GAPONTSEV,reached the oldest 10-K: start not found,,2007-03-29,13.0,1998.0,1998-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1113169,2012-02-03,KENNEDY,found,2006-02-16,2007-02-08,7.0,,2006-08-13,midpoint of 10-K signatures
+K1115222,2012-02-29,MATHEW,found,2009-02-24,2010-02-25,4.0,,2009-08-26,midpoint of 10-K signatures
+K1116132,2012-08-22,FRANKFORT,reached the oldest 10-K: start not found,,2001-09-21,12.0,1995.0,1995-07-01,proxy 'CEO since' year (flagged; mid-year)
+K11199,2012-02-29,DIRECTO,found,2005-03-11,2006-03-15,8.0,,2005-09-11,midpoint of 10-K signatures
+K1120193,2012-02-24,GREIFELD,found,2003-03-31,2004-03-15,10.0,,2003-09-22,midpoint of 10-K signatures
+K1121788,2013-02-27,PEMBLE,found,2012-02-29,2013-02-27,2.0,,2012-08-29,midpoint of 10-K signatures
+K1122304,2012-02-24,BERTOLINI,found,2010-02-26,2011-02-25,3.0,,2010-08-27,midpoint of 10-K signatures
+K1123360,2016-07-28,SLOAN,found,2013-07-25,2014-07-29,4.0,,2014-01-25,midpoint of 10-K signatures
+K1124198,2012-02-22,SEATON,found,2010-02-25,2011-02-23,3.0,,2010-08-25,midpoint of 10-K signatures
+K1126328,2012-02-15,ZIMPLEMAN,found,2008-02-27,2009-02-18,5.0,,2008-08-23,midpoint of 10-K signatures
+K1130310,2012-02-29,MCCLANAHAN,found,2002-04-01,2003-03-10,11.0,,2002-09-19,midpoint of 10-K signatures
+K1133421,2012-02-08,,first row's signer unreadable,,,1.0,,,unknown (flagged)
+K1135152,2012-02-27,GREMP,found,2011-02-28,2012-02-27,2.0,,2011-08-29,midpoint of 10-K signatures
+K1135971,2012-02-24,RIGBY,found,2008-02-29,2009-03-02,5.0,,2008-08-30,midpoint of 10-K signatures
+K1136869,2012-02-27,DVORAK,found,2007-02-28,2008-02-29,6.0,,2007-08-30,midpoint of 10-K signatures
+K1136893,2012-02-24,MARTIRE,found,2009-02-27,2010-02-26,4.0,,2009-08-28,midpoint of 10-K signatures
+K1137411,2012-11-13,JONES,reached the oldest 10-K: start not found,,2002-12-19,12.0,2001.0,2001-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1137774,2012-02-24,STRANGFELD,found,2007-02-28,2008-02-27,6.0,,2007-08-29,midpoint of 10-K signatures
+K1137789,2012-08-09,LUCZO,found,2008-08-13,2009-08-19,5.0,,2009-02-14,midpoint of 10-K signatures
+K1138118,2012-02-29,WHITE,found,2005-03-15,2006-03-15,8.0,,2005-09-13,midpoint of 10-K signatures
+K1140536,2016-02-29,HALEY,found,2015-02-24,2016-02-29,2.0,,2015-08-28,midpoint of 10-K signatures
+K1140859,2012-11-27,COLLIS,found,2010-11-23,2011-11-22,3.0,,2011-05-24,midpoint of 10-K signatures
+K1141391,2012-02-16,BANGA,found,2010-02-18,2011-02-24,3.0,,2010-08-22,midpoint of 10-K signatures
+K1141982,2012-02-21,HACHIGIAN,found,2005-02-22,2006-03-01,8.0,,2005-08-27,midpoint of 10-K signatures
+K1144215,2016-10-27,NAGEL,found,2003-10-31,2004-10-29,14.0,,2004-04-30,midpoint of 10-K signatures
+K1145197,2024-02-23,HOLLINGSHEAD,found,2022-02-24,2023-02-24,3.0,,2022-08-25,midpoint of 10-K signatures
+K11544,2020-02-20,BERKLEY,found,2015-02-27,2016-02-22,6.0,,2015-08-26,midpoint of 10-K signatures
+K1156039,2012-02-22,BRALY,found,2007-02-26,2008-02-21,6.0,,2007-08-25,midpoint of 10-K signatures
+K1156375,2012-02-28,DONOHUE,found,2003-03-21,2004-03-11,10.0,,2003-09-15,midpoint of 10-K signatures
+K1158449,2016-03-01,SHERMAN,found,2015-03-03,2016-03-01,2.0,,2015-09-01,midpoint of 10-K signatures
+K1159297,2012-02-27,LUKE,reached the oldest 10-K: start not found,,2002-03-18,11.0,2002.0,2002-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1163165,2012-02-21,MULVA,found,2004-03-02,2006-02-27,9.0,,2005-02-28,midpoint of 10-K signatures
+K1163302,2012-02-28,SURMA,found,2004-02-25,2005-02-25,9.0,,2004-08-26,midpoint of 10-K signatures
+K1163739,2012-02-29,PETRELLO,found,2011-03-01,2012-02-29,2.0,,2011-08-30,midpoint of 10-K signatures
+K1164727,2012-02-24,O’BRIEN,found,2007-02-26,2008-02-21,6.0,,2007-08-25,midpoint of 10-K signatures
+K1166126,2012-03-28,JOHNSON,found,2011-03-29,2012-03-28,2.0,,2011-09-27,midpoint of 10-K signatures
+K1166691,2012-02-23,ROBERTS,reached the oldest 10-K: start not found,,2003-03-20,10.0,2002.0,2002-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1168054,2015-02-25,JORDEN,found,2011-02-25,2012-02-22,5.0,,2011-08-25,midpoint of 10-K signatures
+K1170010,2012-04-25,REEDY,found,2011-04-28,2012-04-25,2.0,,2011-10-26,midpoint of 10-K signatures
+K1170650,2012-02-21,SNOW,reached the oldest 10-K: start not found,,2004-03-26,9.0,2003.0,2003-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1174746,2012-02-08,SPRECHER,reached the oldest 10-K: start not found,,2006-03-10,7.0,2002.0,2002-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1174922,2012-02-29,WYNN,reached the oldest 10-K: start not found,,2003-03-28,10.0,2002.0,2002-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1175454,2019-03-01,CLARKE,reached the oldest 10-K: start not found,,2011-03-25,9.0,2000.0,2000-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1176948,2026-02-25,AROUGHETI,found,2017-02-27,2018-03-01,10.0,,2017-08-29,midpoint of 10-K signatures
+K1179929,2023-02-13,ZUBRETSKY,found,2017-03-01,2018-03-01,7.0,,2017-08-30,midpoint of 10-K signatures
+K12208,2021-02-16,SCHWARTZ,found,2012-02-29,2013-03-18,10.0,,2012-09-07,midpoint of 10-K signatures
+K1260221,2016-11-15,HOWLEY,reached the oldest 10-K: start not found,,2006-11-28,11.0,,2006-11-28,at least: earliest 10-K signed (flagged)
+K1262039,2019-02-27,XIE,reached the oldest 10-K: start not found,,2010-03-05,10.0,,2010-03-05,at least: earliest 10-K signed (flagged)
+K12659,2012-06-26,COBB,found,2010-06-29,2011-06-23,3.0,,2010-12-25,midpoint of 10-K signatures
+K1267238,2012-02-23,POLLOCK,found,2006-03-10,2007-03-01,7.0,,2006-09-04,midpoint of 10-K signatures
+K1274057,2012-02-14,BALL,found,2011-02-16,2012-02-14,2.0,,2011-08-16,midpoint of 10-K signatures
+K1274494,2012-02-29,AHEARN,reached the oldest 10-K: start not found,,2007-03-16,6.0,2005.0,2005-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1275283,2012-02-15,DELEN,found,2011-02-23,2012-02-15,2.0,,2011-08-20,midpoint of 10-K signatures
+K1276520,2012-02-27,FRAIZER,reached the oldest 10-K: start not found,,2005-03-01,8.0,,2005-03-01,at least: earliest 10-K signed (flagged)
+K1278021,2020-02-18,MCVEY,reached the oldest 10-K: start not found,,2005-03-30,16.0,,2005-03-30,at least: earliest 10-K signed (flagged)
+K1279363,2019-02-12,BURDICK,found,2014-02-14,2015-02-17,6.0,,2014-08-17,midpoint of 10-K signatures
+K1280452,2021-03-01,HSING,reached the oldest 10-K: start not found,,2005-03-31,17.0,,2005-03-31,at least: earliest 10-K signed (flagged)
+K1281761,2012-02-24,HALL,found,2010-02-22,2011-02-24,3.0,,2010-08-24,midpoint of 10-K signatures
+K1282266,2012-02-22,GARDNER,found,2006-02-28,2007-03-01,7.0,,2006-08-30,midpoint of 10-K signatures
+K1283699,2012-02-29,LINQUIST,reached the oldest 10-K: start not found,,2006-05-12,7.0,,2006-05-12,at least: earliest 10-K signed (flagged)
+K1285785,2012-07-17,PROKOPANKO,found,2006-08-11,2007-08-09,7.0,,2007-02-08,midpoint of 10-K signatures
+K1286681,2021-02-25,ALLISON,found,2018-02-20,2019-02-21,4.0,,2018-08-22,midpoint of 10-K signatures
+K1288776,2012-01-26,PAGE,found,2011-02-11,2012-01-26,2.0,,2011-08-04,midpoint of 10-K signatures
+K1289490,2016-02-29,KIRK,found,2009-02-27,2010-02-26,8.0,,2009-08-28,midpoint of 10-K signatures
+K12927,2012-02-09,MCNE,found,2005-02-28,2006-02-28,8.0,,2005-08-29,midpoint of 10-K signatures
+K1297996,2017-03-01,STEIN,found,2014-03-03,2015-03-02,4.0,,2014-09-01,midpoint of 10-K signatures
+K1300514,2020-02-07,ADELSON,reached the oldest 10-K: start not found,,2005-03-31,16.0,2015.0,2015-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1301063,2012-02-29,CRUTCHFIELD,found,2009-03-02,2010-03-01,4.0,,2009-08-31,midpoint of 10-K signatures
+K1306830,2019-02-07,ROHR,found,2012-02-10,2013-02-08,8.0,,2012-08-10,midpoint of 10-K signatures
+K1308161,2012-08-14,MURDOCH,reached the oldest 10-K: start not found,,2005-09-01,8.0,1996.0,1996-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1310067,2012-03-14,D’AMBROSIO,found,2010-03-12,2011-03-11,3.0,,2010-09-10,midpoint of 10-K signatures
+K1316835,2024-02-22,RUSH,found,2022-03-01,2023-02-28,3.0,,2022-08-30,midpoint of 10-K signatures
+K1318605,2021-02-08,MUSK,reached the oldest 10-K: start not found,,2011-03-03,11.0,2008.0,2008-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1321655,2025-02-18,KARP,reached the oldest 10-K: start not found,,2021-02-26,5.0,2003.0,2003-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1324404,2012-02-27,WILSON,reached the oldest 10-K: start not found,,2006-03-20,7.0,2003.0,2003-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1324424,2012-02-10,KHOSROWSHAHI,reached the oldest 10-K: start not found,,2006-03-31,7.0,,2006-03-31,at least: earliest 10-K signed (flagged)
+K1326160,2012-02-28,ROGERS,reached the oldest 10-K: start not found,,2007-03-01,6.0,,2007-03-01,at least: earliest 10-K signed (flagged)
+K1326380,2012-03-27,RAINES,found,2010-03-30,2011-03-30,3.0,,2010-09-28,midpoint of 10-K signatures
+K1326801,2014-01-31,ZUCKERBERG,reached the oldest 10-K: start not found,,2013-02-01,2.0,2004.0,2004-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1327567,2023-09-01,ARORA,found,2017-09-07,2018-09-13,7.0,,2018-03-11,midpoint of 10-K signatures
+K1327811,2025-03-11,ESCHENBACH,found,2023-02-27,2024-03-08,3.0,,2023-09-02,midpoint of 10-K signatures
+K1335258,2020-02-27,RAPINO,reached the oldest 10-K: start not found,,2006-03-21,15.0,2005.0,2005-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1336917,2015-02-20,PLANK,reached the oldest 10-K: start not found,,2006-03-15,10.0,1996.0,1996-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1336920,2012-03-27,JUMPER,found,2011-03-25,2012-03-27,2.0,,2011-09-25,midpoint of 10-K signatures
+K1339947,2012-11-15,DAUMAN,found,2006-03-16,2007-03-01,8.0,,2006-09-07,midpoint of 10-K signatures
+K1341439,2012-06-26,ELLISON,reached the oldest 10-K: start not found,,2006-07-21,7.0,,2006-07-21,at least: earliest 10-K signed (flagged)
+K1352010,2022-02-25,DOBKIN,reached the oldest 10-K: start not found,,2012-03-30,11.0,2002.0,2002-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1358071,2016-02-25,LEACH,reached the oldest 10-K: start not found,,2008-03-28,9.0,2009.0,2009-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1359841,2016-02-05,NOLL,reached the oldest 10-K: start not found,,2006-09-28,11.0,2006.0,2006-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1361658,2012-02-17,HOLMES,reached the oldest 10-K: start not found,,2007-03-07,6.0,,2007-03-07,at least: earliest 10-K signed (flagged)
+K1364742,2012-02-28,FINK,reached the oldest 10-K: start not found,,2007-03-13,6.0,1988.0,1988-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1365135,2012-02-24,ERSEK,found,2010-02-26,2011-02-25,3.0,,2010-08-27,midpoint of 10-K signatures
+K1368007,2012-02-29,NIEDERAUER,found,2007-03-22,2008-03-25,6.0,,2007-09-22,midpoint of 10-K signatures
+K1370637,2021-02-26,SILVERMAN,found,2017-02-28,2018-03-01,5.0,,2017-08-30,midpoint of 10-K signatures
+K1373715,2020-02-20,MCDERMOTT,found,2019-02-27,2020-02-20,2.0,,2019-08-25,midpoint of 10-K signatures
+K1373835,2012-02-27,EBEL,found,2008-02-29,2009-02-27,5.0,,2008-08-29,midpoint of 10-K signatures
+K1374310,2018-02-22,TILLY,found,2013-02-28,2014-02-21,6.0,,2013-08-26,midpoint of 10-K signatures
+K1375365,2025-02-25,LIANG,reached the oldest 10-K: start not found,,2007-08-28,17.0,,2007-08-28,at least: earliest 10-K signed (flagged)
+K1377013,2012-02-17,BRITT,reached the oldest 10-K: start not found,,2007-02-23,6.0,2001.0,2001-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1378946,2012-02-29,BARNES,found,2010-03-01,2011-03-01,3.0,,2010-08-30,midpoint of 10-K signatures
+K1381197,2026-02-27,GALIK,found,2019-02-28,2020-02-28,8.0,,2019-08-29,midpoint of 10-K signatures
+K1383312,2018-08-07,DALY,reached the oldest 10-K: start not found,,2007-08-23,12.0,2007.0,2007-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1385157,2012-11-13,LYNCH,reached the oldest 10-K: start not found,,2007-12-14,6.0,,2007-12-14,at least: earliest 10-K signed (flagged)
+K1385187,2012-11-15,ALMEIDA,found,2010-11-22,2011-11-23,3.0,,2011-05-24,midpoint of 10-K signatures
+K1389170,2023-02-22,MELOY,found,2020-02-20,2021-02-18,4.0,,2020-08-20,midpoint of 10-K signatures
+K1390777,2012-02-28,HASSELL,found,2011-02-28,2012-02-28,2.0,,2011-08-29,midpoint of 10-K signatures
+K1393311,2012-02-27,HAVNER,reached the oldest 10-K: start not found,,2008-02-29,5.0,2002.0,2002-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1393612,2012-01-26,NELMS,reached the oldest 10-K: start not found,,2008-02-27,5.0,2004.0,2004-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1393818,2024-02-23,SCHWARZMAN,reached the oldest 10-K: start not found,,2008-03-12,17.0,,2008-03-12,at least: earliest 10-K signed (flagged)
+K1396009,2012-02-29,JAMES,reached the oldest 10-K: start not found,,2008-02-29,5.0,1997.0,1997-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1397187,2024-03-21,MCDONALD,found,2018-03-27,2019-03-27,7.0,,2018-09-25,midpoint of 10-K signatures
+K1402057,2020-02-28,LEAHY,found,2018-03-01,2019-02-27,3.0,,2018-08-29,midpoint of 10-K signatures
+K1403161,2012-11-16,SCHARF,found,2011-11-18,2012-11-16,2.0,,2012-05-18,midpoint of 10-K signatures
+K1403568,2017-03-28,DILLON,found,2013-04-03,2014-04-02,5.0,,2013-10-02,midpoint of 10-K signatures
+K1404912,2025-02-28,BAE,found,2021-02-19,2022-02-28,5.0,,2021-08-25,midpoint of 10-K signatures
+K1408198,2019-02-22,FERNANDEZ,reached the oldest 10-K: start not found,,2008-02-28,12.0,1998.0,1998-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1410636,2017-02-21,STORY,found,2014-02-27,2015-02-25,4.0,,2014-08-27,midpoint of 10-K signatures
+K1413329,2012-02-24,CAMILLERI,reached the oldest 10-K: start not found,,2009-02-26,4.0,2008.0,2008-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1413447,2022-02-24,SIEVERS,found,2020-02-27,2021-02-25,3.0,,2020-08-27,midpoint of 10-K signatures
+K1418091,2019-02-21,DORSEY,found,2015-03-02,2016-02-29,5.0,,2015-08-31,midpoint of 10-K signatures
+K1418135,2012-02-22,YOUNG,reached the oldest 10-K: start not found,,2009-03-26,4.0,2005.0,2005-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1419612,2022-02-22,LANDO,found,2019-02-28,2020-02-27,4.0,,2019-08-29,midpoint of 10-K signatures
+K1424847,2012-02-21,KESSLER,found,2010-02-25,2011-02-18,3.0,,2010-08-23,midpoint of 10-K signatures
+K14272,2012-02-17,ANDREOTTI,found,2010-02-19,2011-02-18,3.0,,2010-08-20,midpoint of 10-K signatures
+K1430602,2012-02-29,LOWE,reached the oldest 10-K: start not found,,2009-03-05,4.0,2008.0,2008-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1437107,2012-02-17,ZASLAV,reached the oldest 10-K: start not found,,2009-02-26,4.0,2007.0,2007-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1441634,2014-12-29,TAN,reached the oldest 10-K: start not found,,2009-12-15,6.0,2006.0,2006-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1442145,2016-02-24,STEPHENSON,found,2013-02-26,2014-02-25,4.0,,2013-08-27,midpoint of 10-K signatures
+K1451505,2014-02-27,NEWMAN,found,2010-02-24,2011-02-28,5.0,,2010-08-27,midpoint of 10-K signatures
+K1452575,2012-02-17,GOLSBY,reached the oldest 10-K: start not found,,2009-03-27,4.0,2008.0,2008-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1457543,2013-01-31,GALLAHUE,found,2010-08-19,2011-08-09,3.0,,2011-02-12,midpoint of 10-K signatures
+K1458891,2012-02-27,WILLIAMS,reached the oldest 10-K: start not found,,2010-02-26,3.0,2008.0,2008-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1463101,2021-02-16,BADRINARAYAN,found,2017-03-16,2018-04-02,5.0,,2017-09-23,midpoint of 10-K signatures
+K1465112,2012-02-23,WHITE,reached the oldest 10-K: start not found,,2010-02-26,3.0,,2010-02-26,at least: earliest 10-K signed (flagged)
+K1466258,2012-02-21,LAMACH,reached the oldest 10-K: start not found,,2010-02-26,3.0,2010.0,2010-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1467373,2012-10-30,NANTERME,found,2010-10-26,2011-10-21,3.0,,2011-04-24,midpoint of 10-K signatures
+K1467858,2014-02-06,BARRA,found,2013-02-15,2014-02-06,2.0,,2013-08-12,midpoint of 10-K signatures
+K14693,2012-06-27,VARGA,found,2005-06-30,2006-06-29,8.0,,2005-12-29,midpoint of 10-K signatures
+K1474735,2022-02-22,JAGDFELD,reached the oldest 10-K: start not found,,2010-03-30,13.0,,2010-03-30,at least: earliest 10-K signed (flagged)
+K1478242,2018-02-16,BOUSBIB,found,2016-02-11,2017-02-16,3.0,,2016-08-14,midpoint of 10-K signatures
+K1489393,2013-02-12,GALLOGLY,reached the oldest 10-K: start not found,,2011-03-18,3.0,2009.0,2009-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1491675,2012-02-10,BROCK,reached the oldest 10-K: start not found,,2012-02-10,2.0,2006.0,2006-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1492633,2014-02-21,BARNS,found,2013-02-22,2014-02-21,2.0,,2013-08-23,midpoint of 10-K signatures
+K1495569,2012-02-17,JHA,reached the oldest 10-K: start not found,,2011-02-18,2.0,2010.0,2010-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1496048,2014-02-21,MATHRANI,reached the oldest 10-K: start not found,,2011-03-08,4.0,,2011-03-08,at least: earliest 10-K signed (flagged)
+K1501585,2018-02-15,PETTERS,reached the oldest 10-K: start not found,,2012-03-29,7.0,,2012-03-29,at least: earliest 10-K signed (flagged)
+K1506307,2013-03-01,KINDER,reached the oldest 10-K: start not found,,2011-03-02,3.0,1999.0,1999-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1510295,2012-02-29,HEMINGER,reached the oldest 10-K: start not found,,2012-02-29,1.0,,2012-02-29,at least: earliest 10-K signed (flagged)
+K1512673,2026-02-26,DORSEY,reached the oldest 10-K: start not found,,2016-03-10,11.0,,2016-03-10,at least: earliest 10-K signed (flagged)
+K1513761,2018-02-27,RIO,found,2014-02-21,2015-02-27,5.0,,2014-08-25,midpoint of 10-K signatures
+K1518832,2012-02-28,HILL,reached the oldest 10-K: start not found,,2012-02-28,1.0,,2012-02-28,at least: earliest 10-K signed (flagged)
+K1519751,2017-02-28,KLEIN,reached the oldest 10-K: start not found,,2012-02-22,6.0,2010.0,2010-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1521332,2013-02-11,O’NEAL,reached the oldest 10-K: start not found,,2012-02-17,2.0,2009.0,2009-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1524472,2012-02-28,MCCLAIN,reached the oldest 10-K: start not found,,2012-02-28,1.0,,2012-02-28,at least: earliest 10-K signed (flagged)
+K1526520,2012-03-15,KAUFER,reached the oldest 10-K: start not found,,2012-03-15,1.0,,2012-03-15,at least: earliest 10-K signed (flagged)
+K1530721,2014-05-28,IDOL,reached the oldest 10-K: start not found,,2013-05-29,2.0,2003.0,2003-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1534701,2013-02-22,GARLAND,reached the oldest 10-K: start not found,,2013-02-22,1.0,,2013-02-22,at least: earliest 10-K signed (flagged)
+K1535527,2025-03-10,KURTZ,reached the oldest 10-K: start not found,,2020-03-23,6.0,2011.0,2011-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1539838,2019-02-25,STICE,reached the oldest 10-K: start not found,,2013-03-01,7.0,2014.0,2014-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1543151,2024-02-15,KHOSROWSHAHI,reached the oldest 10-K: start not found,,2020-03-02,5.0,2017.0,2017-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1545158,2013-03-21,VERNON,reached the oldest 10-K: start not found,,2013-03-21,1.0,,2013-03-21,at least: earliest 10-K signed (flagged)
+K1546640,2012-11-27,GURSAHANEY,reached the oldest 10-K: start not found,,2012-11-27,1.0,,2012-11-27,at least: earliest 10-K signed (flagged)
+K1551152,2013-03-15,GONZALEZ,reached the oldest 10-K: start not found,,2013-03-15,1.0,,2013-03-15,at least: earliest 10-K signed (flagged)
+K1551182,2013-02-28,RAWOT,reached the oldest 10-K: start not found,,2013-02-28,1.0,,2013-02-28,at least: earliest 10-K signed (flagged)
+K1555280,2014-03-26,ALAIX,reached the oldest 10-K: start not found,,2013-03-28,2.0,,2013-03-28,at least: earliest 10-K signed (flagged)
+K1559720,2024-02-16,CHESKY,reached the oldest 10-K: start not found,,2021-02-26,4.0,,2021-02-26,at least: earliest 10-K signed (flagged)
+K1561550,2026-02-18,POMEL,reached the oldest 10-K: start not found,,2020-02-25,7.0,2010.0,2010-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1564708,2013-09-20,THOMSON,reached the oldest 10-K: start not found,,2013-09-20,1.0,,2013-09-20,at least: earliest 10-K signed (flagged)
+K1567892,2014-11-25,TRUDEAU,reached the oldest 10-K: start not found,,2013-12-13,2.0,,2013-12-13,at least: earliest 10-K signed (flagged)
+K1579241,2014-03-10,PETRATIS,reached the oldest 10-K: start not found,,2014-03-10,1.0,,2014-03-10,at least: earliest 10-K signed (flagged)
+K1585689,2018-02-14,NASSETTA,reached the oldest 10-K: start not found,,2014-02-27,5.0,2017.0,2017-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1590895,2022-02-24,REEG,found,2018-02-27,2019-03-01,5.0,,2018-08-29,midpoint of 10-K signatures
+K1590955,2020-02-13,RICHISON,reached the oldest 10-K: start not found,,2015-02-26,6.0,,2015-02-26,at least: earliest 10-K signed (flagged)
+K1593034,2015-03-02,SILVA,reached the oldest 10-K: start not found,,2015-03-02,1.0,,2015-03-02,at least: earliest 10-K signed (flagged)
+K1593538,2015-02-27,REMONDI,reached the oldest 10-K: start not found,,2015-02-27,1.0,,2015-02-27,at least: earliest 10-K signed (flagged)
+K1596532,2019-02-15,ULLAL,reached the oldest 10-K: start not found,,2015-03-12,5.0,2008.0,2008-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1596783,2021-08-30,CHIMINSKI,reached the oldest 10-K: start not found,,2014-09-08,8.0,2009.0,2009-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1598014,2018-01-23,UGGLA,found,2017-01-27,2018-01-23,2.0,,2017-07-26,midpoint of 10-K signatures
+K1601046,2018-12-18,NERSESIAN,reached the oldest 10-K: start not found,,2014-12-22,5.0,2013.0,2013-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1601712,2016-02-25,KEANE,reached the oldest 10-K: start not found,,2015-02-23,2.0,2011.0,2011-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1604778,2016-05-31,BRUGGEWORTH,reached the oldest 10-K: start not found,,2015-05-27,2.0,,2015-05-27,at least: earliest 10-K signed (flagged)
+K1609711,2025-02-20,BHUTANI,found,2019-02-22,2020-02-21,7.0,,2019-08-23,midpoint of 10-K signatures
+K1620546,2016-03-03,HANTSON,reached the oldest 10-K: start not found,,2016-03-03,1.0,,2016-03-03,at least: earliest 10-K signed (flagged)
+K1629995,2016-02-18,SKAGGS,reached the oldest 10-K: start not found,,2016-02-18,1.0,,2016-02-18,at least: earliest 10-K signed (flagged)
+K1633917,2016-02-11,SCHULMAN,reached the oldest 10-K: start not found,,2016-02-11,1.0,,2016-02-11,at least: earliest 10-K signed (flagged)
+K1633978,2026-08-17,HURLSTON,found,2024-08-21,2025-08-19,3.0,,2025-02-18,midpoint of 10-K signatures
+K1636023,2015-11-27,VOORHEES,reached the oldest 10-K: start not found,,2015-11-27,1.0,,2015-11-27,at least: earliest 10-K signed (flagged)
+K1637459,2016-03-03,HEES,reached the oldest 10-K: start not found,,2016-03-03,1.0,,2016-03-03,at least: earliest 10-K signed (flagged)
+K1645590,2015-12-17,WHITMAN,reached the oldest 10-K: start not found,,2015-12-17,1.0,,2015-12-17,at least: earliest 10-K signed (flagged)
+K1646383,2016-05-27,PRIOR,reached the oldest 10-K: start not found,,2016-05-27,1.0,,2016-05-27,at least: earliest 10-K signed (flagged)
+K1659166,2017-02-28,LICO,reached the oldest 10-K: start not found,,2017-02-28,1.0,,2017-02-28,at least: earliest 10-K signed (flagged)
+K1671933,2026-02-27,GREEN,reached the oldest 10-K: start not found,,2017-02-16,10.0,,2017-02-16,at least: earliest 10-K signed (flagged)
+K16732,2012-09-27,NUMBER,found,2011-09-28,2012-09-27,2.0,,2012-03-28,midpoint of 10-K signatures
+K1678531,2017-03-01,HOLDEN,reached the oldest 10-K: start not found,,2017-03-01,1.0,,2017-03-01,at least: earliest 10-K signed (flagged)
+K1679273,2019-07-25,WERNER,reached the oldest 10-K: start not found,,2017-07-25,3.0,2016.0,2016-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1679788,2026-02-12,ARMSTRONG,reached the oldest 10-K: start not found,,2022-02-25,5.0,2012.0,2012-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1682852,2022-02-25,BANCEL,reached the oldest 10-K: start not found,,2019-03-13,4.0,2011.0,2011-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1685040,2018-03-16,STEIGERWALT,reached the oldest 10-K: start not found,,2018-03-16,1.0,,2018-03-16,at least: earliest 10-K signed (flagged)
+K1687229,2023-02-22,TANNER,found,2018-03-29,2019-02-28,6.0,,2018-09-13,midpoint of 10-K signatures
+K1690820,2026-02-18,GARCIA,reached the oldest 10-K: start not found,,2018-03-06,9.0,2012.0,2012-07-01,proxy 'CEO since' year (flagged; mid-year)
+K16918,2012-04-30,SANDS,found,2007-04-30,2008-04-29,6.0,,2007-10-29,midpoint of 10-K signatures
+K1692819,2025-02-28,BURKE,found,2022-02-25,2023-03-01,4.0,,2022-08-28,midpoint of 10-K signatures
+K1699150,2021-02-26,REYNAL,reached the oldest 10-K: start not found,,2018-02-16,4.0,2016.0,2016-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1701605,2018-02-23,SIMONELLI,reached the oldest 10-K: start not found,,2018-02-23,1.0,,2018-02-23,at least: earliest 10-K signed (flagged)
+K1705696,2023-02-23,PITONIAK,reached the oldest 10-K: start not found,,2018-03-28,6.0,,2018-03-28,at least: earliest 10-K signed (flagged)
+K1707925,2019-03-18,CHAIRMA,found,2018-03-23,2019-03-18,2.0,,2018-09-19,midpoint of 10-K signatures
+K1711269,2019-02-22,BASSHAM,reached the oldest 10-K: start not found,,2019-02-22,1.0,,2019-02-22,at least: earliest 10-K signed (flagged)
+K1725057,2022-02-28,OSSIP,reached the oldest 10-K: start not found,,2019-02-28,4.0,,2019-02-28,at least: earliest 10-K signed (flagged)
+K1748790,2019-09-03,DIREC,reached the oldest 10-K: start not found,,2019-09-03,1.0,,2019-09-03,at least: earliest 10-K signed (flagged)
+K1751008,2026-02-19,FOROUGHI,reached the oldest 10-K: start not found,,2022-03-11,5.0,2011.0,2011-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1751788,2020-02-07,BANGA,reached the oldest 10-K: start not found,,2020-02-07,1.0,,2020-02-07,at least: earliest 10-K signed (flagged)
+K1754301,2019-08-09,MURDOCH,reached the oldest 10-K: start not found,,2019-08-09,1.0,,2019-08-09,at least: earliest 10-K signed (flagged)
+K1755672,2020-02-14,COLLINS,reached the oldest 10-K: start not found,,2020-02-14,1.0,,2020-02-14,at least: earliest 10-K signed (flagged)
+K1757898,2020-05-29,ROSEBROUGH,reached the oldest 10-K: start not found,,2019-05-30,2.0,2007.0,2007-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1781335,2021-02-05,MARKS,reached the oldest 10-K: start not found,,2021-02-05,1.0,,2021-02-05,at least: earliest 10-K signed (flagged)
+K1783180,2021-02-09,GITLIN,reached the oldest 10-K: start not found,,2021-02-09,1.0,,2021-02-09,at least: earliest 10-K signed (flagged)
+K1783879,2026-02-18,TENEV,reached the oldest 10-K: start not found,,2022-02-24,5.0,2020.0,2020-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1786842,2021-02-25,MORELLI,reached the oldest 10-K: start not found,,2021-02-25,1.0,,2021-02-25,at least: earliest 10-K signed (flagged)
+K1792044,2021-03-01,GOETTLER,reached the oldest 10-K: start not found,,2020-05-07,2.0,,2020-05-07,at least: earliest 10-K signed (flagged)
+K1792789,2026-02-18,XU,reached the oldest 10-K: start not found,,2021-03-05,6.0,2013.0,2013-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1800,2012-02-21,WHITE,found,1998-03-09,1999-03-09,15.0,,1998-09-07,midpoint of 10-K signatures
+K1811074,2025-02-19,GLOVER,reached the oldest 10-K: start not found,,2021-02-25,5.0,2021.0,2021-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1821825,2022-03-21,ALI,reached the oldest 10-K: start not found,,2022-03-21,1.0,,2022-03-21,at least: earliest 10-K signed (flagged)
+K18230,2012-02-21,OBERHELMAN,found,2010-02-19,2011-02-22,3.0,,2010-08-22,midpoint of 10-K signatures
+K1858681,2025-02-24,ROWAN,reached the oldest 10-K: start not found,,2023-03-01,3.0,2009.0,2009-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1868275,2022-02-25,DOMINGUEZ,reached the oldest 10-K: start not found,,2022-02-25,1.0,,2022-02-25,at least: earliest 10-K signed (flagged)
+K18926,2012-02-28,POST,two unreadable 10-Ks in a row,,2003-03-27,12.0,1992.0,1992-07-01,proxy 'CEO since' year (flagged; mid-year)
+K1932393,2023-02-15,ARDUINI,reached the oldest 10-K: start not found,,2023-02-15,1.0,,2023-02-15,at least: earliest 10-K signed (flagged)
+K1944048,2024-03-01,MONGON,reached the oldest 10-K: start not found,,2024-03-01,1.0,,2024-03-01,at least: earliest 10-K signed (flagged)
+K19617,2012-02-29,DIMON,found,2005-03-02,2006-03-09,8.0,,2005-09-04,midpoint of 10-K signatures
+K1964738,2025-02-28,HANSON,reached the oldest 10-K: start not found,,2025-02-28,1.0,,2025-02-28,at least: earliest 10-K signed (flagged)
+K1967680,2024-02-28,HONEYCUTT,reached the oldest 10-K: start not found,,2024-02-28,1.0,,2024-02-28,at least: earliest 10-K signed (flagged)
+K1973266,2026-02-25,EMANUEL,reached the oldest 10-K: start not found,,2024-02-27,3.0,,2024-02-27,at least: earliest 10-K signed (flagged)
+K1996810,2025-02-06,STRAZIK,reached the oldest 10-K: start not found,,2025-02-06,1.0,,2025-02-06,at least: earliest 10-K signed (flagged)
+K1996862,2024-02-22,HECKMAN,reached the oldest 10-K: start not found,,2024-02-22,1.0,,2024-02-22,at least: earliest 10-K signed (flagged)
+K200406,2012-02-23,WELDON,found,2002-03-20,2003-03-18,11.0,,2002-09-17,midpoint of 10-K signatures
+K2005951,2025-03-07,SMURFIT,reached the oldest 10-K: start not found,,2025-03-07,1.0,,2025-03-07,at least: earliest 10-K signed (flagged)
+K2011286,2024-12-17,HELLER,reached the oldest 10-K: start not found,,2024-12-17,1.0,,2024-12-17,at least: earliest 10-K signed (flagged)
+K202058,2012-08-27,BROWN,found,2011-08-29,2012-08-27,2.0,,2012-02-27,midpoint of 10-K signatures
+K2023554,2026-08-17,GOECKELER,reached the oldest 10-K: start not found,,2025-08-21,2.0,2025.0,2025-07-01,proxy 'CEO since' year (flagged; mid-year)
+K20286,2012-02-29,JOHNSTON,found,2011-02-25,2012-02-29,2.0,,2011-08-28,midpoint of 10-K signatures
+K203077,2012-02-29,STARKS,found,2004-03-15,2005-03-11,9.0,,2004-09-11,midpoint of 10-K signatures
+K203527,2012-11-21,WILSON,found,2011-11-23,2012-11-21,2.0,,2012-05-23,midpoint of 10-K signatures
+K2041610,2026-02-25,ELLISON,reached the oldest 10-K: start not found,,2026-02-25,1.0,,2026-02-25,at least: earliest 10-K signed (flagged)
+K20520,2012-02-23,WILDEROTTER,found,2004-03-15,2005-03-14,9.0,,2004-09-13,midpoint of 10-K signatures
+K2058873,2026-02-26,KEMP,reached the oldest 10-K: start not found,,2026-02-26,1.0,,2026-02-26,at least: earliest 10-K signed (flagged)
+K2082247,2026-08-05,SMITH,reached the oldest 10-K: start not found,,2026-08-05,1.0,,2026-08-05,at least: earliest 10-K signed (flagged)
+K21076,2012-08-24,KNAUSS,found,2006-08-25,2007-08-24,7.0,,2007-02-23,midpoint of 10-K signatures
+K21344,2012-02-23,KENT,found,2008-02-28,2009-02-26,5.0,,2008-08-28,midpoint of 10-K signatures
+K21665,2012-02-23,COOK,found,2007-02-23,2008-02-28,6.0,,2007-08-27,midpoint of 10-K signatures
+K217346,2012-02-23,DONNELLY,found,2009-02-26,2010-02-25,4.0,,2009-08-27,midpoint of 10-K signatures
+K23082,2012-05-29,LAWRIE,found,2011-06-15,2012-05-29,2.0,,2011-12-06,midpoint of 10-K signatures
+K23217,2012-07-20,RODKIN,found,2005-08-12,2006-07-28,8.0,,2006-02-03,midpoint of 10-K signatures
+K24545,2012-02-27,SWINBURN,found,2008-02-22,2009-02-25,5.0,,2008-08-24,midpoint of 10-K signatures
+K24741,2012-02-13,WEEKS,found,2005-02-22,2006-02-24,8.0,,2005-08-24,midpoint of 10-K signatures
+K2488,2012-02-24,READ,found,2011-02-18,2012-02-24,2.0,,2011-08-22,midpoint of 10-K signatures
+K26172,2012-02-21,LINEBARGER,found,2011-02-24,2012-02-21,2.0,,2011-08-24,midpoint of 10-K signatures
+K27419,2012-03-15,STEINHAFEL,found,2008-03-13,2009-03-13,5.0,,2008-09-11,midpoint of 10-K signatures
+K277135,2012-02-28,RYAN,found,2008-02-27,2009-02-27,5.0,,2008-08-28,midpoint of 10-K signatures
+K277948,2012-02-21,WARD,found,2002-03-04,2003-02-26,11.0,,2002-08-30,midpoint of 10-K signatures
+K27904,2014-02-24,ANDERSON,found,2007-03-02,2008-02-15,8.0,,2007-08-24,midpoint of 10-K signatures
+K28412,2012-02-21,BABB,found,2001-04-02,2002-04-01,12.0,,2001-10-01,midpoint of 10-K signatures
+K29534,2013-03-25,DREILING,found,2007-03-29,2008-03-28,7.0,,2007-09-27,midpoint of 10-K signatures
+K29669,2012-02-22,HAMILTON,found,2011-02-22,2012-02-22,2.0,,2011-08-23,midpoint of 10-K signatures
+K2969,2012-11-20,MCGLADE,found,2006-12-13,2007-11-28,7.0,,2007-06-06,midpoint of 10-K signatures
+K29905,2012-02-10,LIVINGSTON,found,2008-02-28,2009-02-20,5.0,,2008-08-25,midpoint of 10-K signatures
+K29915,2012-02-15,LIVERIS,found,2004-02-20,2005-02-18,9.0,,2004-08-20,midpoint of 10-K signatures
+K29989,2012-02-17,WREN,found,1996-03-27,1997-03-26,17.0,,1996-09-25,midpoint of 10-K signatures
+K30554,2012-02-09,KULLMAN,found,2008-02-19,2009-02-12,5.0,,2008-08-16,midpoint of 10-K signatures
+K30625,2012-02-22,BLINN,found,2009-02-25,2010-02-24,4.0,,2009-08-26,midpoint of 10-K signatures
+K310158,2012-02-28,,first row's signer unreadable,,,1.0,,,unknown (flagged)
+K310764,2012-02-13,HARTMAN,found,2009-02-20,2010-02-26,4.0,,2009-08-24,midpoint of 10-K signatures
+K313616,2012-02-24,CULP,found,2001-03-29,2002-03-28,12.0,,2001-09-27,midpoint of 10-K signatures
+K313927,2016-02-19,FARRELL,found,2015-02-20,2016-02-19,2.0,,2015-08-21,midpoint of 10-K signatures
+K31462,2012-02-28,BAKER,found,2004-03-05,2005-03-03,9.0,,2004-09-02,midpoint of 10-K signatures
+K314808,2013-02-22,RABUN,found,2006-02-23,2007-02-22,8.0,,2006-08-24,midpoint of 10-K signatures
+K315189,2012-12-17,ALLEN,found,2008-12-18,2009-12-17,5.0,,2009-06-18,midpoint of 10-K signatures
+K315213,2012-02-17,MESSMER,reached the oldest 10-K: start not found,,1994-03-22,19.0,1987.0,1987-07-01,proxy 'CEO since' year (flagged; mid-year)
+K315293,2012-02-24,CASE,found,2005-03-16,2006-03-09,8.0,,2005-09-11,midpoint of 10-K signatures
+K315852,2012-02-22,VENTURA,found,2011-03-01,2012-02-22,2.0,,2011-08-27,midpoint of 10-K signatures
+K316206,2012-02-21,PAASSCHEN,found,2007-02-27,2008-02-25,6.0,,2007-08-27,midpoint of 10-K signatures
+K316709,2012-02-24,BETTINGER,found,2008-02-27,2009-02-25,5.0,,2008-08-27,midpoint of 10-K signatures
+K31791,2012-02-28,FRIEL,found,2007-03-01,2008-02-28,6.0,,2007-08-30,midpoint of 10-K signatures
+K318154,2012-02-29,SHARER,found,2000-03-07,2002-02-26,13.0,,2001-03-02,midpoint of 10-K signatures
+K319201,2012-08-06,WALLACE,found,2005-09-02,2007-01-29,8.0,,2006-05-17,midpoint of 10-K signatures
+K320187,2012-07-24,PARKER,found,2005-07-29,2006-07-28,8.0,,2006-01-27,midpoint of 10-K signatures
+K320193,2012-10-31,COOK,found,2010-10-27,2011-10-26,3.0,,2011-04-27,midpoint of 10-K signatures
+K320335,2012-02-28,ANDREW,found,2005-03-15,2006-03-06,8.0,,2005-09-09,midpoint of 10-K signatures
+K32604,2012-11-20,FARR,two unreadable 10-Ks in a row,,2002-12-23,13.0,,2002-12-23,at least: earliest 10-K signed (flagged)
+K33185,2012-02-23,SMITH,found,2005-03-16,2006-03-02,8.0,,2005-09-07,midpoint of 10-K signatures
+K33213,2012-02-16,PORGES,found,2010-02-18,2011-02-24,3.0,,2010-08-22,midpoint of 10-K signatures
+K34088,2012-02-24,TILLERSON,found,2005-02-28,2006-02-28,8.0,,2005-08-29,midpoint of 10-K signatures
+K34408,2012-10-19,LEVINE,found,1997-11-20,1998-11-25,16.0,,1998-05-24,midpoint of 10-K signatures
+K34903,2016-02-09,WOOD,found,2002-03-22,2003-03-26,15.0,,2002-09-22,midpoint of 10-K signatures
+K350563,2012-02-24,RAMIL,found,2010-02-26,2011-02-28,3.0,,2010-08-28,midpoint of 10-K signatures
+K350698,2012-02-13,JACKSON,found,2002-03-28,2003-02-28,11.0,,2002-09-12,midpoint of 10-K signatures
+K352541,2017-02-24,KAMPLING,found,2012-02-27,2013-02-26,6.0,,2012-08-27,midpoint of 10-K signatures
+K352915,2015-02-26,MILLER,reached the oldest 10-K: start not found,,1994-03-30,22.0,1978.0,1978-07-01,proxy 'CEO since' year (flagged; mid-year)
+K353944,2012-11-28,HART,found,2008-11-26,2010-12-01,5.0,,2009-11-28,midpoint of 10-K signatures
+K354190,2017-02-13,GALLAGHER,reached the oldest 10-K: start not found,,1995-03-14,23.0,1995.0,1995-07-01,proxy 'CEO since' year (flagged; mid-year)
+K354908,2012-02-29,LEWIS,found,2000-04-14,2001-04-02,13.0,,2000-10-07,midpoint of 10-K signatures
+K354950,2012-03-22,BLAKE,found,2006-03-29,2007-03-29,7.0,,2006-09-27,midpoint of 10-K signatures
+K35527,2012-02-29,KABAT,two unreadable 10-Ks in a row,,2011-02-28,4.0,2001.0,2001-07-01,proxy 'CEO since' year (flagged; mid-year)
+K356028,2012-05-11,MCCRACKEN,found,2009-05-15,2010-05-14,4.0,,2009-11-13,midpoint of 10-K signatures
+K36104,2012-02-23,DAVIS,found,2006-03-07,2007-02-26,7.0,,2006-09-01,midpoint of 10-K signatures
+K36270,2012-02-23,WILMERS,found,2006-02-28,2007-02-23,7.0,,2006-08-27,midpoint of 10-K signatures
+K36966,2012-02-28,,first row's signer unreadable,,,1.0,,,unknown (flagged)
+K37785,2012-02-21,BRONDEAU,found,2009-02-23,2010-02-22,4.0,,2009-08-24,midpoint of 10-K signatures
+K37996,2012-02-21,MULALLY,found,2006-03-01,2007-02-28,7.0,,2006-08-30,midpoint of 10-K signatures
+K38074,2012-05-25,SOLOMON,reached the oldest 10-K: start not found,,1994-06-28,19.0,,1994-06-28,at least: earliest 10-K signed (flagged)
+K38777,2012-11-15,JOHNSON,found,2004-12-14,2005-12-14,9.0,,2005-06-14,midpoint of 10-K signatures
+K39899,2012-02-22,MARTORE,found,2011-02-23,2012-02-22,2.0,,2011-08-24,midpoint of 10-K signatures
+K39911,2012-03-26,MURPHY,found,2007-04-02,2008-03-28,6.0,,2007-09-29,midpoint of 10-K signatures
+K40533,2012-02-17,,first row's signer unreadable,,,1.0,,,unknown (flagged)
+K40545,2012-02-24,MILLER,found,2008-02-20,2009-02-18,5.0,,2008-08-20,midpoint of 10-K signatures
+K40704,2012-07-03,POWELL,found,2007-07-26,2008-07-11,6.0,,2008-01-17,midpoint of 10-K signatures
+K40987,2012-02-27,NIX,found,2000-03-10,2001-03-12,13.0,,2000-09-09,midpoint of 10-K signatures
+K4127,2015-11-24,ALDRICH,found,1999-06-25,2000-06-30,18.0,,1999-12-27,midpoint of 10-K signatures
+K42542,2012-02-23,LARSEN,found,2003-02-21,2004-02-24,10.0,,2003-08-24,midpoint of 10-K signatures
+K42582,2012-02-14,KRAMER,found,2010-02-18,2011-02-10,3.0,,2010-08-15,midpoint of 10-K signatures
+K4281,2012-02-16,KLEINFELD,found,2008-02-15,2009-02-17,5.0,,2008-08-17,midpoint of 10-K signatures
+K4447,2012-02-27,HESS,found,1995-03-30,1996-03-27,18.0,,1995-09-27,midpoint of 10-K signatures
+K45012,2012-02-16,LESAR,found,2000-03-14,2002-03-12,13.0,,2001-03-13,midpoint of 10-K signatures
+K46080,2012-02-22,GOLDNER,found,2008-02-27,2009-02-25,5.0,,2008-08-27,midpoint of 10-K signatures
+K46640,2012-06-15,JOHNSON,found,1997-07-28,1998-07-24,16.0,,1998-01-24,midpoint of 10-K signatures
+K46765,2012-11-21,HELMERICH,two unreadable 10-Ks in a row,,1997-12-23,18.0,1989.0,1989-07-01,proxy 'CEO since' year (flagged; mid-year)
+K47111,2012-02-17,BILBREY,found,2011-02-18,2012-02-17,2.0,,2011-08-19,midpoint of 10-K signatures
+K47217,2012-12-27,WHITMAN,found,2010-12-15,2011-12-14,3.0,,2011-06-15,midpoint of 10-K signatures
+K48039,2019-02-20,DAMIRIS,found,2015-02-25,2016-02-24,5.0,,2015-08-26,midpoint of 10-K signatures
+K48465,2012-12-19,ETTINGER,found,2005-01-13,2006-01-13,9.0,,2005-07-14,midpoint of 10-K signatures
+K48898,2024-02-08,BAKKER,found,2020-02-14,2021-02-11,5.0,,2020-08-13,midpoint of 10-K signatures
+K4904,2012-02-28,AKINS,found,2011-02-25,2012-02-28,2.0,,2011-08-28,midpoint of 10-K signatures
+K49071,2012-02-24,CALLISTER,found,1999-03-31,2000-03-30,14.0,,1999-09-29,midpoint of 10-K signatures
+K49196,2012-02-17,DONA,found,2011-02-18,2012-02-17,2.0,,2011-08-19,midpoint of 10-K signatures
+K4962,2012-02-24,CHENAULT,two unreadable 10-Ks in a row,,2001-03-30,14.0,,2001-03-30,at least: earliest 10-K signed (flagged)
+K4977,2012-02-27,AMOS,reached the oldest 10-K: start not found,,1994-03-30,19.0,1990.0,1990-07-01,proxy 'CEO since' year (flagged; mid-year)
+K49826,2012-02-17,SPEER,found,2005-03-04,2006-02-24,8.0,,2005-08-29,midpoint of 10-K signatures
+K50104,2012-02-24,GOFF,found,2010-03-01,2011-03-01,3.0,,2010-08-30,midpoint of 10-K signatures
+K50863,2012-02-23,OTELLINI,found,2005-02-22,2006-02-27,8.0,,2005-08-26,midpoint of 10-K signatures
+K51143,2012-02-28,ROMETTY,found,2011-02-22,2012-02-28,2.0,,2011-08-26,midpoint of 10-K signatures
+K51253,2012-02-28,TOUGH,found,2010-02-25,2011-02-24,3.0,,2010-08-26,midpoint of 10-K signatures
+K51434,2012-02-27,FARACI,found,2003-02-28,2005-03-10,10.0,,2004-03-04,midpoint of 10-K signatures
+K51644,2012-02-24,ROTH,found,2004-03-15,2005-09-30,9.0,,2004-12-22,midpoint of 10-K signatures
+K5272,2012-02-23,BENMOSCHE,found,2009-03-02,2010-02-26,4.0,,2009-08-29,midpoint of 10-K signatures
+K52988,2012-11-20,MARTIN,found,2005-12-13,2006-12-08,8.0,,2006-06-11,midpoint of 10-K signatures
+K54480,2014-01-31,STARLING,found,2010-02-12,2011-02-09,5.0,,2010-08-12,midpoint of 10-K signatures
+K55067,2012-02-29,BRYANT,found,2010-02-26,2011-02-25,3.0,,2010-08-27,midpoint of 10-K signatures
+K5513,2012-02-24,WATJEN,found,2002-03-28,2003-03-31,11.0,,2002-09-28,midpoint of 10-K signatures
+K55785,2012-02-29,FALK,found,2002-03-18,2003-03-14,11.0,,2002-09-14,midpoint of 10-K signatures
+K56873,2012-03-27,DILLON,found,2003-05-02,2004-04-14,10.0,,2003-10-23,midpoint of 10-K signatures
+K58492,2012-02-24,HAFFNER,found,2006-03-01,2007-02-27,7.0,,2006-08-29,midpoint of 10-K signatures
+K59478,2012-02-24,LECHLEITER,found,2008-02-29,2009-02-27,5.0,,2008-08-29,midpoint of 10-K signatures
+K59558,2012-02-23,GLASS,found,2007-03-01,2008-02-29,6.0,,2007-08-30,midpoint of 10-K signatures
+K60086,2012-02-22,TISCH,found,1998-03-31,1999-03-31,15.0,,1998-09-29,midpoint of 10-K signatures
+K60667,2012-04-02,NIBLOCK,found,2004-04-08,2005-04-13,9.0,,2004-10-10,midpoint of 10-K signatures
+K6201,2016-02-24,PARKER,found,2013-02-20,2014-02-28,4.0,,2013-08-25,midpoint of 10-K signatures
+K62709,2012-02-28,DUPERREAULT,found,2007-03-01,2008-02-29,6.0,,2007-08-30,midpoint of 10-K signatures
+K6281,2012-11-27,FISHMAN,found,1996-01-26,1997-01-29,18.0,,1996-07-28,midpoint of 10-K signatures
+K62996,2012-02-21,WADHAMS,found,2007-02-27,2008-02-22,6.0,,2007-08-26,midpoint of 10-K signatures
+K63276,2012-02-23,STOCKTON,found,2011-02-24,2012-02-23,2.0,,2011-08-25,midpoint of 10-K signatures
+K63754,2012-01-27,,first row's signer unreadable,,,1.0,,,unknown (flagged)
+K63908,2012-02-24,SKINNER,found,2004-03-05,2005-03-04,9.0,,2004-09-03,midpoint of 10-K signatures
+K64040,2012-02-07,MCGRAW,found,1998-03-26,1999-03-26,15.0,,1998-09-24,midpoint of 10-K signatures
+K64670,2012-06-26,ISHRAK,found,2010-06-29,2011-06-28,3.0,,2010-12-28,midpoint of 10-K signatures
+K64803,2012-02-17,MERLO,found,2011-02-18,2012-02-17,2.0,,2011-08-19,midpoint of 10-K signatures
+K65984,2012-02-28,BUNTING,found,2007-03-01,2008-02-29,6.0,,2007-08-30,midpoint of 10-K signatures
+K66740,2012-02-16,BUCKLEY,two unreadable 10-Ks in a row,,2006-02-21,9.0,2000.0,2000-07-01,proxy 'CEO since' year (flagged; mid-year)
+K67472,2012-08-09,KREHBIEL,two unreadable 10-Ks in a row,,2005-09-12,10.0,2005.0,2005-07-01,proxy 'CEO since' year (flagged; mid-year)
+K6769,2012-02-29,FARRIS,found,2002-03-22,2003-03-25,11.0,,2002-09-22,midpoint of 10-K signatures
+K68505,2012-02-15,BROWN,found,2007-02-28,2008-02-28,6.0,,2007-08-29,midpoint of 10-K signatures
+K69499,2012-02-21,BRESCH,found,2011-02-24,2012-02-21,2.0,,2011-08-24,midpoint of 10-K signatures
+K6951,2012-12-05,SPLINTER,found,2003-01-23,2004-01-13,11.0,,2003-07-19,midpoint of 10-K signatures
+K701221,2012-02-23,CORDANI,found,2009-02-26,2010-02-25,4.0,,2009-08-27,midpoint of 10-K signatures
+K701985,2012-03-23,WEXNER,reached the oldest 10-K: start not found,,1994-04-25,19.0,,1994-04-25,at least: earliest 10-K signed (flagged)
+K702165,2012-02-15,MOORMAN,found,2005-03-02,2006-02-23,8.0,,2005-08-28,midpoint of 10-K signatures
+K70318,2012-02-28,FETTER,found,2003-05-15,2004-03-15,10.0,,2003-10-14,midpoint of 10-K signatures
+K703360,2012-02-29,TALWALKAR,found,2005-03-16,2006-03-16,8.0,,2005-09-14,midpoint of 10-K signatures
+K704051,2012-05-25,FETTING,found,2007-05-30,2008-05-29,6.0,,2007-11-28,midpoint of 10-K signatures
+K707549,2012-08-22,ANSTICE,found,2011-08-19,2012-08-22,2.0,,2012-02-19,midpoint of 10-K signatures
+K7084,2012-08-27,DUFOUR,found,2011-08-25,2012-08-27,2.0,,2012-02-25,midpoint of 10-K signatures
+K70858,2012-02-23,MOYNIHAN,found,2009-02-27,2010-02-26,4.0,,2009-08-28,midpoint of 10-K signatures
+K711404,2016-12-22,WEISS,found,2006-12-26,2007-12-26,11.0,,2007-06-26,midpoint of 10-K signatures
+K712515,2012-05-25,RICCITIELLO,found,2006-06-12,2007-05-30,7.0,,2006-12-05,midpoint of 10-K signatures
+K713676,2012-02-29,ROHR,found,2000-03-27,2001-03-12,13.0,,2000-09-18,midpoint of 10-K signatures
+K715957,2012-02-28,FARRELL,found,2005-02-28,2006-03-02,8.0,,2005-08-30,midpoint of 10-K signatures
+K717423,2012-02-28,WOOD,found,2008-02-29,2010-02-26,5.0,,2009-02-27,midpoint of 10-K signatures
+K718877,2016-02-29,KOTICK,found,2008-05-30,2009-02-27,9.0,,2008-10-13,midpoint of 10-K signatures
+K719739,2019-02-28,BECKER,found,2011-02-25,2012-02-28,9.0,,2011-08-28,midpoint of 10-K signatures
+K719955,2025-03-27,ALBER,found,2010-04-01,2011-03-31,16.0,,2010-09-30,midpoint of 10-K signatures
+K720005,2017-11-22,REILLY,two unreadable 10-Ks in a row,,2010-11-24,10.0,2010.0,2010-07-01,proxy 'CEO since' year (flagged; mid-year)
+K721371,2012-08-22,BARRETT,found,2009-08-27,2010-08-26,4.0,,2010-02-25,midpoint of 10-K signatures
+K721683,2012-02-24,TOMLINSON,found,2003-03-19,2004-03-09,10.0,,2003-09-13,midpoint of 10-K signatures
+K72207,2012-02-09,DAVIDSON,found,2000-03-17,2001-03-29,13.0,,2000-09-21,midpoint of 10-K signatures
+K723125,2012-10-29,DURCAN,found,2011-10-25,2012-10-29,2.0,,2012-04-27,midpoint of 10-K signatures
+K723254,2012-07-30,FARMER,found,2002-08-26,2003-08-29,11.0,,2003-02-26,midpoint of 10-K signatures
+K72331,2022-12-19,NAGARAJAN,found,2018-12-14,2019-12-13,5.0,,2019-06-14,midpoint of 10-K signatures
+K72333,2012-03-16,,first row's signer unreadable,,,1.0,,,unknown (flagged)
+K723531,2012-07-20,MUCCI,found,2010-07-16,2011-07-15,3.0,,2011-01-14,midpoint of 10-K signatures
+K726728,2016-02-11,CASE,found,2013-02-14,2014-02-14,4.0,,2013-08-15,midpoint of 10-K signatures
+K726958,2026-06-22,REBELEZ,found,2018-06-29,2019-06-28,9.0,,2018-12-28,midpoint of 10-K signatures
+K72741,2012-02-24,SHIVERY,found,2003-03-21,2004-03-12,10.0,,2003-09-15,midpoint of 10-K signatures
+K728535,2016-02-23,ROBERTS,found,2010-02-26,2011-02-25,7.0,,2010-08-27,midpoint of 10-K signatures
+K72903,2012-02-24,FOWKE,found,2011-02-28,2012-02-24,2.0,,2011-08-27,midpoint of 10-K signatures
+K72971,2012-02-28,STUMPF,found,2007-03-01,2008-02-29,6.0,,2007-08-30,midpoint of 10-K signatures
+K730464,2012-08-28,HAMBURGER,found,2006-09-13,2007-08-24,7.0,,2007-03-04,midpoint of 10-K signatures
+K73124,2012-02-24,WADDELL,found,2007-02-28,2008-02-28,6.0,,2007-08-29,midpoint of 10-K signatures
+K731766,2012-02-09,HEMSLEY,found,2006-02-24,2007-03-06,7.0,,2006-08-30,midpoint of 10-K signatures
+K731802,2019-11-12,AKERS,found,2018-11-13,2019-11-12,2.0,,2019-05-14,midpoint of 10-K signatures
+K732712,2012-02-24,MCADAM,found,2011-02-28,2012-02-24,2.0,,2011-08-27,midpoint of 10-K signatures
+K732717,2012-02-24,OF,two unreadable 10-Ks in a row,,2008-02-27,7.0,2010.0,2010-07-01,proxy 'CEO since' year (flagged; mid-year)
+K73309,2012-02-28,DIMICCO,found,2000-03-23,2002-03-22,13.0,,2001-03-22,midpoint of 10-K signatures
+K7332,2012-02-28,MUELLER,found,2009-02-26,2010-02-25,4.0,,2009-08-27,midpoint of 10-K signatures
+K740260,2012-02-22,CAFARO,found,1998-03-12,1999-03-31,15.0,,1998-09-20,midpoint of 10-K signatures
+K74208,2017-02-21,TOOMEY,two unreadable 10-Ks in a row,,2002-03-29,18.0,,2002-03-29,at least: earliest 10-K signed (flagged)
+K743316,2019-08-21,DOLUCA,found,2015-08-18,2016-08-12,5.0,,2016-02-14,midpoint of 10-K signatures
+K743988,2012-05-25,GAVRIELOV,found,2007-05-30,2008-05-28,6.0,,2007-11-28,midpoint of 10-K signatures
+K745732,2012-03-27,BALMUTH,found,1996-04-29,1997-04-30,17.0,,1996-10-29,midpoint of 10-K signatures
+K746515,2012-02-28,ROSE,reached the oldest 10-K: start not found,,1996-04-01,17.0,,1996-04-01,at least: earliest 10-K signed (flagged)
+K749251,2018-02-22,HALL,found,2004-03-12,2005-03-16,15.0,,2004-09-12,midpoint of 10-K signatures
+K750556,2012-02-24,ROGERS,found,2011-02-25,2012-02-24,2.0,,2011-08-26,midpoint of 10-K signatures
+K753308,2012-02-28,HAY,found,2001-03-08,2002-03-29,12.0,,2001-09-17,midpoint of 10-K signatures
+K75362,2012-02-29,IGOTT,reached the oldest 10-K: start not found,,1994-03-24,19.0,1997.0,1997-07-01,proxy 'CEO since' year (flagged; mid-year)
+K754737,2012-02-29,MARSH,found,2011-03-01,2012-02-29,2.0,,2011-08-30,midpoint of 10-K signatures
+K75677,2018-02-28,KOWLZAN,found,2010-02-17,2011-02-22,9.0,,2010-08-21,midpoint of 10-K signatures
+K75829,2012-10-01,KINGSLEY,found,2011-09-29,2012-10-01,2.0,,2012-03-31,midpoint of 10-K signatures
+K759944,2016-02-26,SAUN,reached the oldest 10-K: start not found,,2015-03-03,2.0,2005.0,2005-07-01,proxy 'CEO since' year (flagged; mid-year)
+K76334,2012-08-24,,first row's signer unreadable,,,1.0,,,unknown (flagged)
+K764065,2012-02-16,CARRABBA,found,2006-02-21,2007-05-25,7.0,,2006-10-08,midpoint of 10-K signatures
+K764180,2012-02-16,SZYMANCZYK,found,2008-02-28,2009-02-27,5.0,,2008-08-28,midpoint of 10-K signatures
+K764478,2012-05-01,MIKAN,found,2011-04-25,2012-05-01,2.0,,2011-10-28,midpoint of 10-K signatures
+K764622,2012-02-24,BRANDT,found,2009-02-20,2010-02-19,4.0,,2009-08-21,midpoint of 10-K signatures
+K765880,2012-02-14,FLAHERTY,found,2003-02-20,2004-03-15,10.0,,2003-09-02,midpoint of 10-K signatures
+K766421,2017-02-28,TILDEN,found,2012-02-21,2013-02-14,6.0,,2012-08-18,midpoint of 10-K signatures
+K766704,2012-02-17,CHAPMAN,found,1995-03-08,1997-02-10,18.0,,1996-02-23,midpoint of 10-K signatures
+K768251,2012-02-17,DAANE,found,2000-03-24,2001-03-08,13.0,,2000-09-14,midpoint of 10-K signatures
+K768835,2012-03-26,FISHMAN,found,2005-04-18,2006-04-13,8.0,,2005-10-15,midpoint of 10-K signatures
+K769397,2012-03-15,BASS,found,2006-03-30,2007-06-04,7.0,,2006-10-31,midpoint of 10-K signatures
+K77360,2013-02-26,HOGAN,found,2000-03-10,2002-03-19,14.0,,2001-03-14,midpoint of 10-K signatures
+K773840,2012-02-17,DEILY,found,2010-02-12,2011-02-11,3.0,,2010-08-13,midpoint of 10-K signatures
+K773910,2012-02-21,HACKETT,found,2003-03-14,2004-03-04,10.0,,2003-09-08,midpoint of 10-K signatures
+K77476,2012-02-27,NOOYI,found,2006-02-27,2007-02-20,7.0,,2006-08-25,midpoint of 10-K signatures
+K779152,2019-08-26,FOSS,found,2015-09-11,2016-08-29,5.0,,2016-03-05,midpoint of 10-K signatures
+K78003,2012-02-28,READ,found,2010-02-26,2011-02-28,3.0,,2010-08-28,midpoint of 10-K signatures
+K78239,2013-04-03,CHIRICO,found,2005-04-14,2006-04-14,9.0,,2005-10-13,midpoint of 10-K signatures
+K783280,2018-02-16,CONNOR,found,2015-02-20,2016-02-19,4.0,,2015-08-21,midpoint of 10-K signatures
+K783325,2012-02-28,KLAPPA,found,2004-03-02,2005-03-04,9.0,,2004-09-01,midpoint of 10-K signatures
+K78814,2012-02-23,MARTIN,found,2007-03-01,2008-02-29,6.0,,2007-08-30,midpoint of 10-K signatures
+K788784,2012-02-27,IZZO,found,2007-02-28,2008-02-28,6.0,,2007-08-29,midpoint of 10-K signatures
+K789019,2012-07-26,BALLMER,found,1999-09-28,2001-09-18,14.0,,2000-09-22,midpoint of 10-K signatures
+K789073,2012-02-29,SHATTOCK,found,2011-02-23,2012-02-29,2.0,,2011-08-27,midpoint of 10-K signatures
+K789570,2018-03-01,MURREN,found,2008-02-29,2009-03-17,11.0,,2008-09-07,midpoint of 10-K signatures
+K790070,2012-02-24,TUCCI,found,2002-03-22,2003-03-18,11.0,,2002-09-18,midpoint of 10-K signatures
+K791519,2012-02-29,SARGENT,found,2001-03-20,2002-04-04,12.0,,2001-09-26,midpoint of 10-K signatures
+K791907,2012-08-29,MAIER,two unreadable 10-Ks in a row,,2009-08-14,6.0,2005.0,2005-07-01,proxy 'CEO since' year (flagged; mid-year)
+K79282,2022-02-23,BROWN,found,2012-02-29,2013-03-01,11.0,,2012-08-30,midpoint of 10-K signatures
+K793952,2012-02-23,WANDELL,found,2009-02-17,2010-02-23,4.0,,2009-08-21,midpoint of 10-K signatures
+K794323,2015-02-27,STOREY,found,2013-02-26,2014-02-27,3.0,,2013-08-28,midpoint of 10-K signatures
+K794367,2012-03-28,OF,reached the oldest 10-K: start not found,,1995-04-20,18.0,2007.0,2007-07-01,proxy 'CEO since' year (flagged; mid-year)
+K796343,2012-01-26,NARAYEN,found,2011-01-27,2012-01-26,2.0,,2011-07-28,midpoint of 10-K signatures
+K797468,2012-02-23,CHAZEN,found,2011-02-24,2012-02-23,2.0,,2011-08-25,midpoint of 10-K signatures
+K798354,2012-02-24,YABUKI,found,2005-02-25,2006-03-15,8.0,,2005-09-04,midpoint of 10-K signatures
+K79879,2012-02-16,BUNCH,found,2005-02-17,2006-02-16,8.0,,2005-08-18,midpoint of 10-K signatures
+K79958,2012-05-31,DONEGAN,found,2002-06-11,2003-06-27,11.0,,2002-12-18,midpoint of 10-K signatures
+K800459,2012-08-10,PALIWAL,found,2006-09-06,2007-08-29,7.0,,2007-03-03,midpoint of 10-K signatures
+K801898,2012-12-18,SUTHERLIN,found,2006-12-21,2007-12-21,7.0,,2007-06-21,midpoint of 10-K signatures
+K804212,2012-05-29,CAUSLAND,reached the oldest 10-K: start not found,,1995-06-09,18.0,1987.0,1987-07-01,proxy 'CEO since' year (flagged; mid-year)
+K80424,2012-08-08,MCDONALD,found,2008-08-28,2009-08-14,5.0,,2009-02-19,midpoint of 10-K signatures
+K804328,2012-11-07,JACOBS,found,2004-11-03,2005-11-02,9.0,,2005-05-04,midpoint of 10-K signatures
+K804753,2012-02-15,PATTERSON,reached the oldest 10-K: start not found,,1995-03-30,18.0,,1995-03-30,at least: earliest 10-K signed (flagged)
+K80661,2012-02-28,RENWICK,found,2000-03-30,2001-03-29,13.0,,2000-09-28,midpoint of 10-K signatures
+K808362,2012-02-24,CRAIGHEAD,found,2011-02-25,2012-02-24,2.0,,2011-08-26,midpoint of 10-K signatures
+K811156,2012-02-23,RUSSELL,found,2010-03-01,2011-02-24,3.0,,2010-08-28,midpoint of 10-K signatures
+K812074,2012-02-09,,first row's signer unreadable,,,1.0,,,unknown (flagged)
+K813672,2018-02-20,TAN,found,2008-02-26,2009-03-02,11.0,,2008-08-29,midpoint of 10-K signatures
+K813828,2012-02-23,MOONVES,found,2005-03-16,2006-03-16,8.0,,2005-09-14,midpoint of 10-K signatures
+K814453,2012-02-29,POLK,found,2011-03-01,2012-02-29,2.0,,2011-08-30,midpoint of 10-K signatures
+K814547,2023-11-08,LANSING,found,2011-11-18,2012-11-16,13.0,,2012-05-18,midpoint of 10-K signatures
+K815094,2019-05-23,MINOGUE,found,2003-06-06,2004-05-27,17.0,,2003-12-01,midpoint of 10-K signatures
+K815097,2012-01-30,ARISON,reached the oldest 10-K: start not found,,1995-02-24,18.0,1979.0,1979-07-01,proxy 'CEO since' year (flagged; mid-year)
+K815556,2012-02-09,OBERTON,found,2002-03-04,2003-02-26,11.0,,2002-08-30,midpoint of 10-K signatures
+K816284,2012-02-22,HUGIN,found,2010-02-18,2011-03-01,3.0,,2010-08-25,midpoint of 10-K signatures
+K816761,2012-02-29,KOEHLER,reached the oldest 10-K: start not found,,2008-03-03,5.0,2010.0,2010-07-01,proxy 'CEO since' year (flagged; mid-year)
+K818479,2012-02-24,WISE,found,2006-03-14,2007-02-23,7.0,,2006-09-03,midpoint of 10-K signatures
+K820027,2012-02-24,CRACCHIOLO,reached the oldest 10-K: start not found,,2006-03-08,7.0,2000.0,2000-07-01,proxy 'CEO since' year (flagged; mid-year)
+K820096,2012-08-16,PAPA,found,2006-08-15,2007-08-23,7.0,,2007-02-17,midpoint of 10-K signatures
+K820313,2012-02-24,NORWITT,found,2008-02-26,2009-02-23,5.0,,2008-08-25,midpoint of 10-K signatures
+K820318,2026-08-14,ANDERSON,found,2023-08-18,2024-08-16,4.0,,2024-02-16,midpoint of 10-K signatures
+K821189,2012-02-24,PAPA,two unreadable 10-Ks in a row,,1999-03-18,16.0,1999.0,1999-07-01,proxy 'CEO since' year (flagged; mid-year)
+K822416,2012-02-09,DUGAS,found,2003-03-11,2004-02-27,10.0,,2003-09-03,midpoint of 10-K signatures
+K823768,2012-02-16,STEINER,found,2004-02-20,2005-02-17,9.0,,2004-08-19,midpoint of 10-K signatures
+K826083,2012-03-13,DELL,reached the oldest 10-K: start not found,,1994-04-01,19.0,,1994-04-01,at least: earliest 10-K signed (flagged)
+K827052,2012-02-29,OF,two unreadable 10-Ks in a row,,2007-02-28,8.0,2008.0,2008-07-01,proxy 'CEO since' year (flagged; mid-year)
+K827054,2012-05-30,SANGHI,reached the oldest 10-K: start not found,,1997-05-27,16.0,1993.0,1993-07-01,proxy 'CEO since' year (flagged; mid-year)
+K829224,2012-11-16,SCHULTZ,found,2007-11-29,2008-11-24,6.0,,2008-05-27,midpoint of 10-K signatures
+K831001,2012-02-24,NEILL,found,2011-02-25,2012-02-24,2.0,,2011-08-26,midpoint of 10-K signatures
+K831259,2012-02-27,ADKERSON,found,2003-03-27,2004-03-10,10.0,,2003-09-17,midpoint of 10-K signatures
+K832101,2020-02-21,SILVERNAIL,found,2011-02-25,2012-02-24,10.0,,2011-08-26,midpoint of 10-K signatures
+K832988,2016-03-24,LIGHT,found,2014-03-27,2015-03-26,3.0,,2014-09-25,midpoint of 10-K signatures
+K833444,2012-11-16,OLIVER,found,2011-11-16,2012-11-16,2.0,,2012-05-17,midpoint of 10-K signatures
+K835729,2012-05-10,BEAUCHAMP,found,2000-06-29,2001-06-14,13.0,,2000-12-21,midpoint of 10-K signatures
+K836106,2012-02-24,HILL,reached the oldest 10-K: start not found,,1996-03-20,17.0,1993.0,1993-07-01,proxy 'CEO since' year (flagged; mid-year)
+K842023,2022-08-24,KUMMETH,found,2012-08-29,2013-08-29,11.0,,2013-02-27,midpoint of 10-K signatures
+K84839,2019-03-01,ROLLINS,found,2001-03-26,2002-03-20,19.0,,2001-09-21,midpoint of 10-K signatures
+K849213,2012-02-24,HOLLEY,reached the oldest 10-K: start not found,,1994-03-14,19.0,1994.0,1994-07-01,proxy 'CEO since' year (flagged; mid-year)
+K849395,2026-02-18,MINTERN,reached the oldest 10-K: start not found,,2025-02-26,3.0,,2025-02-26,at least: earliest 10-K signed (flagged)
+K849399,2012-05-21,SALEM,found,2008-05-21,2009-06-01,5.0,,2008-11-25,midpoint of 10-K signatures
+K850209,2017-03-23,JOHNSON,found,2014-03-31,2015-03-30,4.0,,2014-09-29,midpoint of 10-K signatures
+K850693,2012-02-28,PYOTT,found,1997-03-28,1998-03-13,16.0,,1997-09-19,midpoint of 10-K signatures
+K851968,2014-02-28,LORBERBAUM,found,2000-03-10,2002-03-20,15.0,,2001-03-15,midpoint of 10-K signatures
+K85408,2012-02-28,RALLS,found,2008-02-29,2009-03-02,5.0,,2008-08-30,midpoint of 10-K signatures
+K857005,2021-11-22,HEPPELMANN,found,2009-11-24,2010-11-23,13.0,,2010-05-25,midpoint of 10-K signatures
+K858470,2012-02-28,DINGES,found,2002-02-22,2003-02-21,11.0,,2002-08-23,midpoint of 10-K signatures
+K858877,2012-09-12,CHAMBERS,reached the oldest 10-K: start not found,,1995-10-26,18.0,,1995-10-26,at least: earliest 10-K signed (flagged)
+K85961,2012-02-16,SWIENTON,found,2000-03-13,2002-03-25,13.0,,2001-03-19,midpoint of 10-K signatures
+K859737,2016-11-17,MACMILLAN,found,2013-11-26,2014-11-20,4.0,,2014-05-24,midpoint of 10-K signatures
+K860730,2015-02-26,JOHNSON,found,2013-02-27,2014-02-26,3.0,,2013-08-28,midpoint of 10-K signatures
+K860731,2021-02-19,MOORE,found,2018-02-21,2019-02-20,4.0,,2018-08-22,midpoint of 10-K signatures
+K86144,2012-02-27,BURD,reached the oldest 10-K: start not found,,1994-03-25,19.0,1993.0,1993-07-01,proxy 'CEO since' year (flagged; mid-year)
+K861878,2012-02-28,MILLER,reached the oldest 10-K: start not found,,1997-03-31,16.0,,1997-03-31,at least: earliest 10-K signed (flagged)
+K86312,2012-02-16,FISHMAN,found,2000-03-30,2002-03-29,13.0,,2001-03-29,midpoint of 10-K signatures
+K863157,2013-03-28,MORAN,found,2009-03-26,2010-03-25,5.0,,2009-09-24,midpoint of 10-K signatures
+K864749,2021-02-26,PAINTER,found,2019-02-22,2020-02-28,3.0,,2019-08-26,midpoint of 10-K signatures
+K865436,2012-11-21,MACKEY,reached the oldest 10-K: start not found,,1996-12-30,17.0,2010.0,2010-07-01,proxy 'CEO since' year (flagged; mid-year)
+K865752,2013-03-01,SACKS,reached the oldest 10-K: start not found,,1997-03-31,17.0,,1997-03-31,at least: earliest 10-K signed (flagged)
+K866787,2012-10-22,RHODES,found,2004-10-27,2005-10-26,9.0,,2005-04-27,midpoint of 10-K signatures
+K8670,2012-08-20,RODRIGUEZ,found,2011-08-24,2012-08-20,2.0,,2012-02-21,midpoint of 10-K signatures
+K872589,2014-02-13,SCHLEIFER,reached the oldest 10-K: start not found,,1997-03-26,18.0,,1997-03-26,at least: earliest 10-K signed (flagged)
+K87347,2012-02-01,PAAL,found,2011-02-04,2012-02-01,2.0,,2011-08-04,midpoint of 10-K signatures
+K874716,2017-02-17,AYERS,found,2001-03-29,2002-03-21,17.0,,2001-09-23,midpoint of 10-K signatures
+K874761,2012-02-27,GLUSKI,found,2011-02-28,2012-02-27,2.0,,2011-08-29,midpoint of 10-K signatures
+K874766,2012-02-24,MCGEE,found,2009-02-12,2010-02-23,4.0,,2009-08-19,midpoint of 10-K signatures
+K875045,2012-02-03,SCANGOS,found,2010-02-09,2011-02-04,3.0,,2010-08-08,midpoint of 10-K signatures
+K875159,2012-02-27,GAVICK,found,2008-02-29,2009-03-02,5.0,,2008-08-30,midpoint of 10-K signatures
+K875320,2014-02-11,LEIDEN,found,2011-02-17,2012-02-22,4.0,,2011-08-21,midpoint of 10-K signatures
+K877212,2020-02-13,GUSTAFSSON,found,2007-03-01,2008-02-29,14.0,,2007-08-30,midpoint of 10-K signatures
+K877890,2012-02-23,TEMPLETON,found,1998-03-31,1999-03-10,15.0,,1998-09-19,midpoint of 10-K signatures
+K878927,2020-02-26,GANTT,found,2018-02-27,2019-02-27,3.0,,2018-08-28,midpoint of 10-K signatures
+K879101,2012-02-27,HENRY,found,2009-02-27,2010-03-01,4.0,,2009-08-29,midpoint of 10-K signatures
+K879169,2018-02-15,HOPPENOT,found,2013-02-21,2014-02-21,6.0,,2013-08-22,midpoint of 10-K signatures
+K8818,2012-02-27,SCARBOROUGH,found,2005-03-17,2006-03-15,8.0,,2005-09-14,midpoint of 10-K signatures
+K882095,2012-02-23,MARTIN,reached the oldest 10-K: start not found,,1997-03-21,16.0,2008.0,2008-07-01,proxy 'CEO since' year (flagged; mid-year)
+K882184,2012-11-16,TOMNITZ,found,2001-11-20,2002-12-13,12.0,,2002-06-02,midpoint of 10-K signatures
+K882835,2012-02-24,JELLISON,found,2001-01-26,2003-01-15,12.0,,2002-01-20,midpoint of 10-K signatures
+K883241,2017-12-14,GEUS,reached the oldest 10-K: start not found,,1996-12-20,22.0,1998.0,1998-07-01,proxy 'CEO since' year (flagged; mid-year)
+K883569,2013-02-27,KARTSOTIS,found,2000-03-31,2001-03-30,14.0,,2000-09-29,midpoint of 10-K signatures
+K884629,2012-02-16,BISARO,found,2007-03-01,2008-02-25,6.0,,2007-08-28,midpoint of 10-K signatures
+K884887,2015-02-23,FAIN,reached the oldest 10-K: start not found,,2005-03-14,11.0,1988.0,1988-07-01,proxy 'CEO since' year (flagged; mid-year)
+K884905,2012-02-29,CHAIRM,two unreadable 10-Ks in a row,,2008-02-27,7.0,,2008-02-27,at least: earliest 10-K signed (flagged)
+K885639,2012-03-16,MANSELL,found,2008-03-21,2009-03-20,5.0,,2008-09-19,midpoint of 10-K signatures
+K885721,2012-02-22,PAZ,found,2005-03-03,2006-02-23,8.0,,2005-08-28,midpoint of 10-K signatures
+K885725,2012-02-17,KUCHEMAN,found,2011-02-17,2012-02-17,2.0,,2011-08-18,midpoint of 10-K signatures
+K886158,2012-04-24,TEMARES,found,2002-05-31,2003-05-29,11.0,,2002-11-28,midpoint of 10-K signatures
+K8868,2012-02-29,JUNG,found,1999-02-25,2000-03-27,14.0,,1999-09-11,midpoint of 10-K signatures
+K886982,2012-02-28,BLANKFEIN,found,2006-02-07,2007-02-06,7.0,,2006-08-08,midpoint of 10-K signatures
+K891024,2012-06-27,ANDERSON,found,2009-06-24,2010-06-23,4.0,,2009-12-23,midpoint of 10-K signatures
+K891103,2022-02-24,DUBEY,found,2020-02-28,2021-02-25,3.0,,2020-08-27,midpoint of 10-K signatures
+K895126,2012-02-29,MCCLENDON,reached the oldest 10-K: start not found,,1996-09-30,17.0,,1996-09-30,at least: earliest 10-K signed (flagged)
+K895421,2012-02-27,GORMAN,found,2009-01-29,2010-02-26,4.0,,2009-08-13,midpoint of 10-K signatures
+K896159,2012-02-24,GREENBERG,found,2004-03-15,2005-03-16,9.0,,2004-09-14,midpoint of 10-K signatures
+K896878,2012-09-13,SMITH,found,2007-09-14,2008-09-12,6.0,,2008-03-14,midpoint of 10-K signatures
+K89800,2012-02-23,,first row's signer unreadable,,,1.0,,,unknown (flagged)
+K898173,2012-02-28,HENSLEE,found,2004-03-15,2005-03-15,9.0,,2004-09-13,midpoint of 10-K signatures
+K898293,2012-10-25,MAIN,found,1999-11-12,2000-11-28,14.0,,2000-05-21,midpoint of 10-K signatures
+K899051,2012-02-22,WILSON,found,2006-02-23,2007-02-22,7.0,,2006-08-24,midpoint of 10-K signatures
+K899689,2012-02-27,FASCITELLI,found,2009-02-24,2010-02-23,4.0,,2009-08-25,midpoint of 10-K signatures
+K899866,2013-02-19,BELL,reached the oldest 10-K: start not found,,1996-10-29,18.0,1992.0,1992-07-01,proxy 'CEO since' year (flagged; mid-year)
+K900075,2018-10-01,ADAIR,found,2009-09-29,2010-09-23,10.0,,2010-03-27,midpoint of 10-K signatures
+K90185,2012-02-13,SACHDEV,found,2010-02-10,2011-02-09,3.0,,2010-08-11,midpoint of 10-K signatures
+K906107,2012-02-24,NEITHERCUT,found,2005-03-14,2006-03-08,8.0,,2005-09-09,midpoint of 10-K signatures
+K906163,2020-02-19,SAVILLE,found,2005-02-28,2006-02-23,16.0,,2005-08-27,midpoint of 10-K signatures
+K906345,2023-02-23,CAMPO,found,1998-02-06,1999-03-30,26.0,,1998-09-02,midpoint of 10-K signatures
+K906709,2019-03-01,OBIN,found,2006-03-16,2007-03-01,14.0,,2006-09-07,midpoint of 10-K signatures
+K908255,2012-02-14,MANGANELLO,found,2002-03-25,2003-03-21,11.0,,2002-09-21,midpoint of 10-K signatures
+K909832,2012-10-19,JELINEK,found,2011-10-14,2012-10-19,2.0,,2012-04-16,midpoint of 10-K signatures
+K909954,2014-11-19,KELLEY,found,2012-11-28,2013-11-20,3.0,,2013-05-25,midpoint of 10-K signatures
+K910521,2024-05-24,POWERS,found,2020-06-01,2021-05-28,5.0,,2020-11-28,midpoint of 10-K signatures
+K910606,2018-02-27,STEIN,two unreadable 10-Ks in a row,,2002-03-22,19.0,1998.0,1998-07-01,proxy 'CEO since' year (flagged; mid-year)
+K91142,2018-02-16,RAJENDRA,found,2012-02-27,2013-02-27,7.0,,2012-08-28,midpoint of 10-K signatures
+K912093,2012-08-24,WAECHTER,found,2008-08-27,2009-08-24,5.0,,2009-02-24,midpoint of 10-K signatures
+K912242,2014-02-21,COPPOLA,reached the oldest 10-K: start not found,,1997-03-25,18.0,,1997-03-25,at least: earliest 10-K signed (flagged)
+K912595,2017-02-24,BOLTON,found,2001-04-02,2002-04-01,17.0,,2001-10-01,midpoint of 10-K signatures
+K912615,2012-04-02,HAYNE,found,2011-04-01,2012-04-02,2.0,,2011-10-01,midpoint of 10-K signatures
+K912750,2012-02-27,BOOTHBY,found,2009-02-27,2010-02-26,4.0,,2009-08-28,midpoint of 10-K signatures
+K91419,2012-06-25,SMUCKER,found,2011-06-28,2012-06-25,2.0,,2011-12-26,midpoint of 10-K signatures
+K914208,2012-02-24,FLANAGAN,reached the oldest 10-K: start not found,,2008-02-29,5.0,2005.0,2005-07-01,proxy 'CEO since' year (flagged; mid-year)
+K91440,2012-02-16,PINCHUK,found,2007-02-20,2008-02-19,6.0,,2007-08-21,midpoint of 10-K signatures
+K915389,2012-02-22,ROGERS,found,2009-02-25,2010-02-24,4.0,,2009-08-26,midpoint of 10-K signatures
+K91576,2012-02-27,MOONEY,found,2011-02-24,2012-02-27,2.0,,2011-08-27,midpoint of 10-K signatures
+K915912,2012-02-27,NAUGHTON,found,2011-02-23,2012-02-27,2.0,,2011-08-26,midpoint of 10-K signatures
+K915913,2017-02-28,KISSAM,found,2011-02-25,2012-02-22,7.0,,2011-08-25,midpoint of 10-K signatures
+K916076,2015-02-24,NYE,found,2009-02-17,2010-02-26,7.0,,2009-08-23,midpoint of 10-K signatures
+K916365,2014-02-19,SANDFORT,found,2012-02-29,2013-02-20,3.0,,2012-08-25,midpoint of 10-K signatures
+K916863,2012-02-29,SCHROCK,found,2008-02-28,2009-02-26,5.0,,2008-08-28,midpoint of 10-K signatures
+K920148,2012-02-24,KING,found,2006-02-28,2007-02-27,7.0,,2006-08-29,midpoint of 10-K signatures
+K920522,2015-03-02,SCHALL,found,2010-02-26,2011-02-25,6.0,,2010-08-27,midpoint of 10-K signatures
+K920760,2012-01-30,MILLER,found,1997-02-11,2000-02-28,14.0,,1998-08-21,midpoint of 10-K signatures
+K92122,2012-02-24,HARPER,found,2010-02-25,2011-02-25,3.0,,2010-08-26,midpoint of 10-K signatures
+K921738,2022-02-28,SNOWDEN,found,2019-02-28,2020-02-27,4.0,,2019-08-29,midpoint of 10-K signatures
+K921847,2012-02-28,SALAMONE,found,2011-03-01,2012-02-28,2.0,,2011-08-30,midpoint of 10-K signatures
+K922224,2012-02-28,SPENCE,found,2011-02-28,2012-02-28,2.0,,2011-08-29,midpoint of 10-K signatures
+K92230,2012-02-27,KING,found,2008-02-28,2009-02-27,5.0,,2008-08-28,midpoint of 10-K signatures
+K922621,2025-02-27,NECASTRO,found,2016-02-25,2017-02-23,10.0,,2016-08-25,midpoint of 10-K signatures
+K922864,2012-02-23,CONSIDINE,reached the oldest 10-K: start not found,,1997-03-31,16.0,1994.0,1994-07-01,proxy 'CEO since' year (flagged; mid-year)
+K92380,2012-02-09,KELLY,found,2004-01-29,2005-02-04,9.0,,2004-08-02,midpoint of 10-K signatures
+K927066,2012-02-24,THIRY,found,1999-03-31,2000-03-29,14.0,,1999-09-29,midpoint of 10-K signatures
+K927628,2012-02-29,FAIRBANK,reached the oldest 10-K: start not found,,1997-03-27,16.0,1994.0,1994-07-01,proxy 'CEO since' year (flagged; mid-year)
+K927653,2012-05-02,HAMMERGREN,found,1999-07-14,2001-06-01,14.0,,2000-06-22,midpoint of 10-K signatures
+K929887,2012-10-22,CAPPELLI,found,2011-10-20,2012-10-22,2.0,,2012-04-21,midpoint of 10-K signatures
+K931336,2012-02-27,ENGLES,two unreadable 10-Ks in a row,,2002-04-01,13.0,1994.0,1994-07-01,proxy 'CEO since' year (flagged; mid-year)
+K93410,2012-02-23,WATSON,found,2009-02-26,2010-02-25,4.0,,2009-08-27,midpoint of 10-K signatures
+K93556,2012-02-23,LUNDGREN,found,2003-03-28,2004-03-16,10.0,,2003-09-21,midpoint of 10-K signatures
+K935703,2012-03-15,SASSER,found,2003-03-28,2004-04-13,10.0,,2003-10-05,midpoint of 10-K signatures
+K936340,2012-02-16,ANDERSON,found,2010-02-23,2011-02-18,3.0,,2010-08-22,midpoint of 10-K signatures
+K936468,2012-02-23,STEVENS,found,2004-03-08,2005-02-28,9.0,,2004-09-02,midpoint of 10-K signatures
+K93751,2012-02-27,HOOLEY,found,2010-02-22,2011-02-28,3.0,,2010-08-26,midpoint of 10-K signatures
+K9389,2012-02-22,HAYES,found,2010-02-25,2011-02-28,3.0,,2010-08-28,midpoint of 10-K signatures
+K940944,2012-07-20,OTIS,found,2004-08-12,2005-07-29,9.0,,2005-02-03,midpoint of 10-K signatures
+K941548,2012-02-28,MOORE,found,2008-02-29,2009-02-25,5.0,,2008-08-28,midpoint of 10-K signatures
+K943452,2019-02-27,BETLER,found,2014-02-21,2015-02-20,6.0,,2014-08-22,midpoint of 10-K signatures
+K943819,2017-08-04,FARRELL,found,2012-08-14,2013-08-13,6.0,,2013-02-12,midpoint of 10-K signatures
+K945764,2012-02-28,RYKHOEK,found,2009-03-02,2010-03-01,4.0,,2009-08-31,midpoint of 10-K signatures
+K945841,2021-02-25,ARVAN,found,2018-02-28,2019-02-27,4.0,,2018-08-29,midpoint of 10-K signatures
+K946581,2018-05-17,ZELNICK,found,2010-12-20,2011-05-25,9.0,,2011-03-08,midpoint of 10-K signatures
+K947484,2023-02-24,GRANDISSON,found,2018-02-28,2019-02-28,6.0,,2018-08-29,midpoint of 10-K signatures
+K949039,2012-02-23,DICKERSON,found,2008-02-25,2009-02-24,5.0,,2008-08-25,midpoint of 10-K signatures
+K95304,2012-02-28,ELSENHANS,found,2008-02-27,2009-02-25,5.0,,2008-08-27,midpoint of 10-K signatures
+K95521,2012-04-19,HERKERT,found,2009-04-28,2010-04-26,4.0,,2009-10-26,midpoint of 10-K signatures
+K96021,2012-08-28,DELANEY,found,2008-08-26,2009-08-25,5.0,,2009-02-24,midpoint of 10-K signatures
+K96223,2012-02-27,CUMMING,reached the oldest 10-K: start not found,,1994-03-23,19.0,,1994-03-23,at least: earliest 10-K signed (flagged)
+K96943,2019-02-21,KELLY,found,2017-02-23,2018-02-22,3.0,,2017-08-24,midpoint of 10-K signatures
+K97210,2012-02-29,BRADLEY,found,2004-03-15,2005-03-16,9.0,,2004-09-14,midpoint of 10-K signatures
+K97476,2012-02-24,TEMPLETON,found,2004-02-27,2005-02-28,9.0,,2004-08-28,midpoint of 10-K signatures
+K97745,2012-02-29,CASPER,found,2009-02-27,2010-02-26,4.0,,2009-08-28,midpoint of 10-K signatures
+K98246,2012-03-28,KOWALSKI,found,1998-04-09,1999-04-08,15.0,,1998-10-08,midpoint of 10-K signatures
+K9892,2012-02-23,RING,found,2003-02-24,2004-03-12,10.0,,2003-09-03,midpoint of 10-K signatures

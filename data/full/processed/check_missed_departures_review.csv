@@ -1,0 +1,12 @@
+company,row_year,verdict,evidence
+CINTAS CORP,2020,missed departure,"2021 10-K signed by Todd M. Schneider as President, CEO; Scott D. Farmer now Executive Chairman; 2020 row labeled 0 (gap year: not in train or test, but in the app retrain)"
+"ILLUMINA, INC.",2016,missed departure,"2017 10-K signed by Francis A. deSouza as President, CEO; 2016 row (Flatley) labeled 0"
+BOSTON SCIENTIFIC CORP,2012,missed departure,"2013 10-K signed by Michael F. Mahoney as President and CEO; 2012 row labeled 0"
+WILLIS TOWERS WATSON PLC,2021,likely missed departure (possibly tied to the ended Aon deal),"2026 10-K: Hess CEO since January 1, 2022; 2021 row (Haley) labeled 0; 2020 row was dropped as a deal-tied exit (test year)"
+PIONEER NATURAL RESOURCES CO,2018,possible wrong year,"2019 10-K: Sheffield appointed CEO in February 2019; 2018 row labeled 0, 2019 row labeled 1"
+BEST BUY CO INC,2012,drop rule missed (interim CEO),"2012 row's 10-K signed by Mikan (interim CEO on the prediction date); 2013 10-K: Joly became CEO September 2012"
+EXELON CORP,2012,possibly a deal-tied exit not dropped,"2013 10-K signed by Crane as President and CEO; Rowe's exit came with the Constellation merger"
+ADVANCED MICRO DEVICES INC,2013,no miss,"Read to Su (October 2014) fell while AMD had no rows (next 10-K row 2018)"
+JABIL INC,2024,no label miss; CEO features wrong,"Dastoor named CEO May 2024, before Jabil's first row; 2024-2025 rows still use Mondello"
+EQT Corp,2018,no miss,"Rice appointed July 2019; EQT has no 2019 or 2020 row"
+"ROCKWELL, GENUINE PARTS, HUNTINGTON, MCDONALDS, ENTERGY, CIGNA, PULTEGROUP, SHERWIN WILLIAMS, SOUTHERN, HUDSON CITY, KEURIG DR PEPPER",,no miss (signer was not the CEO),"same CEO in both 10-Ks; the parsed signer was a CFO, controller, secretary or director"

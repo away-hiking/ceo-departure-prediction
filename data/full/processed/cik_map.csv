@@ -1,0 +1,816 @@
+ticker,ciks,names,how,tenks_in_index,expected,result,match_status,first_start,last_end,wiki_names,candidates
+A,1090872,"AGILENT TECHNOLOGIES, INC.",auto,14,14.9,settled,agree: wiki + sec,2000-06-05,,,"1090872:AGILENT TECHNOLOGIES, INC.:14"
+AABA,1011006,ALTABA INC.,resolution,6,5.5,no candidate,none,1999-12-08,2017-06-19,,
+AAL,6201,American Airlines Group Inc.,resolution,9,9.5,several complete,agree: sec + name,2015-03-23,2024-09-23,American Airlines Group,"6201:American Airlines Group Inc.:9; 4515:AMERICAN AIRLINES, INC.:9"
+AAP,1158449,ADVANCE AUTO PARTS INC,auto,8,8.1,settled,agree: sec + name,2015-07-09,2023-08-25,Advance Auto Parts,1158449:ADVANCE AUTO PARTS INC:8
+AAPL,320193,Apple Inc.,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,320193:Apple Inc.:15
+ABBV,1551152,AbbVie Inc.,auto,14,13.9,settled,agree: wiki + sec,2013-01-02,,AbbVie,1551152:AbbVie Inc.:14
+ABC,1140859,"Cencora, Inc.",resolution,11,11.7,no candidate,none,2001-08-30,2023-08-30,,
+ABMD,815094,ABIOMED INC,auto,4,4.6,settled,single: name only,2018-05-31,2022-12-22,Abiomed,815094:ABIOMED INC:4
+ABNB,1559720,"Airbnb, Inc.",auto,3,3.2,settled,agree: wiki + sec,2023-09-18,,Airbnb,"1559720:Airbnb, Inc.:3"
+ABT,1800,ABBOTT LABORATORIES,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,1800:ABBOTT LABORATORIES:15
+ACGL,947484,ARCH CAPITAL GROUP LTD.,auto,4,4.1,settled,agree: wiki + sec,2022-11-01,,Arch Capital Group,947484:ARCH CAPITAL GROUP LTD.:4
+ACN,1467373,Accenture plc,resolution,15,14.9,"one complete, others partial",agree: wiki + sec,2011-07-06,,Accenture,1467373:Accenture plc:15; 1647339:Accenture Holdings plc:3
+ADBE,796343,ADOBE INC.,auto,15,14.9,settled,agree: wiki + sec,1997-05-06,,,796343:ADOBE INC.:15
+ADI,6281,ANALOG DEVICES INC,auto,15,14.9,settled,agree: wiki + sec,1999-10-12,,,6281:ANALOG DEVICES INC:15
+ADM,7084,Archer-Daniels-Midland Co,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,7084:Archer-Daniels-Midland Co:15
+ADP,8670,AUTOMATIC DATA PROCESSING INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,8670:AUTOMATIC DATA PROCESSING INC:15
+ADS,1101215,"BREAD FINANCIAL HOLDINGS, INC.",auto,7,6.5,settled,single: name only,2013-12-23,2020-06-22,Alliance Data Systems,"1101215:BREAD FINANCIAL HOLDINGS, INC.:7"
+ADSK,769397,"Autodesk, Inc.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"769397:Autodesk, Inc.:15"
+ADT,1546640,ADT Corp,resolution,4,3.6,several complete,agree: sec + name,2012-10-02,2016-05-02,ADT,1546640:ADT Corp:4; 833444:Johnson Controls International plc:4
+AEE,1002910,AMEREN CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,1002910:AMEREN CORP:15
+AEP,4904,AMERICAN ELECTRIC POWER CO INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,4904:AMERICAN ELECTRIC POWER CO INC:15
+AES,874761,AES CORP,auto,15,14.9,settled,agree: wiki + sec,1998-10-02,,,874761:AES CORP:15
+AET,1122304,AETNA INC /PA/,auto,7,6.9,settled,several name matches,1996-01-02,2018-11-29,Aetna,1122304:AETNA INC /PA/:7
+AFL,4977,AFLAC INC,auto,15,14.9,settled,agree: wiki + sec,1999-05-28,,,4977:AFLAC INC:15
+AGN,850693;884629;1578845,ALLERGAN INC; Allergan Finance LLC; Allergan plc,resolution,13,8.4,incomplete 10-K history,several name matches,1996-01-02,2020-05-12,Allergan,1578845:Allergan plc:7; 850693:ALLERGAN INC:4
+AIG,5272,"AMERICAN INTERNATIONAL GROUP, INC.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"5272:AMERICAN INTERNATIONAL GROUP, INC.:15"
+AIV,922864,APARTMENT INVESTMENT & MANAGEMENT CO,resolution,9,9.0,settled,conflict: sec vs name,2003-03-14,2020-12-21,Aimco,922864:APARTMENT INVESTMENT & MANAGEMENT CO:9
+AIZ,1267238,"ASSURANT, INC.",auto,15,14.9,settled,agree: wiki + sec,2007-04-10,,,"1267238:ASSURANT, INC.:15"
+AJG,354190,Arthur J. Gallagher & Co.,auto,10,10.5,settled,agree: wiki + sec,2016-05-31,,Arthur J. Gallagher & Co.,354190:Arthur J. Gallagher & Co.:10
+AKAM,1086222,AKAMAI TECHNOLOGIES INC,auto,15,14.9,settled,agree: wiki + sec,2007-07-12,,,1086222:AKAMAI TECHNOLOGIES INC:15
+ALB,915913,ALBEMARLE CORP,auto,10,10.4,settled,agree: wiki + sec,2016-07-01,,Albemarle Corporation,915913:ALBEMARLE CORP:10
+ALGN,1097149,ALIGN TECHNOLOGY INC,auto,9,9.4,settled,agree: wiki + sec,2017-06-19,,Align Technology,1097149:ALIGN TECHNOLOGY INC:9
+ALK,766421,"ALASKA AIR GROUP, INC.",auto,7,7.6,settled,agree: sec + name,2016-05-13,2023-12-18,Alaska Air Group,"766421:ALASKA AIR GROUP, INC.:7"
+ALL,899051,ALLSTATE CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,899051:ALLSTATE CORP:15
+ALLE,1579241,Allegion plc,auto,13,13.0,settled,agree: wiki + sec,2013-12-02,,,1579241:Allegion plc:13
+ALTR,768251,ALTERA CORP,auto,4,4.0,settled,single: name only,2000-04-18,2015-12-28,Altera,768251:ALTERA CORP:4
+ALXN,899866,"ALEXION PHARMACEUTICALS, INC.",auto,9,9.2,settled,single: name only,2012-05-25,2021-07-21,Alexion Pharmaceuticals,"899866:ALEXION PHARMACEUTICALS, INC.:9"
+AMAT,6951,APPLIED MATERIALS INC /DE,auto,14,14.9,settled,agree: wiki + sec,1996-01-02,,,6951:APPLIED MATERIALS INC /DE:14
+AMCR,1748790,Amcor plc,auto,8,7.5,settled,agree: wiki + sec,2019-06-07,,Amcor,1748790:Amcor plc:8
+AMD,2488,ADVANCED MICRO DEVICES INC,auto,11,11.4,settled,agree: wiki + sec,1996-01-02,,Advanced Micro Devices,2488:ADVANCED MICRO DEVICES INC:11
+AME,1037868,AMETEK INC/,auto,13,13.2,settled,agree: wiki + sec,2013-09-23,,Ametek,1037868:AMETEK INC/:13
+AMG,1004434,"AFFILIATED MANAGERS GROUP, INC.",auto,5,5.5,settled,agree: sec + name,2014-07-01,2019-12-23,Affiliated Managers Group,"1004434:AFFILIATED MANAGERS GROUP, INC.:5"
+AMGN,318154,AMGEN INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,318154:AMGEN INC:15
+AMP,820027,AMERIPRISE FINANCIAL INC,auto,15,14.9,settled,agree: wiki + sec,2005-10-03,,,820027:AMERIPRISE FINANCIAL INC:15
+AMT,1053507,AMERICAN TOWER CORP /MA/,auto,15,14.9,settled,agree: wiki + sec,2007-11-19,,,1053507:AMERICAN TOWER CORP /MA/:15
+AMTM,2011286,"Amentum Holdings, Inc.",auto,1,0.2,settled,agree: sec + name,2024-09-30,2024-12-23,Amentum,"2011286:Amentum Holdings, Inc.:1"
+AMZN,1018724,AMAZON COM INC,auto,15,14.9,settled,agree: wiki + sec,2005-11-21,,Amazon,1018724:AMAZON COM INC:15
+AN,350698,"AUTONATION, INC.",auto,6,5.6,settled,agree: sec + name,2003-02-24,2017-08-08,AutoNation,"350698:AUTONATION, INC.:6"
+ANDV,50104,ANDEAVOR LLC,auto,7,6.7,settled,single: name only,2007-09-27,2018-10-01,Andeavor,50104:ANDEAVOR LLC:7
+ANET,1596532,"Arista Networks, Inc.",auto,8,8.2,settled,agree: wiki + sec,2018-08-28,,Arista Networks,"1596532:Arista Networks, Inc.:8"
+ANF,1018840,ABERCROMBIE & FITCH CO /DE/,auto,2,2.0,settled,agree: sec + name,2007-03-29,2013-12-23,Abercrombie & Fitch,1018840:ABERCROMBIE & FITCH CO /DE/:2
+ANRZQ,1301063,"Alpha Natural Resources, Inc.",resolution,1,0.8,no candidate,none,2011-06-02,2012-10-02,,
+ANSS,1013462,ANSYS INC,auto,8,8.1,settled,agree: sec + name,2017-06-19,2025-07-18,Ansys,1013462:ANSYS INC:8
+ANTM,1156039,"Elevance Health, Inc.",resolution,11,10.5,no candidate,none,2002-07-25,2022-06-28,,
+AON,315293,Aon plc,auto,15,14.9,settled,agree: wiki + sec,1996-04-23,,,315293:Aon plc:15
+AOS,91142,SMITH A O CORP,auto,9,9.3,settled,agree: wiki + sec,2017-07-26,,A. O. Smith,91142:SMITH A O CORP:9
+APA,6769;1841666,APACHE CORP; APA Corp,resolution,18,14.9,incomplete 10-K history,agree: wiki + sec,1997-07-28,,,1841666:APA Corp:5
+APC,773910,ANADARKO PETROLEUM CORP,resolution,8,7.6,settled,conflict: sec vs name,1997-07-28,2019-08-09,Anadarko Petroleum,773910:ANADARKO PETROLEUM CORP:8
+APD,2969,"Air Products & Chemicals, Inc.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"2969:Air Products & Chemicals, Inc.:15"
+APH,820313,AMPHENOL CORP /DE/,auto,15,14.9,settled,agree: wiki + sec,2008-09-30,,,820313:AMPHENOL CORP /DE/:15
+APO,1858681,"Apollo Global Management, Inc.",auto,2,1.9,settled,agree: wiki + sec,2024-12-23,,Apollo Global Management,"1858681:Apollo Global Management, Inc.:2"
+APOL,929887,APOLLO EDUCATION GROUP INC,auto,1,1.5,settled,single: name only,2002-05-15,2013-07-01,Apollo Education Group,929887:APOLLO EDUCATION GROUP INC:1
+APP,1751008,AppLovin Corp,auto,1,1.2,settled,agree: wiki + sec,2025-09-22,,AppLovin,1751008:AppLovin Corp:1
+APTV,1521332,Aptiv PLC,auto,14,13.9,settled,agree: wiki + sec,2012-12-24,,,1521332:Aptiv PLC:14
+ARE,1035443,"ALEXANDRIA REAL ESTATE EQUITIES, INC.",auto,9,9.7,settled,agree: wiki + sec,2017-03-20,,Alexandria Real Estate Equities,"1035443:ALEXANDRIA REAL ESTATE EQUITIES, INC.:9"
+ARES,1176948,Ares Management Corp,auto,1,1.0,settled,agree: wiki + sec,2025-12-11,,Ares Management,1176948:Ares Management Corp:1
+ARG,804212,AIRGAS INC,auto,5,4.4,settled,single: name only,2009-09-09,2016-05-23,Airgas,804212:AIRGAS INC:5
+ARNC,4281,Howmet Aerospace Inc.,resolution,9,8.3,"one complete, others partial",several name matches,1996-01-02,2020-04-06,Arconic,4281:Howmet Aerospace Inc.:9; 1790982:Arconic Corp:1
+ATGE,730464,Covista Inc.,resolution,1,0.8,no candidate,none,2009-06-09,2012-10-01,,
+ATI,1018963,ATI INC,auto,4,3.5,settled,agree: sec + name,1996-01-02,2015-07-02,Allegheny Technologies,1018963:ATI INC:4
+ATO,731802,ATMOS ENERGY CORP,auto,8,7.8,settled,agree: wiki + sec,2019-02-15,,Atmos Energy,731802:ATMOS ENERGY CORP:8
+ATVI,718877,"Activision Blizzard, Inc.",auto,8,8.1,settled,single: name only,2015-08-31,2023-10-18,Activision Blizzard,"718877:Activision Blizzard, Inc.:8"
+AVB,915912,AVALONBAY COMMUNITIES INC,auto,15,14.6,settled,single: name only,2007-01-10,2026-08-18,AvalonBay Communities,915912:AVALONBAY COMMUNITIES INC:15
+AVGO,1441634;1649338;1730168,Avago Technologies LTD; Broadcom Pte. Ltd.; Broadcom Inc.,resolution,12,12.6,incomplete 10-K history,agree: wiki + sec,2014-05-08,,Avago Technologies,1730168:Broadcom Inc.:8; 1441634:Avago Technologies LTD:2
+AVP,8868,AVON PRODUCTS INC,auto,4,3.2,settled,single: name only,1996-01-02,2015-03-23,Avon Products,8868:AVON PRODUCTS INC:4
+AVY,8818,Avery Dennison Corp,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,8818:Avery Dennison Corp:15
+AWK,1410636,"American Water Works Company, Inc.",auto,10,10.7,settled,agree: wiki + sec,2016-03-04,,American Water Works,"1410636:American Water Works Company, Inc.:10"
+AXON,1069183,"AXON ENTERPRISE, INC.",auto,3,3.6,settled,agree: wiki + sec,2023-05-04,,Axon Enterprise,"1069183:AXON ENTERPRISE, INC.:3"
+AXP,4962,AMERICAN EXPRESS CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,4962:AMERICAN EXPRESS CO:15
+AYI,1144215,ACUITY INC. (DE),auto,2,2.1,settled,agree: sec + name,2016-05-03,2018-06-18,Acuity Brands,1144215:ACUITY INC. (DE):2
+AZO,866787,AUTOZONE INC,auto,15,14.9,settled,agree: wiki + sec,1997-01-02,,,866787:AUTOZONE INC:15
+BA,12927,BOEING CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,12927:BOEING CO:15
+BAC,70858,BANK OF AMERICA CORP /DE/,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,70858:BANK OF AMERICA CORP /DE/:15
+BALL,9389,BALL Corp,auto,4,4.5,settled,agree: wiki + sec,2022-05-10,,,9389:BALL Corp:4
+BAX,10456,BAXTER INTERNATIONAL INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,10456:BAXTER INTERNATIONAL INC:15
+BBBY,886158,"20230930-DK-Butterfly-1, Inc.",resolution,6,5.6,several complete,several name matches,1999-10-01,2017-07-26,Bed Bath & Beyond,"1130713:NEIGHBORHOOD INTELLIGENCE, INC.:6; 886158:20230930-DK-Butterfly-1, Inc.:6"
+BBT,92230,TRUIST FINANCIAL CORP,resolution,8,7.9,settled,single: sec ticker only,1997-12-04,2019-12-09,,1108134:Beacon Financial Corp:8
+BBWI,701985,"Bath & Body Works, Inc.",auto,3,3.2,settled,agree: sec + name,2021-08-03,2024-10-01,"Bath & Body Works, Inc.","701985:Bath & Body Works, Inc.:3"
+BBY,764478,BEST BUY CO INC,auto,15,14.9,settled,agree: wiki + sec,1999-06-30,,,764478:BEST BUY CO INC:15
+BCR,9892,BARD C R INC /NJ/,resolution,6,6.0,no candidate,none,1996-01-02,2017-12-29,CR Bard,
+BDX,10795,BECTON DICKINSON & CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,10795:BECTON DICKINSON & CO:15
+BEAM,789073,Beam Suntory Inc.,resolution,3,2.3,no 10-K while in index,single: sec ticker only,1996-01-02,2014-05-01,Suntory Global Spirits,
+BEN,38777,FRANKLIN TEMPLETON INC,auto,15,14.9,settled,agree: wiki + sec,1998-04-29,,,38777:FRANKLIN TEMPLETON INC:15
+BF.B,14693,BROWN FORMAN CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,14693:BROWN FORMAN CORP:15
+BG,1996862,Bunge Global SA,auto,3,3.7,settled,agree: wiki + sec,2023-03-15,,Bunge Global,1996862:Bunge Global SA:3
+BHF,1685040,"Brighthouse Financial, Inc.",auto,2,1.7,settled,agree: sec + name,2017-08-07,2019-04-02,Brighthouse Financial,"1685040:Brighthouse Financial, Inc.:2"
+BHGE,808362;1701605,Baker Hughes Holdings LLC; Baker Hughes Co,resolution,10,7.8,no candidate,none,1996-01-02,2019-10-18,,
+BIG,768835,FORMER BL STORES INC,auto,1,1.1,settled,single: name only,1998-01-20,2013-02-14,Big Lots,768835:FORMER BL STORES INC:1
+BIIB,875045,BIOGEN INC.,auto,15,14.9,settled,agree: wiki + sec,2003-11-13,,,875045:BIOGEN INC.:15
+BIO,12208,"BIO-RAD LABORATORIES, INC.",auto,4,4.3,settled,agree: sec + name,2020-06-22,2024-09-23,Bio-Rad Laboratories,"12208:BIO-RAD LABORATORIES, INC.:4"
+BK,1390777,Bank of New York Mellon Corp,resolution,15,14.4,no candidate,none,1996-01-02,2026-05-21,,
+BKNG,1075531,Booking Holdings Inc.,auto,15,14.9,settled,agree: wiki + sec,2009-11-06,,,1075531:Booking Holdings Inc.:15
+BKR,1701605,Baker Hughes Co,resolution,7,7.1,"one complete, others partial",agree: wiki + sec,2019-10-18,,Baker Hughes,1701605:Baker Hughes Co:7; 808362:Baker Hughes Holdings LLC:4
+BLDR,1316835,"Builders FirstSource, Inc.",auto,3,2.9,settled,agree: sec + name,2023-12-18,,Builders FirstSource,"1316835:Builders FirstSource, Inc.:3"
+BLK,1364742;2012383,"BlackRock Finance, Inc.; BlackRock, Inc.",resolution,15,14.9,incomplete 10-K history,agree: wiki + sec,2011-04-04,,BlackRock,"1364742:BlackRock Finance, Inc.:13; 2012383:BlackRock, Inc.:2"
+BLL,9389,BALL Corp,resolution,11,10.4,no candidate,none,1996-01-02,2022-05-10,,
+BMC,835729,BMC SOFTWARE INC,auto,2,1.7,settled,single: name only,1998-10-01,2013-09-11,BMC Software,835729:BMC SOFTWARE INC:2
+BMS,11199,"Amcor Flexibles North America, Inc.",auto,3,2.9,settled,several name matches,1996-01-02,2014-12-05,Bemis; Bemis Company,"11199:Amcor Flexibles North America, Inc.:3"
+BMY,14272,BRISTOL MYERS SQUIBB CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,14272:BRISTOL MYERS SQUIBB CO:15
+BNY,1390777,Bank of New York Mellon Corp,resolution,0,0.5,no 10-K while in index,agree: wiki + sec,2026-05-21,,,
+BR,1383312,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",auto,9,8.4,settled,agree: wiki + sec,2018-06-18,,Broadridge Financial Solutions,"1383312:BROADRIDGE FINANCIAL SOLUTIONS, INC.:9"
+BRCM,1054374,BROADCOM CORP,auto,4,4.1,settled,several name matches,2000-07-03,2016-02-01,Broadcom Corporation,1054374:BROADCOM CORP:4
+BRK.B,1067983,BERKSHIRE HATHAWAY INC,auto,15,14.9,settled,agree: wiki + sec,2010-02-16,,,1067983:BERKSHIRE HATHAWAY INC:15
+BRO,79282,"BROWN & BROWN, INC.",auto,5,5.2,settled,agree: wiki + sec,2021-09-20,,Brown & Brown,"79282:BROWN & BROWN, INC.:5"
+BSX,885725,BOSTON SCIENTIFIC CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,885725:BOSTON SCIENTIFIC CORP:15
+BTUUQ,1064728,PEABODY ENERGY CORP,resolution,3,2.7,no candidate,none,2006-11-20,2014-09-22,,
+BWA,908255,BORGWARNER INC,auto,14,13.2,settled,agree: sec + name,2011-12-19,2025-03-24,BorgWarner,908255:BORGWARNER INC:14
+BX,1393818,Blackstone Inc.,auto,3,3.2,settled,agree: wiki + sec,2023-09-18,,Blackstone,1393818:Blackstone Inc.:3
+BXLT,1620546,Baxalta Inc,auto,1,0.9,settled,single: name only,2015-07-01,2016-06-03,Baxalta,1620546:Baxalta Inc:1
+BXP,1037540,"BXP, Inc.",auto,15,14.9,settled,agree: wiki + sec,2006-04-03,,,"1037540:BXP, Inc.:15"
+C,831001,CITIGROUP INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,831001:CITIGROUP INC:15
+CA,356028,"CA, INC.",resolution,7,6.8,no candidate,none,1996-01-02,2018-11-06,CA Technologies,
+CAG,23217,CONAGRA BRANDS INC.,auto,14,14.5,settled,agree: sec + name,1996-01-02,2026-06-30,Conagra Brands,23217:CONAGRA BRANDS INC.:14
+CAH,721371,CARDINAL HEALTH INC,auto,15,14.9,settled,agree: wiki + sec,1997-05-27,,,721371:CARDINAL HEALTH INC:15
+CAM,941548,CAMERON INTERNATIONAL CORP,auto,5,4.3,settled,several name matches,2008-01-29,2016-04-04,Cameron International,941548:CAMERON INTERNATIONAL CORP:5
+CARR,1783180,CARRIER GLOBAL Corp,auto,6,6.6,settled,agree: wiki + sec,2020-04-03,,Carrier,1783180:CARRIER GLOBAL Corp:6
+CASY,726958,CASEYS GENERAL STORES INC,auto,1,0.6,settled,agree: wiki + sec,2026-04-09,,Casey's,726958:CASEYS GENERAL STORES INC:1
+CAT,18230,CATERPILLAR INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,18230:CATERPILLAR INC:15
+CB,896159,Chubb Ltd,resolution,15,14.9,"one complete, others partial",agree: wiki + sec,1996-01-02,,Chubb,896159:Chubb Ltd:15; 20171:CHUBB CORP:4
+CBE,1141982,Cooper Industries plc,auto,1,0.9,settled,several name matches,2011-11-23,2012-12-03,Cooper Industries,1141982:Cooper Industries plc:1
+CBOE,1374310,"Cboe Global Markets, Inc.",auto,9,9.7,settled,agree: wiki + sec,2017-03-01,,Cboe Holdings,"1374310:Cboe Global Markets, Inc.:9"
+CBRE,1138118,"CBRE GROUP, INC.",auto,15,14.9,settled,agree: wiki + sec,2006-11-10,,,"1138118:CBRE GROUP, INC.:15"
+CBS,813828,Paramount Global,resolution,8,7.9,no candidate,none,1996-01-02,2019-12-05,,
+CCE,1491675,"COCA-COLA EUROPEAN PARTNERS US, LLC",auto,5,4.4,settled,several name matches,1998-10-08,2016-05-31,Coca-Cola Enterprises,"1491675:COCA-COLA EUROPEAN PARTNERS US, LLC:5"
+CCEP,1491675,"COCA-COLA EUROPEAN PARTNERS US, LLC",resolution,1,0.4,no 10-K while in index,single: sec ticker only,2016-01-04,2016-05-31,,
+CCI,1051470,CROWN CASTLE INC.,auto,14,14.7,settled,agree: wiki + sec,2012-03-13,,Crown Castle,1051470:CROWN CASTLE INC.:14
+CCL,815097,Carnival Corp Ltd.,auto,15,14.9,settled,agree: wiki + sec,1998-12-22,,,815097:Carnival Corp Ltd.:15
+CDAY,1725057,"Dayforce, Inc.",resolution,2,2.4,no 10-K while in index,several name matches,2021-09-20,2024-02-01,Ceridian,
+CDNS,813672,CADENCE DESIGN SYSTEMS INC,auto,9,9.2,settled,agree: wiki + sec,2017-09-18,,Cadence Design Systems,813672:CADENCE DESIGN SYSTEMS INC:9
+CDW,1402057,CDW Corp,resolution,7,7.2,several complete,agree: wiki + sec,2019-09-23,,CDW,1402057:CDW Corp:7; 929008:WESCO INTERNATIONAL INC:7
+CE,1306830,Celanese Corp,auto,7,6.2,settled,agree: sec + name,2018-12-24,2025-03-24,Celanese,1306830:Celanese Corp:7
+CEG,1004440;1868275,CONSTELLATION ENERGY GROUP INC; Constellation Energy Corp,resolution,6,5.0,"one complete, others partial",agree: wiki + sec,1996-01-02,,Constellation Energy; Constellation Energy Group,1868275:Constellation Energy Corp:5; 1004440:CONSTELLATION ENERGY GROUP INC:1
+CELG,816284,CELGENE CORP /DE/,auto,8,7.9,settled,single: name only,2006-11-06,2019-11-21,Celgene,816284:CELGENE CORP /DE/:8
+CERN,804753,CERNER Corp,auto,11,10.4,settled,single: name only,2010-04-30,2022-06-08,Cerner,804753:CERNER Corp:11
+CF,1324404,"CF Industries Holdings, Inc.",auto,15,14.9,settled,agree: wiki + sec,2008-08-27,,,"1324404:CF Industries Holdings, Inc.:15"
+CFG,759944,CITIZENS FINANCIAL GROUP INC/RI,resolution,11,10.8,several complete,agree: wiki + sec,2016-02-01,,Citizens,"759944:CITIZENS FINANCIAL GROUP INC/RI:11; 24090:CITIZENS, INC.:11; 1075706:CITIZENS HOLDING CO /MS/:9"
+CFN,1457543,CAREFUSION Corp,auto,3,3.2,settled,single: name only,2009-09-01,2015-03-17,Carefusion,1457543:CAREFUSION Corp:3
+CHD,313927,CHURCH & DWIGHT CO INC /DE/,auto,11,10.9,settled,agree: wiki + sec,2015-12-29,,Church & Dwight,313927:CHURCH & DWIGHT CO INC /DE/:11
+CHK,895126,EXPAND ENERGY Corp,auto,7,6.2,settled,single: name only,2006-03-03,2018-03-19,Chesapeake Energy,895126:EXPAND ENERGY Corp:7
+CHRW,1043277,"C. H. ROBINSON WORLDWIDE, INC.",auto,15,14.9,settled,agree: wiki + sec,2007-03-02,,,"1043277:C. H. ROBINSON WORLDWIDE, INC.:15"
+CHTR,1091667,"CHARTER COMMUNICATIONS, INC. /MO/",auto,10,10.2,settled,agree: wiki + sec,2016-09-08,,Charter Communications,"1091667:CHARTER COMMUNICATIONS, INC. /MO/:10"
+CI,701221;1739940,Cigna Holding Co; Cigna Group,resolution,15,14.9,incomplete 10-K history,agree: wiki + sec,1996-01-02,,,1739940:Cigna Group:8
+CIEN,,,"agreed, no 10-K while in index",0,0.8,no 10-K while in index,agree: wiki + sec,2026-02-09,,Ciena,
+CINF,20286,CINCINNATI FINANCIAL CORP,auto,15,14.9,settled,agree: wiki + sec,1997-12-18,,,20286:CINCINNATI FINANCIAL CORP:15
+CL,21665,COLGATE PALMOLIVE CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,21665:COLGATE PALMOLIVE CO:15
+CLF,764065,CLEVELAND-CLIFFS INC.,auto,3,2.3,settled,agree: sec + name,2009-12-21,2014-04-02,Cliffs Natural Resources,764065:CLEVELAND-CLIFFS INC.:3
+CLX,21076,CLOROX CO /DE/,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,21076:CLOROX CO /DE/:15
+CMA,28412,COMERICA INC,auto,13,12.5,settled,single: name only,1996-01-02,2024-06-24,Comerica,28412:COMERICA INC:13
+CMCSA,1166691,COMCAST CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,1166691:COMCAST CORP:15
+CMCSK,1166691,COMCAST CORP,resolution,0,0.2,no candidate,none,2015-09-21,2015-12-14,Comcast Class K Special; Comcast Series K,
+CME,1156375,CME GROUP INC.,auto,15,14.9,settled,agree: wiki + sec,2006-08-11,,,1156375:CME GROUP INC.:15
+CMG,1058090,CHIPOTLE MEXICAN GRILL INC,auto,15,14.9,settled,agree: wiki + sec,2011-04-28,,Chipotle Mexican Grill,1058090:CHIPOTLE MEXICAN GRILL INC:15
+CMI,26172,CUMMINS INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,26172:CUMMINS INC:15
+CMS,811156,CMS ENERGY CORP,auto,15,14.9,settled,agree: wiki + sec,1999-05-03,,,811156:CMS ENERGY CORP:15
+CNC,1071739,CENTENE CORP,auto,10,10.7,settled,agree: wiki + sec,2016-03-30,,Centene Corporation,1071739:CENTENE CORP:10
+CNP,1130310,CENTERPOINT ENERGY INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,1130310:CENTERPOINT ENERGY INC:15
+CNX,1070412,CNX Resources Corp,auto,5,4.2,settled,agree: sec + name,2006-06-28,2016-03-04,Consol Energy,1070412:CNX Resources Corp:5
+COF,927628,CAPITAL ONE FINANCIAL CORP,auto,15,14.9,settled,agree: wiki + sec,1998-07-01,,,927628:CAPITAL ONE FINANCIAL CORP:15
+COG,858470,Coterra Energy Inc.,auto,10,9.8,settled,single: name only,2008-06-23,2021-10-04,Cabot Oil & Gas,858470:Coterra Energy Inc.:10
+COHR,820318,COHERENT CORP.,auto,1,0.7,settled,agree: wiki + sec,2026-03-23,,Coherent Corp.,820318:COHERENT CORP.:1
+COIN,1679788,"Coinbase Global, Inc.",auto,1,1.5,settled,agree: wiki + sec,2025-05-19,,Coinbase,"1679788:Coinbase Global, Inc.:1"
+COL,1137411,ROCKWELL COLLINS INC,auto,7,6.9,settled,single: name only,2001-07-02,2018-11-27,Rockwell Collins,1137411:ROCKWELL COLLINS INC:7
+COO,711404,"COOPER COMPANIES, INC.",auto,10,10.2,settled,agree: wiki + sec,2016-09-23,,The Cooper Companies,"711404:COOPER COMPANIES, INC.:10"
+COP,1163165,CONOCOPHILLIPS,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,1163165:CONOCOPHILLIPS:15
+COR,1140859,"Cencora, Inc.",auto,4,3.2,settled,agree: wiki + sec,2023-08-30,,,"1140859:Cencora, Inc.:4"
+COST,909832,COSTCO WHOLESALE CORP /NEW,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,909832:COSTCO WHOLESALE CORP /NEW:15
+COTY,1024305,COTY INC.,auto,4,4.0,settled,agree: sec + name,2016-10-03,2020-09-21,Coty,1024305:COTY INC.:4
+COV,1385187,Covidien plc,auto,3,3.1,settled,several name matches,2011-03-01,2015-01-27,Covidien,1385187:Covidien plc:3
+CPAY,1175454,"CORPAY, INC.",auto,2,2.7,settled,agree: wiki + sec,2024-03-25,,,"1175454:CORPAY, INC.:2"
+CPB,16732,CAMPBELL'S Co,auto,14,14.5,settled,agree: sec + name,1996-01-02,2026-06-22,Campbell's,16732:CAMPBELL'S Co:14
+CPGX,1629995,"Columbia Pipeline Group, Inc.",auto,1,1.0,settled,single: name only,2015-07-02,2016-07-01,Columbia Pipeline Group,"1629995:Columbia Pipeline Group, Inc.:1"
+CPRI,1530721,Capri Holdings Ltd,auto,4,4.4,settled,agree: sec + name,2016-01-04,2020-05-12,Capri Holdings,1530721:Capri Holdings Ltd:4
+CPRT,900075,COPART INC,auto,9,8.4,settled,agree: wiki + sec,2018-07-02,,Copart,900075:COPART INC:9
+CPT,906345,CAMDEN PROPERTY TRUST,auto,4,4.6,settled,agree: wiki + sec,2022-04-04,,Camden Property Trust,906345:CAMDEN PROPERTY TRUST:4
+CPWR,,,unresolved,0,0.0,no 10-K while in index,conflict: sec vs name,1999-01-04,2012-01-03,Compuware,
+CRH,849395,CRH PUBLIC LTD CO,auto,1,0.9,settled,agree: wiki + sec,2025-12-22,,CRH,849395:CRH PUBLIC LTD CO:1
+CRL,1100682,"CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",auto,5,5.5,settled,agree: wiki + sec,2021-05-14,,Charles River Laboratories,"1100682:CHARLES RIVER LABORATORIES INTERNATIONAL, INC.:5"
+CRM,1108524,"Salesforce, Inc.",auto,15,14.9,settled,agree: wiki + sec,2008-09-15,,Salesforce,"1108524:Salesforce, Inc.:15"
+CRWD,1535527,"CrowdStrike Holdings, Inc.",auto,2,2.4,settled,agree: wiki + sec,2024-06-24,,CrowdStrike,"1535527:CrowdStrike Holdings, Inc.:2"
+CSCO,858877,"CISCO SYSTEMS, INC.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"858877:CISCO SYSTEMS, INC.:15"
+CSGP,1057352,"COSTAR GROUP, INC.",auto,4,4.2,settled,agree: wiki + sec,2022-09-19,,CoStar Group,"1057352:COSTAR GROUP, INC.:4"
+CSRA,1646383,CSRA Inc.,auto,2,2.3,settled,several name matches,2015-11-30,2018-04-04,CSRA,1646383:CSRA Inc.:2
+CSX,277948,CSX CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,277948:CSX CORP:15
+CTAS,723254,CINTAS CORP,auto,15,14.9,settled,agree: wiki + sec,2001-03-01,,,723254:CINTAS CORP:15
+CTL,18926,"Lumen Technologies, Inc.",resolution,9,8.7,no candidate,none,1999-03-25,2020-09-18,,
+CTLT,1596783,"Catalent, Inc.",auto,4,4.3,settled,single: name only,2020-09-21,2024-12-23,Catalent,"1596783:Catalent, Inc.:4"
+CTRA,858470,Coterra Energy Inc.,auto,5,4.6,settled,single: name only,2021-10-04,2026-05-07,Coterra Energy,858470:Coterra Energy Inc.:5
+CTSH,1058290,COGNIZANT TECHNOLOGY SOLUTIONS CORP,auto,15,14.9,settled,agree: wiki + sec,2006-11-17,,,1058290:COGNIZANT TECHNOLOGY SOLUTIONS CORP:15
+CTVA,1755672,"Corteva, Inc.",auto,7,7.5,settled,agree: sec + name,2019-06-03,,Corteva,"1755672:Corteva, Inc.:7"
+CTXS,877890,CITRIX SYSTEMS INC,auto,11,10.8,settled,single: name only,1999-12-01,2022-10-03,Citrix Systems,877890:CITRIX SYSTEMS INC:11
+CVC,1053112,CABLEVISION SYSTEMS CORP /NY,resolution,5,4.5,several complete,several name matches,2010-12-20,2016-06-21,Cablevision; Cablevision Systems,1053112:CABLEVISION SYSTEMS CORP /NY:5; 784681:CSC HOLDINGS LLC:5
+CVH,1054833,COVENTRY HEALTH CARE INC,auto,2,1.3,settled,single: name only,2005-08-30,2013-05-07,Coventry Health Care,1054833:COVENTRY HEALTH CARE INC:2
+CVNA,1690820,CARVANA CO.,auto,1,0.9,settled,agree: wiki + sec,2025-12-22,,Carvana,1690820:CARVANA CO.:1
+CVS,64803,CVS HEALTH Corp,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,64803:CVS HEALTH Corp:15
+CVX,93410,CHEVRON CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,93410:CHEVRON CORP:15
+CXO,1358071,CONCHO RESOURCES INC,auto,5,4.9,settled,several name matches,2016-02-22,2021-01-21,Concho Resources,1358071:CONCHO RESOURCES INC:5
+CZR,1590895,"Caesars Entertainment, Inc.",auto,4,4.5,settled,agree: sec + name,2021-03-22,2025-09-22,Caesars Entertainment,"1590895:Caesars Entertainment, Inc.:4"
+D,715957,"DOMINION ENERGY, INC",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"715957:DOMINION ENERGY, INC:15"
+DAL,27904,"DELTA AIR LINES, INC.",auto,13,13.2,settled,agree: wiki + sec,2013-09-11,,Delta Air Lines,"27904:DELTA AIR LINES, INC.:13"
+DASH,1792789,"DoorDash, Inc.",auto,1,1.7,settled,agree: wiki + sec,2025-03-24,,DoorDash,"1792789:DoorDash, Inc.:1"
+DAY,1725057,"Dayforce, Inc.",auto,2,2.0,settled,several name matches,2024-02-01,2026-02-09,Dayforce,"1725057:Dayforce, Inc.:2"
+DD,30554;1666700,"EIDP, Inc.; DuPont de Nemours, Inc.",resolution,20,13.1,incomplete 10-K history,agree: wiki + sec,1996-01-02,,DuPont,"1666700:DuPont de Nemours, Inc.:7"
+DDOG,1561550,"Datadog, Inc.",auto,1,1.4,settled,agree: wiki + sec,2025-07-09,,Datadog,"1561550:Datadog, Inc.:1"
+DE,315189,DEERE & CO,auto,14,14.9,settled,agree: wiki + sec,1996-01-02,,,315189:DEERE & CO:14
+DECK,910521,DECKERS OUTDOOR CORP,auto,3,2.7,settled,agree: wiki + sec,2024-03-18,,Deckers Brands,910521:DECKERS OUTDOOR CORP:3
+DELL,826083;1571996,DELL INC; Dell Technologies Inc.,resolution,4,4.0,incomplete 10-K history,agree: wiki + sec,1996-09-06,,Dell; Dell Technologies,1571996:Dell Technologies Inc.:2; 826083:DELL INC:2
+DF,931336,DEAN FOODS CO,auto,2,1.4,settled,several name matches,2006-04-03,2013-05-24,Dean Foods,931336:DEAN FOODS CO:2
+DFS,1393612,Discover Financial Services,resolution,14,13.4,no candidate,none,2007-07-02,2025-05-19,Discover Financial,
+DG,29534,DOLLAR GENERAL CORP,auto,14,14.0,settled,agree: wiki + sec,2012-12-03,,Dollar General,29534:DOLLAR GENERAL CORP:14
+DGX,1022079,QUEST DIAGNOSTICS INC,auto,15,14.9,settled,agree: wiki + sec,2002-12-12,,,1022079:QUEST DIAGNOSTICS INC:15
+DHI,882184,HORTON D R INC /DE/,auto,15,14.9,settled,agree: wiki + sec,2005-07-05,,,882184:HORTON D R INC /DE/:15
+DHR,313616,DANAHER CORP /DE/,auto,15,14.9,settled,agree: wiki + sec,1998-11-18,,,313616:DANAHER CORP /DE/:15
+DIS,1001039;1744489,TWDC Enterprises 18 Corp.; Walt Disney Co,resolution,15,14.9,incomplete 10-K history,agree: wiki + sec,1996-01-02,,,1744489:Walt Disney Co:8
+DISCA,1437107,"Warner Bros. Discovery, Inc.",auto,11,10.3,settled,several name matches,2010-03-01,2022-04-11,"Discovery, Inc.","1437107:Warner Bros. Discovery, Inc.:11"
+DISCK,1437107,"Warner Bros. Discovery, Inc.",auto,8,7.7,settled,several name matches,2014-08-07,2022-04-11,"Discovery Communications; Discovery, Inc.","1437107:Warner Bros. Discovery, Inc.:8"
+DISH,1001082,DISH Network CORP,auto,6,6.3,settled,several name matches,2017-03-13,2023-06-20,Dish Network,1001082:DISH Network CORP:6
+DLR,1297996,"DIGITAL REALTY TRUST, INC.",auto,10,10.5,settled,agree: wiki + sec,2016-05-18,,Digital Realty,"1297996:DIGITAL REALTY TRUST, INC.:10"
+DLTR,935703,"DOLLAR TREE, INC.",auto,15,14.9,settled,agree: wiki + sec,2011-12-19,,Dollar Tree,"935703:DOLLAR TREE, INC.:15"
+DNB,1115222,DUN & BRADSTREET CORP/NW,resolution,6,5.3,several complete,several name matches,2008-12-02,2017-04-05,Dun & Bradstreet,1115222:DUN & BRADSTREET CORP/NW:6; 1059556:MOODYS CORP /DE/:6; 30419:DEX ONE Corp:2
+DNR,945764,DENBURY INC,auto,4,3.2,settled,single: name only,2009-04-02,2015-03-23,Denbury Resources,945764:DENBURY INC:4
+DO,949039,"DIAMOND OFFSHORE DRILLING, INC.",auto,5,4.8,settled,several name matches,2009-02-26,2016-10-03,Diamond Offshore Drilling,"949039:DIAMOND OFFSHORE DRILLING, INC.:5"
+DOC,765880,"HEALTHPEAK PROPERTIES, INC.",auto,2,2.7,settled,agree: wiki + sec,2024-03-04,,,"765880:HEALTHPEAK PROPERTIES, INC.:2"
+DOV,29905,DOVER Corp,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,29905:DOVER Corp:15
+DOW,29915;1751788,DOW CHEMICAL CO /DE/; DOW INC.,resolution,20,13.3,"one complete, others partial",agree: wiki + sec,1996-01-02,,Dow; Dow Chemical Company,29915:DOW CHEMICAL CO /DE/:13; 1751788:DOW INC.:7
+DPZ,1286681,DOMINOS PIZZA INC,auto,6,6.5,settled,agree: wiki + sec,2020-05-12,,Domino's Pizza,1286681:DOMINOS PIZZA INC:6
+DRE,783280,DUKE REALTY CORP,auto,5,5.2,settled,several name matches,2017-07-26,2022-10-03,Duke Realty,783280:DUKE REALTY CORP:5
+DRI,940944,DARDEN RESTAURANTS INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,940944:DARDEN RESTAURANTS INC:15
+DTE,936340,DTE ENERGY CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,936340:DTE ENERGY CO:15
+DTV,1465112,DIRECTV,auto,4,3.6,settled,several name matches,2006-12-04,2015-07-27,DirecTV,1465112:DIRECTV:4
+DUK,1326160,Duke Energy CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,1326160:Duke Energy CORP:15
+DVA,927066,DAVITA INC.,auto,15,14.9,settled,agree: wiki + sec,2008-07-31,,,927066:DAVITA INC.:15
+DVN,1090012,DEVON ENERGY CORP/DE,auto,15,14.9,settled,agree: wiki + sec,2000-08-30,,,1090012:DEVON ENERGY CORP/DE:15
+DWDP,1666700,"DuPont de Nemours, Inc.",resolution,2,1.8,no candidate,none,2017-09-01,2019-06-03,DuPont,
+DXC,23082;1688568,COMPUTER SCIENCES CORP; DXC Technology Co,resolution,11,10.4,incomplete 10-K history,agree: sec + name,1996-01-02,2023-10-02,DXC Technology,1688568:DXC Technology Co:6
+DXCM,1093557,DEXCOM INC,auto,6,6.5,settled,agree: wiki + sec,2020-05-12,,Dexcom,1093557:DEXCOM INC:6
+EA,712515,ELECTRONIC ARTS INC.,auto,15,14.6,settled,single: name only,2002-07-22,2026-08-05,Electronic Arts,712515:ELECTRONIC ARTS INC.:15
+EBAY,1065088,EBAY INC,auto,15,14.9,settled,agree: wiki + sec,2002-07-22,,,1065088:EBAY INC:15
+ECHO,,,"agreed, no 10-K while in index",0,0.4,no 10-K while in index,agree: wiki + sec,2026-06-24,,,
+ECL,31462,ECOLAB INC.,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,31462:ECOLAB INC.:15
+ED,1047862,CONSOLIDATED EDISON INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,1047862:CONSOLIDATED EDISON INC:15
+EFX,33185,EQUIFAX INC,auto,15,14.9,settled,agree: wiki + sec,1997-06-19,,,33185:EQUIFAX INC:15
+EG,1095073,"EVEREST GROUP, LTD.",auto,3,3.4,settled,agree: wiki + sec,2023-07-10,,,"1095073:EVEREST GROUP, LTD.:3"
+EIX,827052,EDISON INTERNATIONAL,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,827052:EDISON INTERNATIONAL:15
+EL,1001250,ESTEE LAUDER COMPANIES INC,auto,15,14.9,settled,agree: wiki + sec,2006-01-05,,,1001250:ESTEE LAUDER COMPANIES INC:15
+ELV,1156039,"Elevance Health, Inc.",auto,4,4.4,settled,agree: wiki + sec,2022-06-28,,,"1156039:Elevance Health, Inc.:4"
+EMC,790070,EMC CORP,auto,5,4.7,settled,several name matches,1996-03-28,2016-09-07,EMC Corporation,790070:EMC CORP:5
+EME,105634,"EMCOR Group, Inc.",auto,1,1.2,settled,agree: wiki + sec,2025-09-22,,Emcor,"105634:EMCOR Group, Inc.:1"
+EMN,915389,EASTMAN CHEMICAL CO,auto,14,13.8,settled,agree: sec + name,1996-01-02,2025-11-04,Eastman Chemical Co.,915389:EASTMAN CHEMICAL CO:14
+EMR,32604,EMERSON ELECTRIC CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,32604:EMERSON ELECTRIC CO:15
+ENDP,1593034,Endo International plc,auto,3,2.1,settled,single: name only,2015-01-27,2017-03-02,Endo International,1593034:Endo International plc:3
+ENPH,1463101,"Enphase Energy, Inc.",auto,5,4.7,settled,agree: sec + name,2021-01-07,2025-09-22,Enphase Energy,"1463101:Enphase Energy, Inc.:5"
+EOG,821189,EOG RESOURCES INC,auto,15,14.9,settled,agree: wiki + sec,2000-11-02,,,821189:EOG RESOURCES INC:15
+EP,1066107,EL PASO LLC,resolution,1,0.4,several complete,conflict: sec vs name,1999-10-26,2012-05-25,El Paso Corporation,1066107:EL PASO LLC:1; 887396:EMPIRE PETROLEUM CORP:1
+EPAM,1352010,"EPAM Systems, Inc.",auto,5,4.5,settled,agree: sec + name,2021-12-14,2026-06-02,EPAM Systems,"1352010:EPAM Systems, Inc.:5"
+EQIX,1101239,EQUINIX INC,auto,11,11.7,settled,agree: wiki + sec,2015-03-23,,Equinix,1101239:EQUINIX INC:11
+EQR,906107,VIVMARK RESIDENTIAL,resolution,15,14.6,no candidate,none,2001-12-03,2026-08-18,,
+EQT,33213,EQT Corp,auto,11,11.0,settled,agree: wiki + sec,2008-12-19,,EQT Corporation,33213:EQT Corp:11
+ERIE,922621,ERIE INDEMNITY CO,auto,2,2.2,settled,agree: wiki + sec,2024-09-23,,Erie Indemnity,922621:ERIE INDEMNITY CO:2
+ES,72741,EVERSOURCE ENERGY,auto,15,14.9,settled,agree: wiki + sec,2009-03-17,,,72741:EVERSOURCE ENERGY:15
+ESRX,885721;1532063,EXPRESS SCRIPTS INC; Express Scripts Holding Co.,resolution,7,7.0,"one complete, others partial",several name matches,2003-09-26,2018-12-21,Express Scripts,1532063:Express Scripts Holding Co.:6; 885721:EXPRESS SCRIPTS INC:1
+ESS,920522,"ESSEX PROPERTY TRUST, INC.",auto,12,12.6,settled,agree: wiki + sec,2014-04-02,,Essex Property Trust,"920522:ESSEX PROPERTY TRUST, INC.:12"
+ESV,314808,Valaris Ltd,auto,4,3.7,settled,several name matches,2012-07-31,2016-03-30,Ensco; Ensco plc,314808:Valaris Ltd:4
+ETFC,1015780,E TRADE FINANCIAL CORP,auto,9,8.8,settled,single: name only,2004-04-01,2020-10-07,E-Trade,1015780:E TRADE FINANCIAL CORP:9
+ETN,1551182,Eaton Corp plc,auto,14,14.9,settled,agree: wiki + sec,1996-01-02,,,1551182:Eaton Corp plc:14
+ETR,65984,ENTERGY CORP /DE/,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,65984:ENTERGY CORP /DE/:15
+ETSY,1370637,ETSY INC,auto,4,4.0,settled,agree: sec + name,2020-09-21,2024-09-23,Etsy,1370637:ETSY INC:4
+EVHC,1678531,Envision Healthcare Corp,auto,2,1.9,settled,several name matches,2016-12-02,2018-10-11,Envision Healthcare,1678531:Envision Healthcare Corp:2
+EVRG,1711269,"Evergy, Inc.",auto,8,8.5,settled,agree: wiki + sec,2018-06-05,,Evergy,"1711269:Evergy, Inc.:8"
+EW,1099800,Edwards Lifesciences Corp,auto,15,14.9,settled,agree: wiki + sec,2011-04-01,,Edwards Lifesciences,1099800:Edwards Lifesciences Corp:15
+EXC,1109357,EXELON CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,1109357:EXELON CORP:15
+EXE,895126,EXPAND ENERGY Corp,auto,1,1.7,settled,agree: wiki + sec,2025-03-24,,Expand Energy,895126:EXPAND ENERGY Corp:1
+EXPD,746515,EXPEDITORS INTERNATIONAL OF WASHINGTON INC,auto,15,14.9,settled,agree: wiki + sec,2007-10-10,,,746515:EXPEDITORS INTERNATIONAL OF WASHINGTON INC:15
+EXPE,1324424,"Expedia Group, Inc.",auto,15,14.9,settled,agree: wiki + sec,2007-10-02,,Expedia,"1324424:Expedia Group, Inc.:15"
+EXR,1289490,Extra Space Storage Inc.,auto,11,10.9,settled,agree: wiki + sec,2016-01-19,,Extra Space Storage,1289490:Extra Space Storage Inc.:11
+F,37996,FORD MOTOR CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,37996:FORD MOTOR CO:15
+FANG,1539838,"Diamondback Energy, Inc.",auto,8,8.0,settled,agree: wiki + sec,2018-12-03,,Diamondback Energy,"1539838:Diamondback Energy, Inc.:8"
+FAST,815556,FASTENAL CO,auto,15,14.9,settled,agree: wiki + sec,2008-09-15,,Fastenal,815556:FASTENAL CO:15
+FB,1326801,"Meta Platforms, Inc.",auto,9,8.5,settled,single: name only,2013-12-23,2022-06-09,Facebook,"1326801:Meta Platforms, Inc.:9"
+FBHS,1519751,"Fortune Brands Innovations, Inc.",auto,6,6.5,settled,single: name only,2016-06-24,2022-12-19,Fortune Brands Home & Security,"1519751:Fortune Brands Innovations, Inc.:6"
+FCPT,,,unresolved,0,0.0,no 10-K while in index,single: sec ticker only,2015-11-10,2015-11-17,,
+FCX,831259,FREEPORT-MCMORAN INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,831259:FREEPORT-MCMORAN INC:15
+FDO,34408,FAMILY DOLLAR STORES INC,resolution,3,3.5,no 10-K while in index,several name matches,2001-08-06,2015-07-07,Family Dollar,
+FDS,1013237,FACTSET RESEARCH SYSTEMS INC,auto,5,4.9,settled,agree: wiki + sec,2021-12-20,,FactSet,1013237:FACTSET RESEARCH SYSTEMS INC:5
+FDX,1048911,FEDEX CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,1048911:FEDEX CORP:15
+FDXF,2082247,"FedEx Freight Holding Company, Inc.",auto,1,0.5,settled,agree: wiki + sec,2026-06-01,,FedEx Freight,"2082247:FedEx Freight Holding Company, Inc.:1"
+FE,1031296,FIRSTENERGY CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,1031296:FIRSTENERGY CORP:15
+FERG,,,"agreed, no 10-K while in index",0,0.3,no 10-K while in index,agree: wiki + sec,2026-08-05,,Ferguson Enterprises,
+FFIV,1048695,"F5, INC.",auto,15,14.9,settled,agree: wiki + sec,2010-12-20,,F5 Networks,"1048695:F5, INC.:15"
+FHN,36966,FIRST HORIZON CORP,auto,2,1.5,settled,agree: sec + name,2002-05-06,2013-06-24,First Horizon,36966:FIRST HORIZON CORP:2
+FI,798354,FISERV INC,resolution,2,2.4,no candidate,none,2023-06-07,2025-11-11,,
+FICO,814547,FAIR ISAAC CORP,auto,4,3.7,settled,agree: wiki + sec,2023-03-20,,Fair Isaac,814547:FAIR ISAAC CORP:4
+FII,1056288,"FEDERATED HERMES, INC.",auto,1,1.0,settled,several name matches,2003-04-16,2013-01-02,Federated Investors,"1056288:FEDERATED HERMES, INC.:1"
+FIS,1136893,"Fidelity National Information Services, Inc.",auto,15,14.9,settled,agree: wiki + sec,2006-11-10,,,"1136893:Fidelity National Information Services, Inc.:15"
+FISV,798354,FISERV INC,auto,13,12.5,settled,agree: wiki + sec,2001-04-02,,,798354:FISERV INC:13
+FITB,35527,FIFTH THIRD BANCORP,auto,15,14.9,settled,agree: wiki + sec,1996-03-08,,,35527:FIFTH THIRD BANCORP:15
+FIX,1035983,COMFORT SYSTEMS USA INC,auto,1,0.9,settled,agree: wiki + sec,2025-12-22,,Comfort Systems USA,1035983:COMFORT SYSTEMS USA INC:1
+FL,850209,"FOOT LOCKER, INC.",auto,3,3.3,settled,single: name only,2016-04-04,2019-08-09,Foot Locker,"850209:FOOT LOCKER, INC.:3"
+FLEX,,,"agreed, no 10-K while in index",0,0.4,no 10-K while in index,agree: wiki + sec,2026-06-22,,Flex Ltd.,
+FLIR,354908,"Teledyne FLIR, LLC",auto,10,9.4,settled,single: name only,2009-01-02,2021-05-14,FLIR Systems,"354908:Teledyne FLIR, LLC:10"
+FLR,1124198,FLUOR CORP,auto,8,7.4,settled,agree: sec + name,2000-12-22,2019-06-03,Fluor Corporation,1124198:FLUOR CORP:8
+FLS,30625,FLOWSERVE CORP,auto,10,9.2,settled,agree: sec + name,2008-10-02,2021-03-22,Flowserve,30625:FLOWSERVE CORP:10
+FLT,1175454,"CORPAY, INC.",auto,6,5.8,settled,single: name only,2018-06-20,2024-03-25,FleetCor Technologies,"1175454:CORPAY, INC.:6"
+FMC,37785,FMC CORP,auto,14,13.2,settled,agree: sec + name,2009-08-19,2025-03-24,FMC Corporation,37785:FMC CORP:14
+FOSL,883569,"Fossil Group, Inc.",auto,3,3.8,settled,agree: sec + name,2012-04-04,2016-01-05,Fossil Group,"883569:Fossil Group, Inc.:3"
+FOX,1308161;1754301,"TWENTY-FIRST CENTURY FOX, INC.; Fox Corp",resolution,11,11.2,incomplete 10-K history,agree: wiki + sec,2015-09-21,,Fox Corporation; Twenty-First Century Fox Class B,"1754301:Fox Corp:8; 1308161:TWENTY-FIRST CENTURY FOX, INC.:3"
+FOXA,1308161;1754301,"TWENTY-FIRST CENTURY FOX, INC.; Fox Corp",resolution,15,14.9,incomplete 10-K history,agree: wiki + sec,2004-12-20,,Fox Corporation,1754301:Fox Corp:8
+FRC,,,no SEC filings,0,4.3,no 10-K while in index,several name matches,2019-01-02,2023-05-04,First Republic Bank,
+FRT,34903,FEDERAL REALTY INVESTMENT TRUST,auto,11,10.8,settled,agree: wiki + sec,2016-02-01,,Federal Realty Investment Trust,34903:FEDERAL REALTY INVESTMENT TRUST:11
+FRX,38074,"Forest Laboratories, LLC",auto,3,2.5,settled,several name matches,2000-11-22,2014-07-01,Forest Laboratories,"38074:Forest Laboratories, LLC:3"
+FSLR,1274494,"FIRST SOLAR, INC.",auto,10,9.1,settled,agree: wiki + sec,2009-10-16,,First Solar,"1274494:FIRST SOLAR, INC.:10"
+FTI,1135152;1681459,FMC TECHNOLOGIES INC; TechnipFMC plc,resolution,9,9.1,incomplete 10-K history,agree: sec + name,2009-06-05,2021-02-12,FMC Technologies; TechnipFMC,1135152:FMC TECHNOLOGIES INC:5; 1681459:TechnipFMC plc:4
+FTNT,1262039,"Fortinet, Inc.",auto,8,8.1,settled,agree: wiki + sec,2018-10-11,,Fortinet,"1262039:Fortinet, Inc.:8"
+FTR,20520,"Frontier Communications Parent, Inc.",auto,6,5.2,settled,single: name only,2001-02-27,2017-03-20,Frontier Communications,"20520:Frontier Communications Parent, Inc.:6"
+FTV,1659166,Fortive Corp,auto,10,10.4,settled,agree: wiki + sec,2016-07-05,,Fortive Corp,1659166:Fortive Corp:10
+GAS,1004155,SOUTHERN CO GAS,auto,5,4.5,settled,single: name only,2011-12-13,2016-07-01,AGL Resources; AGL Resources.; Nicor Gas,1004155:SOUTHERN CO GAS:5
+GD,40533,GENERAL DYNAMICS CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,40533:GENERAL DYNAMICS CORP:15
+GDDY,1609711,GoDaddy Inc.,auto,2,2.4,settled,agree: wiki + sec,2024-06-24,,GoDaddy,1609711:GoDaddy Inc.:2
+GE,40545,GENERAL ELECTRIC CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,40545:GENERAL ELECTRIC CO:15
+GEHC,1932393,GE HealthCare Technologies Inc.,auto,4,3.9,settled,agree: wiki + sec,2023-01-04,,GE HealthCare,1932393:GE HealthCare Technologies Inc.:4
+GEN,849399,Gen Digital Inc.,auto,4,4.0,settled,agree: wiki + sec,2022-11-08,,,849399:Gen Digital Inc.:4
+GEV,1996810,GE Vernova Inc.,auto,2,2.6,settled,agree: wiki + sec,2024-04-02,,GE Vernova,1996810:GE Vernova Inc.:2
+GGP,1496048,Brookfield Property REIT Inc.,auto,5,4.7,settled,several name matches,2013-12-10,2018-08-28,GGP Inc.; General Growth Properties,1496048:Brookfield Property REIT Inc.:5
+GHC,104889,Graham Holdings Co,resolution,3,2.7,several complete,agree: sec + name,2007-12-31,2014-09-22,Graham Holdings,716314:GRAHAM CORP:3; 104889:Graham Holdings Co:3
+GILD,882095,"GILEAD SCIENCES, INC.",auto,15,14.9,settled,agree: wiki + sec,2004-07-01,,,"882095:GILEAD SCIENCES, INC.:15"
+GIS,40704,GENERAL MILLS INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,40704:GENERAL MILLS INC:15
+GL,320335,GLOBE LIFE INC.,auto,7,7.3,settled,agree: wiki + sec,2019-08-08,,,320335:GLOBE LIFE INC.:7
+GLW,24741,CORNING INC /NY,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,24741:CORNING INC /NY:15
+GM,1467858,General Motors Co,resolution,13,13.5,"one complete, others partial",agree: wiki + sec,2013-06-07,,General Motors,1467858:General Motors Co:13; 40730:Motors Liquidation Co:7
+GMCR,909954,"KEURIG GREEN MOUNTAIN, INC.",auto,2,1.9,settled,single: name only,2014-03-24,2016-03-03,Keurig Green Mountain,"909954:KEURIG GREEN MOUNTAIN, INC.:2"
+GME,1326380,GameStop Corp.,auto,5,4.3,settled,agree: sec + name,2007-12-14,2016-04-25,GameStop,1326380:GameStop Corp.:5
+GNRC,1474735,GENERAC HOLDINGS INC.,auto,5,5.7,settled,agree: wiki + sec,2021-03-22,,Generac Holdings,1474735:GENERAC HOLDINGS INC.:5
+GNW,1276520,GENWORTH FINANCIAL INC,auto,4,3.9,settled,agree: sec + name,2005-12-02,2015-11-18,Genworth Financial,1276520:GENWORTH FINANCIAL INC:4
+GOOG,1288776;1652044,GOOGLE INC.; Alphabet Inc.,resolution,13,12.6,incomplete 10-K history,agree: wiki + sec,2014-04-03,,,1652044:Alphabet Inc.:11
+GOOGL,1288776;1652044,GOOGLE INC.; Alphabet Inc.,resolution,16,14.9,incomplete 10-K history,agree: wiki + sec,2006-04-03,,Google,1652044:Alphabet Inc.:11; 1288776:GOOGLE INC.:5
+GPC,40987,GENUINE PARTS CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,40987:GENUINE PARTS CO:15
+GPN,1123360,GLOBAL PAYMENTS INC,auto,11,10.6,settled,agree: wiki + sec,2016-04-25,,Global Payments,1123360:GLOBAL PAYMENTS INC:11
+GPS,39911,GAP INC,auto,10,10.1,settled,several name matches,1996-01-02,2022-02-02,Gap,39911:GAP INC:10
+GR,42542,GOODRICH CORP,auto,1,0.6,settled,single: name only,1996-01-02,2012-07-27,Goodrich Corporation,42542:GOODRICH CORP:1
+GRMN,1121788,GARMIN LTD,auto,14,14.0,settled,agree: wiki + sec,2012-12-12,,Garmin,1121788:GARMIN LTD:14
+GS,886982,GOLDMAN SACHS GROUP INC,auto,15,14.9,settled,agree: wiki + sec,2002-07-22,,,886982:GOLDMAN SACHS GROUP INC:15
+GT,42582,GOODYEAR TIRE & RUBBER CO /OH/,auto,8,7.2,settled,agree: sec + name,1996-01-02,2019-02-27,The Goodyear Tire & Rubber Company,42582:GOODYEAR TIRE & RUBBER CO /OH/:8
+GWW,277135,"W.W. GRAINGER, INC.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"277135:W.W. GRAINGER, INC.:15"
+HAL,45012,HALLIBURTON CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,45012:HALLIBURTON CO:15
+HAR,800459,HARMAN INTERNATIONAL INDUSTRIES INC /DE/,resolution,5,5.2,no candidate,none,2006-02-01,2017-03-13,Harman International,
+HAS,46080,"HASBRO, INC.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"46080:HASBRO, INC.:15"
+HBAN,49196,HUNTINGTON BANCSHARES INC /MD/,auto,15,14.9,settled,agree: wiki + sec,1997-08-06,,,49196:HUNTINGTON BANCSHARES INC /MD/:15
+HBI,1359841,Hanesbrands Inc.,auto,6,6.7,settled,single: name only,2015-03-23,2021-12-20,Hanesbrands,1359841:Hanesbrands Inc.:6
+HCA,860730,"HCA Healthcare, Inc.",auto,12,11.8,settled,agree: wiki + sec,2015-01-27,,HCA Holdings,"860730:HCA Healthcare, Inc.:12"
+HCBK,921847,HUDSON CITY BANCORP INC,auto,4,3.8,settled,single: name only,2007-02-15,2015-11-02,Hudson City Bancorp,921847:HUDSON CITY BANCORP INC:4
+HCP,765880,"HEALTHPEAK PROPERTIES, INC.",resolution,8,7.8,no candidate,none,2008-03-31,2019-11-05,,
+HD,354950,"HOME DEPOT, INC.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"354950:HOME DEPOT, INC.:15"
+HES,4447,HESS CORP,auto,14,13.6,settled,single: name only,1996-01-02,2025-07-23,Hess Corporation,4447:HESS CORP:14
+HFC,48039,HollyFrontier Corp,auto,3,3.0,settled,several name matches,2018-06-18,2021-06-04,HollyFrontier,48039:HollyFrontier Corp:3
+HIG,874766,"HARTFORD INSURANCE GROUP, INC.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"874766:HARTFORD INSURANCE GROUP, INC.:15"
+HII,1501585,"HUNTINGTON INGALLS INDUSTRIES, INC.",auto,9,8.9,settled,agree: wiki + sec,2018-01-03,,Huntington Ingalls Industries,"1501585:HUNTINGTON INGALLS INDUSTRIES, INC.:9"
+HLT,1585689,Hilton Worldwide Holdings Inc.,auto,9,9.4,settled,agree: wiki + sec,2017-06-19,,Hilton,1585689:Hilton Worldwide Holdings Inc.:9
+HNZ,46640,Kraft Heinz Foods Co,resolution,1,1.4,no candidate,none,1996-01-02,2013-06-07,Heinz,
+HOG,793952,"HARLEY-DAVIDSON, INC.",auto,9,8.5,settled,agree: sec + name,2000-01-31,2020-06-22,Harley-Davidson,"793952:HARLEY-DAVIDSON, INC.:9"
+HOLX,859737,HOLOGIC INC,auto,10,10.0,settled,single: name only,2016-03-30,2026-04-09,Hologic,859737:HOLOGIC INC:10
+HON,773840,HONEYWELL INTERNATIONAL INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,773840:HONEYWELL INTERNATIONAL INC:15
+HONA,,,"agreed, no 10-K while in index",0,0.4,no 10-K while in index,agree: wiki + sec,2026-06-29,,Honeywell Aerospace,
+HOOD,1783879,"Robinhood Markets, Inc.",auto,1,1.2,settled,agree: wiki + sec,2025-09-22,,Robinhood Markets,"1783879:Robinhood Markets, Inc.:1"
+HOT,316206,"STARWOOD HOTELS & RESORTS WORLDWIDE, LLC",resolution,5,4.7,no 10-K while in index,several name matches,2000-11-17,2016-09-23,Starwood Hotels and Resorts,
+HP,46765,"Helmerich & Payne, Inc.",auto,8,8.4,settled,agree: sec + name,2010-03-01,2020-05-22,Helmerich & Payne,"46765:Helmerich & Payne, Inc.:8"
+HPE,1645590,Hewlett Packard Enterprise Co,auto,11,11.1,settled,agree: wiki + sec,2015-11-02,,Hewlett Packard Enterprise,1645590:Hewlett Packard Enterprise Co:11
+HPQ,47217,HP INC,auto,14,14.9,settled,agree: wiki + sec,1996-01-02,,,47217:HP INC:14
+HRB,12659,H&R BLOCK INC,auto,9,8.7,settled,agree: sec + name,1996-01-02,2020-09-21,H&R Block,12659:H&R BLOCK INC:9
+HRL,48465,HORMEL FOODS CORP /DE/,auto,14,14.9,settled,agree: wiki + sec,2009-03-04,,Hormel Foods,48465:HORMEL FOODS CORP /DE/:14
+HRS,202058,"L3HARRIS TECHNOLOGIES, INC. /DE/",auto,7,7.4,settled,several name matches,2008-09-22,2019-06-01,Harris Corporation,"202058:L3HARRIS TECHNOLOGIES, INC. /DE/:7"
+HSH,,,unresolved,0,0.0,no candidate,none,1996-01-02,2012-06-29,,
+HSIC,1000228,HENRY SCHEIN INC,auto,11,11.7,settled,agree: wiki + sec,2015-03-18,,Henry Schein,1000228:HENRY SCHEIN INC:11
+HSP,1274057,HOSPIRA INC,auto,4,3.7,settled,single: name only,2004-05-03,2015-09-03,Hospira,1274057:HOSPIRA INC:4
+HST,1070750,"HOST HOTELS & RESORTS, INC.",auto,15,14.9,settled,agree: wiki + sec,2007-03-20,,,"1070750:HOST HOTELS & RESORTS, INC.:15"
+HSY,47111,HERSHEY CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,47111:HERSHEY CO:15
+HUBB,48898,HUBBELL INC,auto,3,3.1,settled,agree: wiki + sec,2023-10-18,,Hubbell,48898:HUBBELL INC:3
+HUM,49071,HUMANA INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,49071:HUMANA INC:15
+HWM,4281,Howmet Aerospace Inc.,auto,6,6.6,settled,agree: wiki + sec,2020-04-06,,Howmet Aerospace,4281:Howmet Aerospace Inc.:6
+IBKR,1381197,"Interactive Brokers Group, Inc.",auto,1,1.2,settled,agree: wiki + sec,2025-08-28,,Interactive Brokers,"1381197:Interactive Brokers Group, Inc.:1"
+IBM,51143,INTERNATIONAL BUSINESS MACHINES CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,51143:INTERNATIONAL BUSINESS MACHINES CORP:15
+ICE,1174746;1571949,"Intercontinental Exchange Holdings, Inc.; Intercontinental Exchange, Inc.",resolution,15,14.9,incomplete 10-K history,agree: wiki + sec,2007-09-26,,Intercontinental Exchange,"1571949:Intercontinental Exchange, Inc.:13; 1174746:Intercontinental Exchange Holdings, Inc.:2"
+IDXX,874716,IDEXX LABORATORIES INC /DE,auto,10,9.9,settled,agree: wiki + sec,2017-01-05,,Idexx Laboratories,874716:IDEXX LABORATORIES INC /DE:10
+IEX,832101,IDEX CORP /DE/,auto,7,7.3,settled,agree: wiki + sec,2019-08-09,,IDEX Corporation,832101:IDEX CORP /DE/:7
+IFF,51253,INTERNATIONAL FLAVORS & FRAGRANCES INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,51253:INTERNATIONAL FLAVORS & FRAGRANCES INC:15
+IGT,353944,INTERNATIONAL GAME TECHNOLOGY,auto,2,2.5,settled,several name matches,2001-09-04,2014-06-20,International Game Technology,353944:INTERNATIONAL GAME TECHNOLOGY:2
+ILMN,1110803,"ILLUMINA, INC.",auto,9,8.6,settled,agree: sec + name,2015-11-19,2024-06-24,"Illumina; Illumina, Inc.","1110803:ILLUMINA, INC.:9"
+INCY,879169,INCYTE CORP,auto,9,9.7,settled,agree: wiki + sec,2017-02-28,,Incyte,879169:INCYTE CORP:9
+INFO,1598014,IHS Markit Ltd.,auto,5,4.7,settled,single: name only,2017-06-02,2022-03-02,IHS Markit,1598014:IHS Markit Ltd.:5
+INTC,50863,INTEL CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,50863:INTEL CORP:15
+INTU,896878,INTUIT INC.,auto,15,14.9,settled,agree: wiki + sec,2000-12-11,,,896878:INTUIT INC.:15
+INVH,1687229,Invitation Homes Inc.,auto,4,4.2,settled,agree: wiki + sec,2022-09-19,,Invitation Homes,1687229:Invitation Homes Inc.:4
+IP,51434,INTERNATIONAL PAPER CO /NEW/,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,51434:INTERNATIONAL PAPER CO /NEW/:15
+IPG,51644,"INTERPUBLIC GROUP OF COMPANIES, INC.",resolution,14,13.9,no candidate,none,1996-01-02,2025-11-28,Interpublic Group,
+IPGP,1111928,IPG PHOTONICS CORP,auto,4,4.3,settled,agree: sec + name,2018-03-07,2022-06-21,IPG Photonics,1111928:IPG PHOTONICS CORP:4
+IQV,1478242,IQVIA HOLDINGS INC.,auto,9,9.2,settled,agree: wiki + sec,2017-08-29,,IQVIA,1478242:IQVIA HOLDINGS INC.:9
+IR,1466258;1699150,Trane Technologies plc; Ingersoll Rand Inc.,resolution,24,14.9,"one complete, others partial",agree: wiki + sec,2010-11-17,,Ingersoll Rand; Ingersoll-Rand,1466258:Trane Technologies plc:15; 1699150:Ingersoll Rand Inc.:9
+IRM,1020569,IRON MOUNTAIN INC,auto,15,14.9,settled,agree: wiki + sec,2009-01-06,,,1020569:IRON MOUNTAIN INC:15
+ISRG,1035267,INTUITIVE SURGICAL INC,auto,15,14.9,settled,agree: wiki + sec,2008-06-02,,,1035267:INTUITIVE SURGICAL INC:15
+IT,749251,GARTNER INC,auto,9,9.6,settled,agree: wiki + sec,2017-04-05,,Gartner,749251:GARTNER INC:9
+ITW,49826,ILLINOIS TOOL WORKS INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,49826:ILLINOIS TOOL WORKS INC:15
+IVZ,914208,Invesco Ltd.,auto,15,14.9,settled,agree: wiki + sec,2008-08-21,,,914208:Invesco Ltd.:15
+J,52988,JACOBS SOLUTIONS INC.,auto,7,7.0,settled,agree: wiki + sec,2019-12-10,,,52988:JACOBS SOLUTIONS INC.:7
+JBHT,728535,HUNT J B TRANSPORT SERVICES INC,auto,11,11.4,settled,agree: wiki + sec,2015-07-01,,J.B. Hunt,728535:HUNT J B TRANSPORT SERVICES INC:11
+JBL,898293,JABIL INC,auto,6,5.8,settled,agree: wiki + sec,2001-01-30,,Jabil; Jabil Circuit,898293:JABIL INC:6
+JCI,833444,Johnson Controls International plc,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,833444:Johnson Controls International plc:15
+JCP,1166126,"Old COPPER Company, Inc.",resolution,2,1.9,no candidate,none,1996-01-02,2013-12-02,,
+JEC,52988,JACOBS SOLUTIONS INC.,auto,8,7.9,settled,several name matches,2007-10-26,2019-12-10,Jacobs Engineering Group,52988:JACOBS SOLUTIONS INC.:8
+JEF,96223,Jefferies Financial Group Inc.,auto,8,7.7,settled,agree: sec + name,2007-08-27,2019-09-26,Jefferies Financial Group,96223:Jefferies Financial Group Inc.:8
+JKHY,779152,JACK HENRY & ASSOCIATES INC,auto,8,8.0,settled,agree: wiki + sec,2018-11-13,,Jack Henry & Associates,779152:JACK HENRY & ASSOCIATES INC:8
+JNJ,200406,JOHNSON & JOHNSON,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,200406:JOHNSON & JOHNSON:15
+JNPR,1043604,JUNIPER NETWORKS INC,auto,14,13.5,settled,single: name only,2006-06-02,2025-07-09,Juniper Networks,1043604:JUNIPER NETWORKS INC:14
+JOY,801898,JOY GLOBAL INC,auto,3,3.8,settled,single: name only,2011-02-28,2015-10-08,Joy Global,801898:JOY GLOBAL INC:3
+JPM,19617,JPMORGAN CHASE & CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,19617:JPMORGAN CHASE & CO:15
+JWN,72333,NORDSTROM INC,auto,9,8.5,settled,single: name only,1996-01-02,2020-06-22,Nordstrom,72333:NORDSTROM INC:9
+K,55067,KELLANOVA,auto,14,13.9,settled,single: name only,1996-01-02,2025-12-11,Kellanova,55067:KELLANOVA:14
+KDP,1418135,Keurig Dr Pepper Inc.,auto,11,10.9,settled,agree: wiki + sec,2008-10-07,,Keurig Dr Pepper,1418135:Keurig Dr Pepper Inc.:11
+KEY,91576,KEYCORP /NEW/,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,91576:KEYCORP /NEW/:15
+KEYS,1601046,"Keysight Technologies, Inc.",auto,8,8.1,settled,agree: wiki + sec,2018-11-06,,Keysight,"1601046:Keysight Technologies, Inc.:8"
+KHC,1637459,Kraft Heinz Co,auto,11,11.4,settled,agree: wiki + sec,2015-07-06,,Kraft Heinz,1637459:Kraft Heinz Co:11
+KIM,879101,KIMCO REALTY CORP,auto,15,14.9,settled,agree: wiki + sec,2006-04-03,,,879101:KIMCO REALTY CORP:15
+KKR,1404912,KKR & Co. Inc.,auto,2,2.4,settled,agree: wiki + sec,2024-06-24,,KKR,1404912:KKR & Co. Inc.:2
+KLAC,319201,KLA CORP,auto,15,14.9,settled,agree: wiki + sec,1997-09-15,,,319201:KLA CORP:15
+KMB,55785,KIMBERLY CLARK CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,55785:KIMBERLY CLARK CORP:15
+KMI,1506307,"KINDER MORGAN, INC.",auto,14,14.5,settled,agree: wiki + sec,2012-05-25,,Kinder Morgan,"1506307:KINDER MORGAN, INC.:14"
+KMX,1170010,CARMAX INC,auto,14,13.8,settled,agree: sec + name,2010-06-28,2025-10-31,CarMax,1170010:CARMAX INC:14
+KO,21344,COCA COLA CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,21344:COCA COLA CO:15
+KORS,1530721,Capri Holdings Ltd,auto,5,4.8,settled,single: name only,2013-11-13,2018-09-19,Michael Kors,1530721:Capri Holdings Ltd:5
+KR,56873,KROGER CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,56873:KROGER CO:15
+KRFT,1545158,"Kraft Foods Group, Inc.",resolution,3,2.8,several complete,several name matches,2012-10-02,2015-07-06,Kraft Foods,"1545158:Kraft Foods Group, Inc.:3; 1103982:Mondelez International, Inc.:3"
+KSS,885639,KOHLS Corp,auto,9,8.7,settled,agree: sec + name,1998-08-14,2020-09-21,Kohl's,885639:KOHLS Corp:9
+KSU,54480,KANSAS CITY SOUTHERN,auto,8,8.6,settled,single: name only,2013-05-24,2021-12-14,Kansas City Southern,54480:KANSAS CITY SOUTHERN:8
+KVUE,1944048,Kenvue Inc.,auto,3,3.3,settled,single: name only,2023-08-25,,Kenvue,1944048:Kenvue Inc.:3
+L,60086,LOEWS CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,60086:LOEWS CORP:15
+LB,701985,"Bath & Body Works, Inc.",resolution,10,9.6,no 10-K while in index,single: sec ticker only,1996-01-02,2021-08-03,,
+LDOS,1336920,"Leidos Holdings, Inc.",resolution,9,9.0,"one complete, others partial",agree: wiki + sec,2009-12-21,,Leidos,"1336920:Leidos Holdings, Inc.:9; 353394:Leidos, Inc.:2"
+LEG,58492,LEGGETT & PLATT INC,auto,10,10.0,settled,single: name only,1999-10-18,2021-12-20,Leggett & Platt,58492:LEGGETT & PLATT INC:10
+LEN,920760,LENNAR CORP /NEW/,auto,15,14.9,settled,agree: wiki + sec,2005-10-04,,,920760:LENNAR CORP /NEW/:15
+LH,920148,LABCORP HOLDINGS INC.,auto,15,14.9,settled,agree: wiki + sec,2004-11-01,,,920148:LABCORP HOLDINGS INC.:15
+LHX,202058,"L3HARRIS TECHNOLOGIES, INC. /DE/",auto,8,7.5,settled,agree: wiki + sec,2019-06-01,,,"202058:L3HARRIS TECHNOLOGIES, INC. /DE/:8"
+LIFE,1073431,Life Technologies Corp,resolution,2,2.1,settled,conflict: sec vs name,2008-11-24,2014-01-24,Life Technologies,1073431:Life Technologies Corp:2
+LII,1069202,LENNOX INTERNATIONAL INC,auto,2,1.9,settled,agree: wiki + sec,2024-12-23,,Lennox International,1069202:LENNOX INTERNATIONAL INC:2
+LIN,1707925,LINDE PLC,auto,8,8.1,settled,agree: wiki + sec,2018-11-06,,,1707925:LINDE PLC:8
+LITE,1633978,Lumentum Holdings Inc.,auto,1,0.7,settled,agree: wiki + sec,2026-03-23,,Lumentum,1633978:Lumentum Holdings Inc.:1
+LKQ,1065696,LKQ CORP,auto,9,9.6,settled,agree: sec + name,2016-05-23,2025-12-22,LKQ Corporation,1065696:LKQ CORP:9
+LLL,1039101,"L3 TECHNOLOGIES, INC.",auto,8,7.5,settled,single: name only,2004-12-01,2019-07-01,L3 Technologies,"1039101:L3 TECHNOLOGIES, INC.:8"
+LLTC,791907,LINEAR TECHNOLOGY CORP /CA/,auto,5,5.2,settled,single: name only,2000-04-03,2017-03-13,Linear Technology,791907:LINEAR TECHNOLOGY CORP /CA/:5
+LLY,59478,ELI LILLY & Co,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,59478:ELI LILLY & Co:15
+LM,704051,"LEGG MASON, INC.",auto,5,4.9,settled,single: name only,2006-04-24,2016-12-02,Legg Mason,"704051:LEGG MASON, INC.:5"
+LMT,936468,LOCKHEED MARTIN CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,936468:LOCKHEED MARTIN CORP:15
+LNC,59558,LINCOLN NATIONAL CORP,auto,12,11.7,settled,agree: sec + name,1996-01-02,2023-09-18,Lincoln National Corporation,59558:LINCOLN NATIONAL CORP:12
+LNT,352541,ALLIANT ENERGY CORP,auto,10,10.4,settled,agree: wiki + sec,2016-07-01,,Alliant Energy Corp,352541:ALLIANT ENERGY CORP:10
+LO,1424847,"LORILLARD, LLC",resolution,4,3.4,no 10-K while in index,single: name only,2008-06-11,2015-06-12,Lorillard Tobacco Company,
+LOW,60667,LOWES COMPANIES INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,60667:LOWES COMPANIES INC:15
+LRCX,707549,LAM RESEARCH CORP,auto,15,14.5,settled,agree: wiki + sec,2012-06-05,,Lam Research,707549:LAM RESEARCH CORP:15
+LSI,703360,LSI CORP,auto,3,2.3,settled,several name matches,1996-01-02,2014-05-07,LSI Corporation,703360:LSI CORP:3
+LULU,1397187,lululemon athletica inc.,auto,3,3.1,settled,agree: wiki + sec,2023-10-18,,Lululemon Athletica,1397187:lululemon athletica inc.:3
+LUMN,18926,"Lumen Technologies, Inc.",auto,3,2.5,settled,agree: sec + name,2020-09-18,2023-03-20,Lumen Technologies,"18926:Lumen Technologies, Inc.:3"
+LUV,92380,SOUTHWEST AIRLINES CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,92380:SOUTHWEST AIRLINES CO:15
+LVLT,794323,"Level 3 Parent, LLC",auto,3,2.9,settled,several name matches,2014-11-05,2017-10-13,Level 3 Communications,"794323:Level 3 Parent, LLC:3"
+LVS,1300514,LAS VEGAS SANDS CORP,auto,7,7.1,settled,agree: wiki + sec,2019-10-03,,Las Vegas Sands,1300514:LAS VEGAS SANDS CORP:7
+LW,1679273,"Lamb Weston Holdings, Inc.",auto,7,7.3,settled,agree: sec + name,2018-12-03,2026-03-23,Lamb Weston,"1679273:Lamb Weston Holdings, Inc.:7"
+LXK,1001288,LEXMARK INTERNATIONAL INC /KY/,resolution,1,0.8,no candidate,none,1999-08-13,2012-10-01,Lexmark,
+LYB,1489393,LyondellBasell Industries N.V.,auto,14,14.2,settled,agree: wiki + sec,2012-09-05,,LyondellBasell,1489393:LyondellBasell Industries N.V.:14
+LYV,1335258,"Live Nation Entertainment, Inc.",auto,7,6.9,settled,agree: wiki + sec,2019-12-23,,Live Nation Entertainment,"1335258:Live Nation Entertainment, Inc.:7"
+M,794367,"Macy's, Inc.",auto,9,8.3,settled,agree: sec + name,1996-01-02,2020-04-06,Macy's,"794367:Macy's, Inc.:9"
+MA,1141391,Mastercard Inc,auto,15,14.9,settled,agree: wiki + sec,2008-07-18,,,1141391:Mastercard Inc:15
+MAA,912595,MID AMERICA APARTMENT COMMUNITIES INC.,resolution,10,10.0,several complete,agree: wiki + sec,2016-12-02,,Mid-America Apartments,"1581776:Mid-America Apartments, L.P.:10; 912595:MID AMERICA APARTMENT COMMUNITIES INC.:10"
+MAC,912242,MACERICH CO,auto,6,6.6,settled,agree: sec + name,2013-05-09,2019-12-23,Macerich,912242:MACERICH CO:6
+MAR,1048286,MARRIOTT INTERNATIONAL INC /MD/,auto,15,14.9,settled,agree: wiki + sec,1998-05-21,,,1048286:MARRIOTT INTERNATIONAL INC /MD/:15
+MAS,62996,MASCO CORP /DE/,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,62996:MASCO CORP /DE/:15
+MAT,63276,MATTEL INC /DE/,auto,8,7.4,settled,agree: sec + name,1996-01-02,2019-06-07,Mattel,63276:MATTEL INC /DE/:8
+MCD,63908,MCDONALDS CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,63908:MCDONALDS CORP:15
+MCHP,827054,MICROCHIP TECHNOLOGY INC,auto,15,14.9,settled,agree: wiki + sec,2007-09-07,,,827054:MICROCHIP TECHNOLOGY INC:15
+MCK,927653,MCKESSON CORP,auto,15,14.9,settled,agree: wiki + sec,1999-01-13,,,927653:MCKESSON CORP:15
+MCO,1059556,MOODYS CORP /DE/,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,1059556:MOODYS CORP /DE/:15
+MDLZ,1103982,"Mondelez International, Inc.",auto,15,14.9,settled,agree: wiki + sec,2007-04-02,,Mondelez,"1103982:Mondelez International, Inc.:15"
+MDT,64670;1613103,MEDTRONIC INC; Medtronic plc,resolution,15,14.9,incomplete 10-K history,agree: wiki + sec,1996-01-02,,,1613103:Medtronic plc:12
+MET,1099219,METLIFE INC,auto,15,14.9,settled,agree: wiki + sec,2000-12-11,,,1099219:METLIFE INC:15
+META,1326801,"Meta Platforms, Inc.",auto,4,4.5,settled,agree: wiki + sec,2022-06-09,,,"1326801:Meta Platforms, Inc.:4"
+MGM,789570,MGM Resorts International,auto,9,9.3,settled,agree: wiki + sec,2017-07-26,,MGM Resorts International,789570:MGM Resorts International:9
+MHK,851968,MOHAWK INDUSTRIES INC,auto,12,12.0,settled,agree: sec + name,2013-12-23,2025-12-22,Mohawk Industries,851968:MOHAWK INDUSTRIES INC:12
+MHS,1170650,MEDCO HEALTH SOLUTIONS INC,auto,1,0.3,settled,single: name only,2003-08-20,2012-04-02,Medco Health Solutions,1170650:MEDCO HEALTH SOLUTIONS INC:1
+MJN,1452575,Mead Johnson Nutrition Co,auto,6,5.5,settled,several name matches,2009-12-21,2017-06-15,Mead Johnson; Mead Johnson Nutrition,1452575:Mead Johnson Nutrition Co:6
+MKC,63754,MCCORMICK & CO INC,auto,15,14.9,settled,agree: wiki + sec,2003-03-21,,,63754:MCCORMICK & CO INC:15
+MKTX,1278021,MARKETAXESS HOLDINGS INC,auto,6,6.2,settled,agree: sec + name,2019-07-01,2025-09-22,MarketAxess,1278021:MARKETAXESS HOLDINGS INC:6
+MLM,916076,MARTIN MARIETTA MATERIALS INC,auto,12,12.4,settled,agree: wiki + sec,2014-07-02,,Martin Marietta,916076:MARTIN MARIETTA MATERIALS INC:12
+MMC,62709,"MARSH & MCLENNAN COMPANIES, INC.",resolution,14,14.0,no candidate,none,1996-01-02,2026-01-14,,
+MMI,1495569,"Motorola Mobility Holdings, Inc",resolution,1,0.4,settled,conflict: sec vs name,2011-01-04,2012-05-22,Motorola Mobility,"1495569:Motorola Mobility Holdings, Inc:1"
+MMM,66740,3M CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,66740:3M CO:15
+MNK,1567892,Keenova Therapeutics plc,auto,3,2.9,settled,several name matches,2014-08-19,2017-07-26,Mallinckrodt,1567892:Keenova Therapeutics plc:3
+MNST,865752,Monster Beverage Corp,auto,14,14.4,settled,agree: wiki + sec,2012-06-29,,Monster Beverage,865752:Monster Beverage Corp:14
+MO,764180,"ALTRIA GROUP, INC.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"764180:ALTRIA GROUP, INC.:15"
+MOH,1179929,"MOLINA HEALTHCARE, INC.",auto,4,4.1,settled,agree: sec + name,2022-03-02,2026-03-23,Molina Healthcare,"1179929:MOLINA HEALTHCARE, INC.:4"
+MOLX,67472,MOLEX INC,auto,2,1.9,settled,single: name only,1999-12-01,2013-12-09,Molex,67472:MOLEX INC:2
+MON,1110783,MONSANTO CO /NEW/,auto,6,6.4,settled,several name matches,2002-08-14,2018-06-07,Monsanto,1110783:MONSANTO CO /NEW/:6
+MOS,1285785,MOSAIC CO,auto,15,14.9,settled,agree: wiki + sec,2011-09-26,,The Mosaic Company,1285785:MOSAIC CO:15
+MPC,1510295,Marathon Petroleum Corp,resolution,15,14.9,"one complete, others partial",agree: wiki + sec,2011-07-01,,Marathon Oil,1510295:Marathon Petroleum Corp:15; 101778:MARATHON OIL CORP:13
+MPWR,1280452,"MONOLITHIC POWER SYSTEMS, INC.",auto,6,5.8,settled,agree: wiki + sec,2021-02-12,,Monolithic Power Systems,"1280452:MONOLITHIC POWER SYSTEMS, INC.:6"
+MRK,310158,"Merck & Co., Inc.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"310158:Merck & Co., Inc.:15"
+MRNA,1682852,"Moderna, Inc.",auto,5,5.3,settled,agree: wiki + sec,2021-07-21,,Moderna,"1682852:Moderna, Inc.:5"
+MRO,101778,MARATHON OIL CORP,auto,13,12.9,settled,several name matches,1996-01-02,2024-11-26,Marathon Oil,101778:MARATHON OIL CORP:13
+MRSH,62709,"MARSH & MCLENNAN COMPANIES, INC.",auto,1,0.9,settled,agree: wiki + sec,2026-01-14,,,"62709:MARSH & MCLENNAN COMPANIES, INC.:1"
+MRVL,,,"agreed, no 10-K while in index",0,0.4,no 10-K while in index,agree: wiki + sec,2026-06-22,,Marvell Technology,
+MS,895421,MORGAN STANLEY,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,895421:MORGAN STANLEY:15
+MSCI,1408198,MSCI Inc.,auto,8,8.6,settled,agree: wiki + sec,2018-04-04,,MSCI,1408198:MSCI Inc.:8
+MSFT,789019,MICROSOFT CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,789019:MICROSOFT CORP:15
+MSI,68505,"Motorola Solutions, Inc.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"68505:Motorola Solutions, Inc.:15"
+MTB,36270,M&T BANK CORP,auto,15,14.9,settled,agree: wiki + sec,2004-02-27,,,36270:M&T BANK CORP:15
+MTCH,891103,"Match Group, Inc.",auto,5,4.5,settled,agree: sec + name,2021-09-20,2026-03-23,Match Group,"891103:Match Group, Inc.:5"
+MTD,1037646,METTLER TOLEDO INTERNATIONAL INC/,auto,10,10.2,settled,agree: wiki + sec,2016-09-06,,Mettler Toledo,1037646:METTLER TOLEDO INTERNATIONAL INC/:10
+MU,723125,MICRON TECHNOLOGY INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,723125:MICRON TECHNOLOGY INC:15
+MUR,717423,MURPHY OIL CORP,auto,6,5.6,settled,agree: sec + name,2005-08-15,2017-07-26,Murphy Oil,717423:MURPHY OIL CORP:6
+MWV,1159297,MEADWESTVACO Corp,resolution,4,3.5,no candidate,none,1996-01-02,2015-07-02,,
+MXIM,743316,MAXIM INTEGRATED PRODUCTS INC,auto,3,2.7,settled,single: name only,2018-12-03,2021-08-30,Maxim Integrated; Maxim Integrated Products,743316:MAXIM INTEGRATED PRODUCTS INC:3
+MYL,69499;1623613,MYLAN INC.; Mylan II B.V.,resolution,9,8.9,no candidate,none,2004-04-23,2020-11-17,,
+NAVI,1593538,Navient LLC,auto,4,4.1,settled,agree: sec + name,2014-05-01,2018-06-05,Navient,1593538:Navient LLC:4
+NBL,72207,NOBLE ENERGY INC,auto,9,8.8,settled,single: name only,2007-10-08,2020-10-12,Noble Energy,72207:NOBLE ENERGY INC:9
+NBR,1163739,NABORS INDUSTRIES LTD,auto,4,3.2,settled,agree: sec + name,2000-10-18,2015-03-23,Nabors Industries,1163739:NABORS INDUSTRIES LTD:4
+NCLH,1513761,Norwegian Cruise Line Holdings Ltd.,auto,9,9.1,settled,agree: wiki + sec,2017-10-13,,Norwegian Cruise Line Holdings,1513761:Norwegian Cruise Line Holdings Ltd.:9
+NDAQ,1120193,"NASDAQ, INC.",auto,15,14.9,settled,agree: wiki + sec,2008-10-22,,,"1120193:NASDAQ, INC.:15"
+NDSN,72331,NORDSON CORP,auto,4,4.8,settled,agree: wiki + sec,2022-02-15,,Nordson Corporation,72331:NORDSON CORP:4
+NE,1458891,Noble Corp,resolution,4,3.5,several complete,agree: sec + name,2011-01-18,2015-07-20,Noble Corporation,1458891:Noble Corp:4; 1169055:Noble Finance Co:4
+NEE,753308,NEXTERA ENERGY INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,753308:NEXTERA ENERGY INC:15
+NEM,1164727,NEWMONT Corp /DE/,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,1164727:NEWMONT Corp /DE/:15
+NFLX,1065280,NETFLIX INC,auto,15,14.9,settled,agree: wiki + sec,2010-12-20,,Netflix,1065280:NETFLIX INC:15
+NFX,912750,NEWFIELD EXPLORATION CO /DE/,auto,7,7.1,settled,single: name only,2010-12-20,2019-02-15,Newfield Exploration,912750:NEWFIELD EXPLORATION CO /DE/:7
+NI,1111711,NISOURCE INC.,auto,15,14.9,settled,agree: wiki + sec,2000-11-02,,,1111711:NISOURCE INC.:15
+NKE,320187,"NIKE, Inc.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"320187:NIKE, Inc.:15"
+NKTR,906709,NEKTAR THERAPEUTICS,auto,1,1.5,settled,agree: sec + name,2018-03-19,2019-10-03,Nektar Therapeutics,906709:NEKTAR THERAPEUTICS:1
+NLOK,849399,Gen Digital Inc.,resolution,3,3.0,no candidate,none,2019-11-05,2022-11-08,,
+NLSN,1492633,Nielsen Holdings plc,auto,9,9.3,settled,several name matches,2013-07-09,2022-10-12,Nielsen Holdings,1492633:Nielsen Holdings plc:9
+NOC,1133421,NORTHROP GRUMMAN CORP /DE/,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,1133421:NORTHROP GRUMMAN CORP /DE/:15
+NOV,1021860,NOV Inc.,auto,10,9.7,settled,agree: sec + name,2005-03-14,2021-09-20,Nov,1021860:NOV Inc.:10
+NOW,1373715,"ServiceNow, Inc.",auto,7,7.0,settled,agree: wiki + sec,2019-11-21,,ServiceNow,"1373715:ServiceNow, Inc.:7"
+NRG,1013871,"NRG ENERGY, INC.",auto,15,14.9,settled,agree: wiki + sec,2010-01-29,,,"1013871:NRG ENERGY, INC.:15"
+NSC,702165,NORFOLK SOUTHERN CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,702165:NORFOLK SOUTHERN CORP:15
+NTAP,1002047,"NetApp, Inc.",auto,15,14.9,settled,agree: wiki + sec,1999-06-25,,,"1002047:NetApp, Inc.:15"
+NTRS,73124,NORTHERN TRUST CORP,auto,15,14.9,settled,agree: wiki + sec,1998-01-30,,,73124:NORTHERN TRUST CORP:15
+NUE,73309,NUCOR CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,73309:NUCOR CORP:15
+NVDA,1045810,NVIDIA CORP,auto,15,14.9,settled,agree: wiki + sec,2001-11-30,,,1045810:NVIDIA CORP:15
+NVLS,836106,NOVELLUS SYSTEMS INC,auto,1,0.4,settled,single: name only,2000-06-19,2012-06-05,Novellus Systems,836106:NOVELLUS SYSTEMS INC:1
+NVR,906163,NVR INC,auto,7,7.2,settled,agree: wiki + sec,2019-09-26,,NVR,906163:NVR INC:7
+NWL,814453,NEWELL BRANDS INC.,auto,12,11.7,settled,agree: sec + name,1996-01-02,2023-09-18,Newell Brands,814453:NEWELL BRANDS INC.:12
+NWS,1564708,NEWS CORP,resolution,11,11.2,"one complete, others partial",agree: wiki + sec,2015-09-21,,News Corporation Class B,"1564708:NEWS CORP:11; 1308161:TWENTY-FIRST CENTURY FOX, INC.:3"
+NWSA,1564708,NEWS CORP,auto,14,13.4,settled,agree: wiki + sec,2013-07-01,,21st Century Fox,1564708:NEWS CORP:14
+NXPI,1413447,NXP Semiconductors N.V.,auto,5,5.7,settled,agree: wiki + sec,2021-03-22,,NXP,1413447:NXP Semiconductors N.V.:5
+NYX,1368007,NYSE Euronext,auto,2,1.9,settled,single: name only,2007-10-25,2013-11-13,NYSE Euronext,1368007:NYSE Euronext:2
+O,726728,REALTY INCOME CORP,auto,11,11.6,settled,agree: wiki + sec,2015-04-07,,Realty Income Corporation,726728:REALTY INCOME CORP:11
+ODFL,878927,"OLD DOMINION FREIGHT LINE, INC.",auto,7,7.0,settled,agree: wiki + sec,2019-12-09,,Old Dominion Freight Line,"878927:OLD DOMINION FREIGHT LINE, INC.:7"
+OGN,1821825,Organon & Co.,auto,2,2.4,settled,agree: sec + name,2021-06-04,2023-10-18,Organon & Co.,1821825:Organon & Co.:2
+OI,812074,"O-I Glass, Inc. /DE/",resolution,5,4.9,several complete,agree: sec + name,2009-01-02,2016-12-02,Owens-Illinois,"812233:OWENS-ILLINOIS GROUP INC:5; 812074:O-I Glass, Inc. /DE/:5"
+OKE,1039684,ONEOK INC /NEW/,auto,15,14.9,settled,agree: wiki + sec,2010-03-15,,,1039684:ONEOK INC /NEW/:15
+OMC,29989,OMNICOM GROUP INC.,auto,15,14.9,settled,agree: wiki + sec,1997-12-24,,,29989:OMNICOM GROUP INC.:15
+ON,1097864,ON SEMICONDUCTOR CORP,auto,4,4.4,settled,agree: wiki + sec,2022-06-21,,ON Semiconductor,1097864:ON SEMICONDUCTOR CORP:4
+ORCL,1341439,ORACLE CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,1341439:ORACLE CORP:15
+ORLY,898173,O REILLY AUTOMOTIVE INC,auto,15,14.9,settled,agree: wiki + sec,2009-03-27,,,898173:O REILLY AUTOMOTIVE INC:15
+OTIS,1781335,Otis Worldwide Corp,auto,6,6.6,settled,agree: wiki + sec,2020-04-03,,Otis Worldwide,1781335:Otis Worldwide Corp:6
+OXY,797468,OCCIDENTAL PETROLEUM CORP /DE/,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,797468:OCCIDENTAL PETROLEUM CORP /DE/:15
+PANW,1327567,Palo Alto Networks Inc,auto,4,3.4,settled,agree: wiki + sec,2023-06-20,,Palo Alto Networks,1327567:Palo Alto Networks Inc:4
+PARA,813828,Paramount Global,resolution,3,3.5,settled,single: sec ticker only,2022-02-17,2025-08-08,,"1826011:Parabolic Technologies, Inc.:4"
+PAYC,1590955,"Paycom Software, Inc.",resolution,7,6.1,settled,single: sec ticker only,2020-01-28,2026-03-23,Paycom,"1590955:Paycom Software, Inc.:7"
+PAYX,723531,PAYCHEX INC,auto,15,14.9,settled,agree: wiki + sec,1998-10-01,,,723531:PAYCHEX INC:15
+PBCT,1378946,"People's United Financial, Inc.",auto,11,10.3,settled,single: name only,2008-11-13,2022-04-04,People's United Financial,"1378946:People's United Financial, Inc.:11"
+PBI,78814,PITNEY BOWES INC /DE/,auto,6,5.2,settled,agree: sec + name,1996-01-02,2017-03-01,Pitney Bowes,78814:PITNEY BOWES INC /DE/:6
+PCAR,75362,PACCAR INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,75362:PACCAR INC:15
+PCG,1004980,PG&E Corp,resolution,11,11.2,several complete,agree: wiki + sec,1996-01-02,,PG&E; Pacific Gas & Electric Company,1004980:PG&E Corp:11; 75488:PACIFIC GAS & ELECTRIC Co:11
+PCL,849213,PLUM CREEK TIMBER CO INC,auto,5,4.1,settled,single: name only,2002-01-17,2016-02-22,Plum Creek Timber,849213:PLUM CREEK TIMBER CO INC:5
+PCP,79958,PRECISION CASTPARTS CORP,auto,4,4.1,settled,single: name only,2007-06-01,2016-02-01,Precision Castparts Corporation,79958:PRECISION CASTPARTS CORP:4
+PDCO,891024,"PATTERSON COMPANIES, INC.",auto,6,6.2,settled,several name matches,2005-10-11,2018-03-19,Patterson Companies,"891024:PATTERSON COMPANIES, INC.:6"
+PEAK,765880,"HEALTHPEAK PROPERTIES, INC.",resolution,5,4.3,no candidate,none,2019-11-05,2024-03-04,,
+PEG,788784,PUBLIC SERVICE ENTERPRISE GROUP INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,788784:PUBLIC SERVICE ENTERPRISE GROUP INC:15
+PENN,921738,"PENN Entertainment, Inc.",auto,1,1.5,settled,agree: sec + name,2021-03-22,2022-09-19,Penn Entertainment; Penn National Gaming,"921738:PENN Entertainment, Inc.:1"
+PEP,77476,PEPSICO INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,77476:PEPSICO INC:15
+PETM,863157,PETSMART INC,auto,2,2.4,settled,single: name only,2012-10-05,2015-03-12,PetSmart,863157:PETSMART INC:2
+PFE,78003,PFIZER INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,78003:PFIZER INC:15
+PFG,1126328,PRINCIPAL FINANCIAL GROUP INC,auto,15,14.9,settled,agree: wiki + sec,2002-07-22,,,1126328:PRINCIPAL FINANCIAL GROUP INC:15
+PG,80424,PROCTER & GAMBLE Co,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,80424:PROCTER & GAMBLE Co:15
+PGN,1094093,PROGRESS ENERGY INC,auto,1,0.5,settled,several name matches,1996-01-02,2012-07-02,Progress Energy,1094093:PROGRESS ENERGY INC:1
+PGR,80661,PROGRESSIVE CORP/OH/,auto,15,14.9,settled,agree: wiki + sec,1997-08-04,,,80661:PROGRESSIVE CORP/OH/:15
+PH,76334,Parker-Hannifin Corp,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,76334:Parker-Hannifin Corp:15
+PHM,822416,PULTEGROUP INC/MI/,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,822416:PULTEGROUP INC/MI/:15
+PKG,75677,PACKAGING CORP OF AMERICA,auto,9,9.3,settled,agree: wiki + sec,2017-07-26,,Packaging Corporation of America,75677:PACKAGING CORP OF AMERICA:9
+PKI,31791,"REVVITY, INC.",resolution,12,11.4,no candidate,none,1996-01-02,2023-05-16,,
+PLD,1045609,"Prologis, Inc.",auto,15,14.9,settled,agree: wiki + sec,2003-07-17,,,"1045609:Prologis, Inc.:15"
+PLL,75829,PALL CORP,auto,3,3.7,settled,single: name only,1996-01-02,2015-08-31,Pall Corporation,75829:PALL CORP:3
+PLTR,1321655,Palantir Technologies Inc.,auto,2,2.2,settled,agree: wiki + sec,2024-09-23,,Palantir Technologies,1321655:Palantir Technologies Inc.:2
+PM,1413329,Philip Morris International Inc.,auto,15,14.9,settled,agree: wiki + sec,2008-03-31,,,1413329:Philip Morris International Inc.:15
+PNC,713676,"PNC FINANCIAL SERVICES GROUP, INC.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"713676:PNC FINANCIAL SERVICES GROUP, INC.:15"
+PNR,77360,PENTAIR plc,auto,14,14.1,settled,agree: wiki + sec,2012-10-01,,Pentair,77360:PENTAIR plc:14
+PNW,764622,PINNACLE WEST CAPITAL CORP,auto,15,14.9,settled,agree: wiki + sec,1999-10-04,,,764622:PINNACLE WEST CAPITAL CORP:15
+PODD,1145197,INSULET CORP,auto,3,3.7,settled,agree: wiki + sec,2023-03-15,,Insulet,1145197:INSULET CORP:3
+POM,1135971,PEPCO HOLDINGS LLC,resolution,5,4.2,settled,conflict: sec vs name,2007-11-09,2016-03-24,Pepco Holdings,1135971:PEPCO HOLDINGS LLC:5
+POOL,945841,POOL CORP,auto,6,5.7,settled,agree: sec + name,2020-10-07,2026-06-22,Pool Corporation,945841:POOL CORP:6
+PPG,79879,PPG INDUSTRIES INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,79879:PPG INDUSTRIES INC:15
+PPL,922224,PPL Corp,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,922224:PPL Corp:15
+PRGO,820096;1585364,PERRIGO CO; PERRIGO Co plc,resolution,10,9.7,incomplete 10-K history,agree: sec + name,2011-12-19,2021-09-20,Perrigo,1585364:PERRIGO Co plc:8; 820096:PERRIGO CO:2
+PRU,1137774,PRUDENTIAL FINANCIAL INC,auto,15,14.9,settled,agree: wiki + sec,2002-07-22,,,1137774:PRUDENTIAL FINANCIAL INC:15
+PSA,1393311,Public Storage,auto,15,14.9,settled,agree: wiki + sec,2005-08-19,,,1393311:Public Storage:15
+PSKY,2041610,Skydance Corp,resolution,1,1.3,no candidate,none,2025-08-08,,,
+PSX,1534701,Phillips 66,auto,14,14.6,settled,agree: wiki + sec,2012-05-01,,Phillips 66,1534701:Phillips 66:14
+PTC,857005,PTC INC.,auto,6,5.6,settled,agree: wiki + sec,2021-04-20,,PTC,857005:PTC INC.:6
+PVH,78239,PVH CORP. /DE/,auto,10,9.6,settled,agree: sec + name,2013-02-14,2022-09-19,PVH,78239:PVH CORP. /DE/:10
+PWR,1050915,"QUANTA SERVICES, INC.",auto,15,14.9,settled,agree: wiki + sec,2009-07-01,,,"1050915:QUANTA SERVICES, INC.:15"
+PX,884905,LINDE INC,resolution,7,6.8,no candidate,none,1996-01-02,2018-10-31,,
+PXD,1038357,PIONEER NATURAL RESOURCES CO,auto,13,12.4,settled,single: name only,2008-09-24,2024-05-08,Pioneer Natural Resources,1038357:PIONEER NATURAL RESOURCES CO:13
+PYPL,1633917,"PayPal Holdings, Inc.",auto,11,11.4,settled,agree: wiki + sec,2015-07-20,,PayPal,"1633917:PayPal Holdings, Inc.:11"
+Q,2058873,"Qnity Electronics, Inc.",auto,1,1.1,settled,agree: wiki + sec,2025-11-03,,Qnity Electronics; QuintilesIMS; Qwest Communications,"2058873:Qnity Electronics, Inc.:1"
+QCOM,804328,QUALCOMM INC/DE,auto,15,14.9,settled,agree: wiki + sec,1999-07-22,,,804328:QUALCOMM INC/DE:15
+QEP,1108827,"QEP RESOURCES, INC.",auto,4,3.5,settled,single: name only,2010-07-01,2015-07-01,QEP Resources,"1108827:QEP RESOURCES, INC.:4"
+QRVO,1604778,"Qorvo, Inc.",auto,9,9.5,settled,single: name only,2015-06-12,2024-12-23,Qorvo,"1604778:Qorvo, Inc.:9"
+R,85961,RYDER SYSTEM INC,auto,6,5.5,settled,agree: sec + name,1996-01-02,2017-06-19,Ryder System,85961:RYDER SYSTEM INC:6
+RAI,1275283,REYNOLDS AMERICAN INC,auto,6,5.6,settled,single: name only,2002-09-04,2017-07-25,Reynolds American,1275283:REYNOLDS AMERICAN INC:6
+RCL,884887,ROYAL CARIBBEAN CRUISES LTD,auto,12,12.0,settled,agree: wiki + sec,2014-12-05,,Royal Caribbean Cruises,884887:ROYAL CARIBBEAN CRUISES LTD:12
+RDC,85408,ROWAN COMPANIES PLC,auto,3,2.6,settled,several name matches,1996-01-02,2014-08-19,Rowan Companies,85408:ROWAN COMPANIES PLC:3
+RDDT,,,"agreed, no 10-K while in index",0,0.3,no 10-K while in index,agree: wiki + sec,2026-08-18,,Reddit,
+RE,1095073,"EVEREST GROUP, LTD.",auto,6,6.1,settled,single: name only,2017-06-19,2023-07-10,Everest Re,"1095073:EVEREST GROUP, LTD.:6"
+REG,910606,REGENCY CENTERS CORP,resolution,9,9.7,several complete,agree: wiki + sec,2017-03-02,,Regency Centers,1066247:REGENCY CENTERS LP:9; 910606:REGENCY CENTERS CORP:9
+REGN,872589,"REGENERON PHARMACEUTICALS, INC.",auto,13,13.6,settled,agree: wiki + sec,2013-05-01,,Regeneron Pharmaceuticals,"872589:REGENERON PHARMACEUTICALS, INC.:13"
+RF,1281761,REGIONS FINANCIAL CORP,auto,15,14.9,settled,agree: wiki + sec,1998-08-28,,,1281761:REGIONS FINANCIAL CORP:15
+RHI,315213,ROBERT HALF INC.,auto,13,12.5,settled,agree: sec + name,2000-12-05,2024-06-24,Robert Half,315213:ROBERT HALF INC.:13
+RHT,1087423,RED HAT INC,auto,8,7.5,settled,several name matches,2009-07-27,2019-07-15,Red Hat,1087423:RED HAT INC:8
+RIG,1451505,Transocean Ltd.,auto,4,3.7,settled,agree: sec + name,2013-10-29,2017-07-26,Transocean,1451505:Transocean Ltd.:4
+RJF,720005,RAYMOND JAMES FINANCIAL INC,auto,10,9.7,settled,agree: wiki + sec,2017-03-20,,Raymond James Financial,720005:RAYMOND JAMES FINANCIAL INC:10
+RL,1037038,RALPH LAUREN CORP,auto,15,14.9,settled,agree: wiki + sec,2007-02-02,,,1037038:RALPH LAUREN CORP:15
+RMD,943819,RESMED INC,auto,10,9.3,settled,agree: wiki + sec,2017-07-26,,ResMed,943819:RESMED INC:10
+ROK,1024478,"ROCKWELL AUTOMATION, INC",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"1024478:ROCKWELL AUTOMATION, INC:15"
+ROL,84839,ROLLINS INC,auto,8,8.2,settled,agree: wiki + sec,2018-10-01,,Rollins,84839:ROLLINS INC:8
+ROP,882835,ROPER TECHNOLOGIES INC,auto,15,14.9,settled,agree: wiki + sec,2009-12-23,,,882835:ROPER TECHNOLOGIES INC:15
+ROST,745732,"ROSS STORES, INC.",auto,15,14.9,settled,agree: wiki + sec,2009-12-21,,Ross Stores,"745732:ROSS STORES, INC.:15"
+RRC,315852,RANGE RESOURCES CORP,auto,7,6.5,settled,agree: sec + name,2007-12-21,2018-06-18,Range Resources,315852:RANGE RESOURCES CORP:7
+RRD,29669,RR Donnelley & Sons Co,resolution,1,0.9,no candidate,none,1996-01-02,2012-12-12,RR Donnelley,
+RSG,1060391,"REPUBLIC SERVICES, INC.",auto,15,14.9,settled,agree: wiki + sec,2008-12-05,,,"1060391:REPUBLIC SERVICES, INC.:15"
+RTN,1047122,RAYTHEON CO/,auto,9,8.3,settled,several name matches,1996-01-02,2020-04-06,Raytheon Company,1047122:RAYTHEON CO/:9
+RTX,101829,RTX Corp,auto,6,6.6,settled,agree: wiki + sec,2020-04-03,,,101829:RTX Corp:6
+RVTY,31791,"REVVITY, INC.",auto,3,3.5,settled,agree: wiki + sec,2023-05-16,,,"31791:REVVITY, INC.:3"
+S,101830,SPRINT LLC,resolution,2,1.5,settled,conflict: sec vs name,1996-01-02,2013-07-09,Sprint Nextel,101830:SPRINT LLC:2
+SATS,,,unresolved,0,0.3,no 10-K while in index,conflict: sec vs name,2026-03-23,2026-06-24,EchoStar,
+SBAC,1034054,SBA COMMUNICATIONS CORP,auto,9,9.2,settled,agree: wiki + sec,2017-09-01,,SBA Communications,1034054:SBA COMMUNICATIONS CORP:9
+SBNY,,,no SEC filings,0,1.2,no 10-K while in index,single: name only,2021-12-20,2023-03-15,Signature Bank,
+SBUX,829224,STARBUCKS CORP,auto,15,14.9,settled,agree: wiki + sec,2000-06-08,,,829224:STARBUCKS CORP:15
+SCG,754737,SCANA CORP,auto,7,7.0,settled,several name matches,2009-01-02,2019-01-02,SCANA,754737:SCANA CORP:7
+SCHW,316709,SCHWAB CHARLES CORP,auto,15,14.9,settled,agree: wiki + sec,1997-06-02,,,316709:SCHWAB CHARLES CORP:15
+SE,1373835,Spectra Energy Corp.,resolution,6,5.2,settled,conflict: sec vs name,2007-01-03,2017-02-27,Spectra Energy,1373835:Spectra Energy Corp.:6
+SEDG,1419612,"SOLAREDGE TECHNOLOGIES, INC.",resolution,2,2.0,settled,conflict: sec vs name,2021-12-20,2023-12-18,SolarEdge,"1419612:SOLAREDGE TECHNOLOGIES, INC.:2"
+SEE,1012100,SEALED AIR CORP/DE,auto,12,12.0,settled,several name matches,1998-04-01,2023-12-18,Sealed Air,1012100:SEALED AIR CORP/DE:12
+SHLD,1310067,SEARS HOLDINGS CORP,auto,1,0.7,settled,single: name only,2005-03-28,2012-09-05,Sears Holdings,1310067:SEARS HOLDINGS CORP:1
+SHW,89800,SHERWIN WILLIAMS CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,89800:SHERWIN WILLIAMS CO:15
+SIAL,90185,SIGMA ALDRICH CORP,auto,4,3.9,settled,several name matches,1996-01-02,2015-11-18,Sigma-Aldrich,90185:SIGMA ALDRICH CORP:4
+SIG,832988,SIGNET JEWELERS LTD,auto,2,2.6,settled,agree: sec + name,2015-07-29,2018-03-19,Signet Jewelers,832988:SIGNET JEWELERS LTD:2
+SIVB,719739,SVB FINANCIAL GROUP,auto,5,5.0,settled,single: name only,2018-03-19,2023-03-15,SVB Financial Group,719739:SVB FINANCIAL GROUP:5
+SJM,91419,J M SMUCKER Co,auto,15,14.9,settled,agree: wiki + sec,2008-11-06,,,91419:J M SMUCKER Co:15
+SLB,87347,SLB LIMITED/NV,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,87347:SLB LIMITED/NV:15
+SLG,1040971,SL GREEN REALTY CORP,auto,6,6.0,settled,agree: sec + name,2015-03-23,2021-03-22,SL Green Realty,1040971:SL GREEN REALTY CORP:6
+SLM,1032033,SLM Corp,auto,3,2.3,settled,agree: sec + name,1998-07-01,2014-05-01,SLM Corporation,1032033:SLM Corp:3
+SMCI,1375365,"Super Micro Computer, Inc.",auto,3,2.7,settled,agree: wiki + sec,2024-03-18,,Supermicro,"1375365:Super Micro Computer, Inc.:3"
+SNA,91440,Snap-on Inc,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,91440:Snap-on Inc:15
+SNDK,1000180;2023554,SANDISK CORP; Sandisk Corp,resolution,6,5.4,"one complete, others partial",agree: wiki + sec,2006-04-20,,SanDisk; Sandisk,1000180:SANDISK CORP:5; 2023554:Sandisk Corp:1
+SNI,1430602,"Scripps Networks Interactive, Inc.",auto,7,6.2,settled,single: name only,2008-07-01,2018-03-07,Scripps Networks Interactive,"1430602:Scripps Networks Interactive, Inc.:7"
+SNPS,883241,SYNOPSYS INC,auto,9,9.7,settled,agree: wiki + sec,2017-03-16,,Synopsys,883241:SYNOPSYS INC:9
+SO,92122,SOUTHERN CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,92122:SOUTHERN CO:15
+SOLS,,,"agreed, no 10-K while in index",0,0.1,no 10-K while in index,agree: sec + name,2025-10-30,2025-12-22,Solstice Advanced Materials,
+SOLV,1964738,Solventum Corp,auto,2,2.7,settled,agree: wiki + sec,2024-04-01,,Solventum,1964738:Solventum Corp:2
+SPG,1063761,SIMON PROPERTY GROUP INC.,auto,15,14.9,settled,agree: wiki + sec,2002-06-26,,,1063761:SIMON PROPERTY GROUP INC.:15
+SPGI,64040,S&P Global Inc.,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,64040:S&P Global Inc.:15
+SPLS,791519,STAPLES INC,auto,6,5.7,settled,single: name only,1998-10-07,2017-09-13,Staples,791519:STAPLES INC:6
+SRCL,861878,STERICYCLE INC,auto,7,6.9,settled,single: name only,2008-11-19,2018-12-03,Stericycle,861878:STERICYCLE INC:7
+SRE,1032208,SEMPRA,auto,15,14.9,settled,agree: wiki + sec,1998-06-29,,,1032208:SEMPRA:15
+STE,1757898,STERIS plc,auto,7,6.9,settled,agree: wiki + sec,2019-12-23,,Steris,1757898:STERIS plc:7
+STI,750556,SUNTRUST BANKS INC,resolution,8,7.9,settled,conflict: sec vs name,1996-01-02,2019-12-09,SunTrust Banks,750556:SUNTRUST BANKS INC:8
+STJ,203077,"ST JUDE MEDICAL, LLC",auto,5,5.0,settled,single: name only,1996-01-02,2017-01-05,St Jude Medical,"203077:ST JUDE MEDICAL, LLC:5"
+STLD,1022671,STEEL DYNAMICS INC,auto,4,3.9,settled,agree: wiki + sec,2022-12-22,,Steel Dynamics,1022671:STEEL DYNAMICS INC:4
+STT,93751,STATE STREET CORP,auto,15,14.9,settled,agree: wiki + sec,1997-08-18,,,93751:STATE STREET CORP:15
+STX,1137789,Seagate Technology Holdings plc,auto,15,14.4,settled,agree: wiki + sec,2012-07-02,,Seagate Technology,1137789:Seagate Technology Holdings plc:15
+STZ,16918,"CONSTELLATION BRANDS, INC.",auto,15,14.9,settled,agree: wiki + sec,2005-07-05,,Constellation Brands,"16918:CONSTELLATION BRANDS, INC.:15"
+SUN,95304,SUNOCO INC,auto,1,0.8,settled,agree: sec + name,1996-01-02,2012-10-05,Sunoco,95304:SUNOCO INC:1
+SVU,95521,SUPERVALU INC,auto,1,0.3,settled,single: name only,1996-01-02,2012-05-01,Supervalu,95521:SUPERVALU INC:1
+SW,2005951,Smurfit Westrock plc,auto,2,2.4,settled,agree: wiki + sec,2024-07-08,,,2005951:Smurfit Westrock plc:2
+SWK,93556,"STANLEY BLACK & DECKER, INC.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"93556:STANLEY BLACK & DECKER, INC.:15"
+SWKS,4127,"SKYWORKS SOLUTIONS, INC.",auto,12,11.7,settled,agree: wiki + sec,2015-03-12,,Skyworks,"4127:SKYWORKS SOLUTIONS, INC.:12"
+SWN,7332,SOUTHWESTERN ENERGY CO,auto,6,5.3,settled,single: name only,2008-06-06,2017-04-04,Southwestern Energy,7332:SOUTHWESTERN ENERGY CO:6
+SWY,86144,SAFEWAY INC,auto,3,3.1,settled,single: name only,1998-11-13,2015-01-27,Safeway,86144:SAFEWAY INC:3
+SYF,1601712,Synchrony Financial,auto,11,11.0,settled,agree: wiki + sec,2015-11-18,,Synchrony Financial,1601712:Synchrony Financial:11
+SYK,310764,STRYKER CORP,auto,15,14.9,settled,agree: wiki + sec,2000-12-12,,,310764:STRYKER CORP:15
+SYMC,849399,Gen Digital Inc.,resolution,8,7.8,no candidate,none,2003-03-31,2019-11-05,,
+SYY,96021,SYSCO CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,96021:SYSCO CORP:15
+T,732717,AT&T INC.,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,AT&T Corporation,732717:AT&T INC.:15
+TAP,24545,MOLSON COORS BEVERAGE CO,resolution,15,14.9,settled,conflict: sec vs name,1996-01-02,,Molson Coors,24545:MOLSON COORS BEVERAGE CO:15
+TDC,816761,TERADATA CORP /DE/,auto,6,5.5,settled,agree: sec + name,2007-10-01,2017-06-19,Teradata,816761:TERADATA CORP /DE/:6
+TDG,1260221,TransDigm Group INC,auto,11,10.5,settled,agree: wiki + sec,2016-06-03,,TransDigm Group,1260221:TransDigm Group INC:11
+TDY,1094285,TELEDYNE TECHNOLOGIES INC,auto,6,6.4,settled,agree: wiki + sec,2020-06-22,,Teledyne,1094285:TELEDYNE TECHNOLOGIES INC:6
+TE,350563,TECO ENERGY INC,resolution,5,4.5,settled,conflict: sec vs name,2001-10-10,2016-07-01,TECO Energy,350563:TECO ENERGY INC:5
+TECH,842023,BIO-TECHNE Corp,auto,5,5.2,settled,agree: wiki + sec,2021-08-30,,Bio-Techne,842023:BIO-TECHNE Corp:5
+TEG,916863,"INTEGRYS HOLDING, INC.",auto,4,3.5,settled,single: name only,2007-02-22,2015-06-30,Integrys Energy Group,"916863:INTEGRYS HOLDING, INC.:4"
+TEL,1385157,TE Connectivity plc,auto,15,14.9,settled,agree: wiki + sec,2011-10-17,,TE Connectivity,1385157:TE Connectivity plc:15
+TER,97210,"TERADYNE, INC",auto,8,8.2,settled,agree: wiki + sec,1999-11-15,,Teradyne,"97210:TERADYNE, INC:8"
+TFC,92230,TRUIST FINANCIAL CORP,auto,7,7.0,settled,agree: wiki + sec,2019-12-09,,,92230:TRUIST FINANCIAL CORP:7
+TFX,96943,TELEFLEX INC,auto,7,6.2,settled,agree: sec + name,2019-01-18,2025-03-24,Teleflex,96943:TELEFLEX INC:7
+TGNA,39899,TEGNA INC,auto,6,5.4,settled,single: name only,1996-01-02,2017-06-02,Tegna,39899:TEGNA INC:6
+TGT,27419,TARGET CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,27419:TARGET CORP:15
+THC,70318,TENET HEALTHCARE CORP,auto,5,4.3,settled,agree: sec + name,1996-01-02,2016-04-18,Tenet Healthcare,70318:TENET HEALTHCARE CORP:5
+TIE,1011657,TITANIUM METALS CORP,auto,1,1.0,settled,single: name only,2007-10-29,2012-12-24,Titanium Metals,1011657:TITANIUM METALS CORP:1
+TIF,98246,TIFFANY & CO,auto,9,9.0,settled,single: name only,2000-06-21,2021-01-07,Tiffany & Co,98246:TIFFANY & CO:9
+TJX,109198,TJX COMPANIES INC /DE/,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,109198:TJX COMPANIES INC /DE/:15
+TKO,1973266,"TKO Group Holdings, Inc.",auto,1,1.7,settled,agree: wiki + sec,2025-03-24,,TKO Group Holdings,"1973266:TKO Group Holdings, Inc.:1"
+TMK,320335,GLOBE LIFE INC.,resolution,8,7.6,no candidate,none,1996-01-02,2019-08-08,,
+TMO,97745,THERMO FISHER SCIENTIFIC INC.,auto,15,14.9,settled,agree: wiki + sec,1997-01-02,,,97745:THERMO FISHER SCIENTIFIC INC.:15
+TMUS,1283699,"T-Mobile US, Inc.",auto,9,8.7,settled,agree: wiki + sec,2009-06-30,,T-Mobile US,"1283699:T-Mobile US, Inc.:9"
+TPL,1811074,Texas Pacific Land Corp,auto,2,2.0,settled,agree: wiki + sec,2024-11-26,,Texas Pacific Land Corporation,1811074:Texas Pacific Land Corp:2
+TPR,1116132,"TAPESTRY, INC.",auto,15,14.9,settled,agree: wiki + sec,2004-09-01,,,"1116132:TAPESTRY, INC.:15"
+TRGP,1389170,Targa Resources Corp.,auto,4,4.1,settled,agree: wiki + sec,2022-10-12,,Targa Resources,1389170:Targa Resources Corp.:4
+TRIP,1526520,"TripAdvisor, Inc.",auto,8,8.0,settled,agree: sec + name,2011-12-21,2019-12-23,TripAdvisor,"1526520:TripAdvisor, Inc.:8"
+TRMB,864749,TRIMBLE INC.,auto,6,5.8,settled,agree: wiki + sec,2021-01-21,,Trimble,864749:TRIMBLE INC.:6
+TROW,1113169,PRICE T ROWE GROUP INC,auto,15,14.9,settled,agree: wiki + sec,1999-10-13,,,1113169:PRICE T ROWE GROUP INC:15
+TRV,86312,"TRAVELERS COMPANIES, INC.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"86312:TRAVELERS COMPANIES, INC.:15"
+TSCO,916365,TRACTOR SUPPLY CO /DE/,auto,13,12.8,settled,agree: wiki + sec,2014-01-24,,Tractor Supply,916365:TRACTOR SUPPLY CO /DE/:13
+TSLA,1318605,"Tesla, Inc.",auto,6,5.9,settled,agree: wiki + sec,2020-12-21,,Tesla,"1318605:Tesla, Inc.:6"
+TSN,100493,"TYSON FOODS, INC.",auto,15,14.9,settled,agree: wiki + sec,2005-08-11,,,"100493:TYSON FOODS, INC.:15"
+TSS,721683,TOTAL SYSTEM SERVICES INC,resolution,8,7.7,no candidate,none,2008-01-02,2019-09-23,TSYS,
+TT,1466258,Trane Technologies plc,auto,6,6.7,settled,agree: wiki + sec,2020-03-03,,,1466258:Trane Technologies plc:6
+TTD,1671933,"Trade Desk, Inc.",auto,1,1.4,settled,agree: sec + name,2025-07-18,,The Trade Desk,"1671933:Trade Desk, Inc.:1"
+TTWO,946581,TAKE TWO INTERACTIVE SOFTWARE INC,auto,9,8.7,settled,agree: wiki + sec,2018-03-19,,Take-Two Interactive,946581:TAKE TWO INTERACTIVE SOFTWARE INC:9
+TWC,1377013,"SPECTRUM MANAGEMENT HOLDING COMPANY, LLC",auto,5,4.4,settled,several name matches,2009-03-30,2016-05-18,Time Warner Cable,"1377013:SPECTRUM MANAGEMENT HOLDING COMPANY, LLC:5"
+TWTR,1418091,"TWITTER, INC.",auto,4,4.4,settled,single: name only,2018-06-07,2022-11-01,Twitter,"1418091:TWITTER, INC.:4"
+TWX,1105705,"WARNER MEDIA, LLC",auto,7,6.5,settled,several name matches,1996-01-02,2018-06-15,Time Warner,"1105705:WARNER MEDIA, LLC:7"
+TXN,97476,TEXAS INSTRUMENTS INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,97476:TEXAS INSTRUMENTS INC:15
+TXT,217346,TEXTRON INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,217346:TEXTRON INC:15
+TYL,860731,TYLER TECHNOLOGIES INC,auto,6,6.4,settled,agree: wiki + sec,2020-06-22,,Tyler Technologies,860731:TYLER TECHNOLOGIES INC:6
+UA,1336917,"Under Armour, Inc.",auto,6,6.2,settled,agree: sec + name,2016-04-08,2022-06-21,Under Armour; Under Armour (Class C),"1336917:Under Armour, Inc.:6"
+UAA,1336917,"Under Armour, Inc.",auto,8,8.1,settled,agree: sec + name,2014-05-01,2022-06-21,Under Armour (Class A),"1336917:Under Armour, Inc.:8"
+UAL,100517,"United Airlines Holdings, Inc.",auto,11,11.2,settled,agree: wiki + sec,2015-09-03,,United Continental Holdings,"100517:United Airlines Holdings, Inc.:11"
+UBER,1543151,"Uber Technologies, Inc",auto,3,2.9,settled,agree: wiki + sec,2023-12-18,,Uber,"1543151:Uber Technologies, Inc:3"
+UDR,74208,"UDR, Inc.",auto,10,10.7,settled,agree: wiki + sec,2016-03-07,,UDR,"74208:UDR, Inc.:10"
+UHS,352915,UNIVERSAL HEALTH SERVICES INC,auto,12,12.2,settled,agree: wiki + sec,2014-09-22,,Universal Health Services,352915:UNIVERSAL HEALTH SERVICES INC:12
+ULTA,1403568,"Ulta Beauty, Inc.",auto,10,10.6,settled,agree: wiki + sec,2016-04-18,,Ulta Beauty,"1403568:Ulta Beauty, Inc.:10"
+UNH,731766,UNITEDHEALTH GROUP INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,731766:UNITEDHEALTH GROUP INC:15
+UNM,5513,Unum Group,auto,10,9.7,settled,agree: sec + name,1996-01-02,2021-09-20,Unum,5513:Unum Group:10
+UNP,100885,UNION PACIFIC CORP,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,100885:UNION PACIFIC CORP:15
+UPS,1090727,UNITED PARCEL SERVICE INC,auto,15,14.9,settled,agree: wiki + sec,2002-07-22,,,1090727:UNITED PARCEL SERVICE INC:15
+URBN,912615,URBAN OUTFITTERS INC,auto,5,5.2,settled,agree: sec + name,2010-02-08,2017-03-20,Urban Outfitters,912615:URBAN OUTFITTERS INC:5
+URI,1067701,"UNITED RENTALS, INC.",resolution,12,12.2,several complete,agree: wiki + sec,2014-09-22,,United Rentals,"1067701:UNITED RENTALS, INC.:12; 1047166:UNITED RENTALS NORTH AMERICA INC:12"
+USB,36104,US BANCORP \DE\,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,36104:US BANCORP \DE\:15
+UTX,101829,RTX Corp,resolution,9,8.3,no candidate,none,1996-01-02,2020-04-03,,
+V,1403161,VISA INC.,auto,15,14.9,settled,agree: wiki + sec,2009-12-21,,Visa,1403161:VISA INC.:15
+VAR,203527,VARIAN MEDICAL SYSTEMS INC,auto,9,9.3,settled,single: name only,2007-02-12,2021-04-20,Varian Medical Systems,203527:VARIAN MEDICAL SYSTEMS INC:9
+VEEV,,,"agreed, no 10-K while in index",0,0.6,no 10-K while in index,agree: wiki + sec,2026-05-07,,Veeva Systems,
+VFC,103379,V F CORP,resolution,12,12.2,settled,conflict: sec vs name,1996-01-02,2024-04-01,VF Corporation,103379:V F CORP:12
+VIAB,1339947,Viacom Inc.,resolution,8,7.9,several complete,several name matches,2006-01-03,2019-12-05,Viacom,1339947:Viacom Inc.:8; 813828:Paramount Global:8
+VIAC,813828,Paramount Global,resolution,3,2.2,no candidate,none,2019-12-05,2022-02-17,,
+VIAV,912093,VIAVI SOLUTIONS INC.,resolution,2,2.0,settled,single: sec ticker only,2000-07-27,2013-12-23,,912093:VIAVI SOLUTIONS INC.:2
+VICI,1705696,VICI PROPERTIES INC.,resolution,4,4.5,several complete,agree: wiki + sec,2022-06-08,,Vici Properties,1920791:VICI Properties L.P.:4; 1705696:VICI PROPERTIES INC.:4
+VLO,1035002,VALERO ENERGY CORP/TX,auto,15,14.9,settled,agree: wiki + sec,2004-04-29,,,1035002:VALERO ENERGY CORP/TX:15
+VLTO,1967680,Veralto Corp,auto,3,3.1,settled,agree: wiki + sec,2023-10-02,,Veralto,1967680:Veralto Corp:3
+VMC,1396009,Vulcan Materials CO,auto,15,14.9,settled,agree: wiki + sec,1999-07-01,,,1396009:Vulcan Materials CO:15
+VMRK,,,"agreed, no 10-K while in index",0,0.3,no 10-K while in index,agree: wiki + sec,2026-08-18,,,
+VNO,899689,VORNADO REALTY TRUST,auto,11,11.0,settled,agree: sec + name,2005-08-12,2023-01-04,Vornado Realty Trust,899689:VORNADO REALTY TRUST:11
+VNT,1786842,Vontier Corp,auto,1,0.4,settled,agree: sec + name,2020-10-12,2021-03-22,Vontier,1786842:Vontier Corp:1
+VRSK,1442145,"Verisk Analytics, Inc.",auto,11,11.1,settled,agree: wiki + sec,2015-10-08,,Verisk Analytics,"1442145:Verisk Analytics, Inc.:11"
+VRSN,1014473,VERISIGN INC/CA,auto,15,14.9,settled,agree: wiki + sec,2006-02-01,,,1014473:VERISIGN INC/CA:15
+VRT,,,"agreed, no 10-K while in index",0,0.7,no 10-K while in index,agree: wiki + sec,2026-03-23,,Vertiv,
+VRTX,875320,VERTEX PHARMACEUTICALS INC / MA,auto,13,13.2,settled,agree: wiki + sec,2013-09-23,,Vertex Pharmaceuticals,875320:VERTEX PHARMACEUTICALS INC / MA:13
+VST,1692819,Vistra Corp.,auto,2,2.5,settled,agree: wiki + sec,2024-05-08,,Vistra,1692819:Vistra Corp.:2
+VTR,740260,"Ventas, Inc.",auto,15,14.9,settled,agree: wiki + sec,2009-03-04,,Ventas,"740260:Ventas, Inc.:15"
+VTRS,1792044,Viatris Inc,auto,6,6.0,settled,agree: wiki + sec,2020-11-17,,,1792044:Viatris Inc:6
+VZ,732712,VERIZON COMMUNICATIONS INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,732712:VERIZON COMMUNICATIONS INC:15
+WAB,943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,auto,8,7.7,settled,agree: wiki + sec,2019-02-27,,Wabtec,943452:WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP:8
+WAT,1000697,WATERS CORP /DE/,auto,15,14.9,settled,agree: wiki + sec,2002-01-02,,,1000697:WATERS CORP /DE/:15
+WBA,104207;1618921,"WALGREEN CO; Walgreens Boots Alliance, Inc.",resolution,13,13.7,incomplete 10-K history,several name matches,1996-01-02,2025-08-28,Walgreens Boots Alliance,"1618921:Walgreens Boots Alliance, Inc.:10"
+WBD,1437107,"Warner Bros. Discovery, Inc.",auto,4,4.6,settled,single: name only,2022-04-11,,Warner Bros. Discovery,"1437107:Warner Bros. Discovery, Inc.:4"
+WCG,1279363,"WELLCARE HEALTH PLANS, INC.",auto,1,1.4,settled,several name matches,2018-09-17,2020-01-28,WellCare,"1279363:WELLCARE HEALTH PLANS, INC.:1"
+WDAY,1327811,"Workday, Inc.",auto,2,1.9,settled,agree: wiki + sec,2024-12-23,,"Workday, Inc.","1327811:Workday, Inc.:2"
+WDC,106040,WESTERN DIGITAL CORP,auto,15,14.9,settled,agree: wiki + sec,2009-07-01,,,106040:WESTERN DIGITAL CORP:15
+WEC,783325,"WEC ENERGY GROUP, INC.",auto,15,14.9,settled,agree: wiki + sec,2008-10-31,,,"783325:WEC ENERGY GROUP, INC.:15"
+WELL,766704,WELLTOWER INC.,auto,15,14.9,settled,agree: wiki + sec,2009-01-30,,,766704:WELLTOWER INC.:15
+WFC,72971,WELLS FARGO & COMPANY/MN,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,72971:WELLS FARGO & COMPANY/MN:15
+WFM,865436,WHOLE FOODS MARKET INC,auto,5,5.7,settled,several name matches,2006-01-03,2017-08-28,Whole Foods Market,865436:WHOLE FOODS MARKET INC:5
+WHR,106640,WHIRLPOOL CORP /DE/,auto,13,12.2,settled,agree: sec + name,1996-01-02,2024-03-18,Whirlpool Corporation,106640:WHIRLPOOL CORP /DE/:13
+WIN,1282266,"WINDSTREAM HOLDINGS, INC.",resolution,4,3.3,no candidate,none,2006-07-18,2015-04-07,Windstream Communications,
+WLTW,1140536,WILLIS TOWERS WATSON PLC,auto,6,6.0,settled,single: name only,2016-01-05,2022-01-10,Willis Towers Watson,1140536:WILLIS TOWERS WATSON PLC:6
+WM,823768,WASTE MANAGEMENT INC,auto,15,14.9,settled,agree: wiki + sec,1998-07-17,,,823768:WASTE MANAGEMENT INC:15
+WMB,107263,"WILLIAMS COMPANIES, INC.",auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,"107263:WILLIAMS COMPANIES, INC.:15"
+WMT,104169,Walmart Inc.,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,104169:Walmart Inc.:15
+WPX,1518832,"WPX ENERGY, INC.",auto,3,2.2,settled,single: name only,2012-01-03,2014-03-24,WPX Energy,"1518832:WPX ENERGY, INC.:3"
+WRB,11544,BERKLEY W R CORP,auto,7,7.0,settled,agree: wiki + sec,2019-12-05,,W. R. Berkley Corporation,11544:BERKLEY W R CORP:7
+WRK,1636023;1732845,WRKCo Inc.; WestRock Co,resolution,9,9.0,no candidate,none,2015-07-02,2024-07-08,,
+WSM,719955,WILLIAMS SONOMA INC,auto,2,1.7,settled,agree: wiki + sec,2025-03-24,,"Williams-Sonoma, Inc.",719955:WILLIAMS SONOMA INC:2
+WST,105770,WEST PHARMACEUTICAL SERVICES INC,auto,6,6.5,settled,agree: wiki + sec,2020-05-22,,West Pharmaceutical Services,105770:WEST PHARMACEUTICAL SERVICES INC:6
+WTW,1140536,WILLIS TOWERS WATSON PLC,auto,5,4.9,settled,agree: wiki + sec,2022-01-10,,Willis Towers Watson,1140536:WILLIS TOWERS WATSON PLC:5
+WU,1365135,Western Union CO,auto,10,10.0,settled,agree: sec + name,2006-10-02,2021-12-20,Western Union,1365135:Western Union CO:10
+WY,106535,WEYERHAEUSER CO,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,106535:WEYERHAEUSER CO:15
+WYND,1361658,Travel & Leisure Co.,resolution,7,6.4,no candidate,none,2006-08-01,2018-05-31,,
+WYNN,1174922,WYNN RESORTS LTD,auto,15,14.9,settled,agree: wiki + sec,2008-11-14,,,1174922:WYNN RESORTS LTD:15
+X,1163302,UNITED STATES STEEL CORP,auto,3,2.5,settled,several name matches,1996-01-02,2014-07-02,United States Steel,1163302:UNITED STATES STEEL CORP:3
+XEC,1168054,CIMAREX ENERGY CO,auto,6,5.7,settled,single: name only,2014-06-20,2020-03-03,Cimarex Energy,1168054:CIMAREX ENERGY CO:6
+XEL,72903,XCEL ENERGY INC,auto,15,14.9,settled,agree: wiki + sec,1996-01-02,,,72903:XCEL ENERGY INC:15
+XL,875159,XL GROUP LTD,auto,7,6.7,settled,several name matches,2001-09-04,2018-09-12,XL Group,875159:XL GROUP LTD:7
+XLNX,743988,XILINX INC,auto,10,10.1,settled,single: name only,1999-11-08,2022-02-15,Xilinx,743988:XILINX INC:10
+XOM,34088,EXXON MOBIL CORP,resolution,15,14.9,no 10-K while in index,agree: wiki + sec,1996-01-02,,,
+XRAY,818479,DENTSPLY SIRONA Inc.,auto,13,12.3,settled,agree: sec + name,2008-11-14,2024-04-02,Dentsply Sirona,818479:DENTSPLY SIRONA Inc.:13
+XRX,108772;1770450,XEROX CORP; Xerox Holdings Corp,resolution,12,9.2,"one complete, others partial",agree: sec + name,1996-01-02,2021-03-22,Xerox,108772:XEROX CORP:10; 1770450:Xerox Holdings Corp:2
+XYL,1524472,Xylem Inc.,auto,15,14.9,settled,agree: wiki + sec,2011-11-01,,Xylem,1524472:Xylem Inc.:15
+XYZ,1512673,"Block, Inc.",auto,1,1.3,settled,agree: wiki + sec,2025-07-23,,"Block, Inc.","1512673:Block, Inc.:1"
+YUM,1041061,YUM BRANDS INC,auto,15,14.9,settled,agree: wiki + sec,1997-10-07,,,1041061:YUM BRANDS INC:15
+ZBH,1136869,"ZIMMER BIOMET HOLDINGS, INC.",auto,15,14.9,settled,agree: wiki + sec,2001-08-07,,,"1136869:ZIMMER BIOMET HOLDINGS, INC.:15"
+ZBRA,877212,ZEBRA TECHNOLOGIES CORP,auto,7,6.9,settled,agree: wiki + sec,2019-12-23,,Zebra Technologies,877212:ZEBRA TECHNOLOGIES CORP:7
+ZION,109380,"ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/",auto,13,12.2,settled,agree: sec + name,2001-06-25,2024-03-18,Zions Bancorporation,"109380:ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/:13"
+ZTS,1555280,Zoetis Inc.,auto,13,13.4,settled,agree: wiki + sec,2013-06-24,,Zoetis,1555280:Zoetis Inc.:13

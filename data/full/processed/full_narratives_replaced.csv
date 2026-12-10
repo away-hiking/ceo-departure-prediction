@@ -1,0 +1,10 @@
+company_id,year,section,item,why,original
+K1037540,2026,raises,3,a cited filing has no quote,"Net debt to EBITDA of 4.9x is above average, and the model associates higher leverage with slightly higher risk. The company's asset sales program is designed to address leverage."
+K1037540,2026,watch,1,a cited filing has no quote,"The company has a multi-year asset sales program to reduce leverage and fund development, which a reader can track over the year."
+K1437107,2026,watch,1,a cited filing has no quote,The pending merger with PSKY has an outside completion date that could change leadership arrangements.
+K1489393,2026,raises,2,number 3.5 not in the filings,"Net debt to EBITDA is 9.8x, above the training average. The model associates higher leverage with higher departure risk, a moderate push up. Reported 2025 EBITDA was $1.1 billion, down from $3.5 billion in 2024."
+K16918,2026,lowers,2,a cited filing has no quote,"Tenure is 0.0 years, below average; Mr. Fink took the role recently, and the model associates short tenure with lower risk, a moderate push."
+K1381197,2026,lowers,3,a cited filing has no quote,"Successor wording appeared 0 times in 8-Ks and the proxy, below average. The model learned that lower counts go with a lower estimate (moderate push), though this is only a count of wording, not an event."
+K1996862,2026,lowers,1,a cited filing has no quote,"Revenue grew 32.4%, above the training average, and the model associates faster growth with lower risk (a moderate push). The Viterra acquisition closed during the year."
+K874761,2026,watch,2,a cited filing has no quote,Regulatory decisions at AES Indiana and AES Ohio are due within the year.
+K831259,2026,watch,2,a cited filing has no quote,"The company expects production to recover in the second half of 2026, a target it must meet."

@@ -1,0 +1,453 @@
+{
+  "source": "full",
+  "chosen_C": {
+    "baseline": 0.01,
+    "ai": 0.01,
+    "ai_no_successor": 0.01
+  },
+  "edge_of_grid": {
+    "baseline": false,
+    "ai": false,
+    "ai_no_successor": false
+  },
+  "columns": {
+    "baseline": [
+      "tenure_years",
+      "ceo_age",
+      "total_revenue",
+      "revenue_growth_1y",
+      "revenue_cagr_2y",
+      "net_margin_change_pp",
+      "ebitda_margin_change_pp",
+      "net_debt_to_ebitda",
+      "goodwill_writedown",
+      "market_value_change_1y",
+      "risk_len_change_pct",
+      "net_loss",
+      "exec_departures_n",
+      "director_departures_n",
+      "schedule_13d",
+      "proxy_fight_dfan14a",
+      "kw_guidance_cut_n",
+      "kw_successor_n",
+      "kw_pressure_n",
+      "ebitda_not_meaningful",
+      "ceo_age_missing",
+      "total_revenue_missing",
+      "revenue_growth_1y_missing",
+      "revenue_cagr_2y_missing",
+      "net_margin_change_pp_missing",
+      "ebitda_margin_change_pp_missing",
+      "net_debt_to_ebitda_missing",
+      "goodwill_writedown_missing",
+      "market_value_change_1y_missing",
+      "risk_len_change_pct_missing"
+    ],
+    "ai": [
+      "tenure_years",
+      "ceo_age",
+      "total_revenue",
+      "revenue_growth_1y",
+      "revenue_cagr_2y",
+      "net_margin_change_pp",
+      "ebitda_margin_change_pp",
+      "net_debt_to_ebitda",
+      "goodwill_writedown",
+      "market_value_change_1y",
+      "risk_len_change_pct",
+      "net_loss",
+      "exec_departures_n",
+      "director_departures_n",
+      "schedule_13d",
+      "proxy_fight_dfan14a",
+      "kw_guidance_cut_n",
+      "kw_successor_n",
+      "kw_pressure_n",
+      "ebitda_not_meaningful",
+      "ceo_age_missing",
+      "total_revenue_missing",
+      "revenue_growth_1y_missing",
+      "revenue_cagr_2y_missing",
+      "net_margin_change_pp_missing",
+      "ebitda_margin_change_pp_missing",
+      "net_debt_to_ebitda_missing",
+      "goodwill_writedown_missing",
+      "market_value_change_1y_missing",
+      "risk_len_change_pct_missing",
+      "new_risks",
+      "strategic_upheaval",
+      "problem_persistence",
+      "persistence_no_info",
+      "guidance_cut",
+      "no_guidance",
+      "ceo_tone",
+      "blame_outside",
+      "blame_mixed",
+      "blame_owned",
+      "successor_signals",
+      "shareholder_pressure"
+    ],
+    "ai_no_successor": [
+      "tenure_years",
+      "ceo_age",
+      "total_revenue",
+      "revenue_growth_1y",
+      "revenue_cagr_2y",
+      "net_margin_change_pp",
+      "ebitda_margin_change_pp",
+      "net_debt_to_ebitda",
+      "goodwill_writedown",
+      "market_value_change_1y",
+      "risk_len_change_pct",
+      "net_loss",
+      "exec_departures_n",
+      "director_departures_n",
+      "schedule_13d",
+      "proxy_fight_dfan14a",
+      "kw_guidance_cut_n",
+      "kw_successor_n",
+      "kw_pressure_n",
+      "ebitda_not_meaningful",
+      "ceo_age_missing",
+      "total_revenue_missing",
+      "revenue_growth_1y_missing",
+      "revenue_cagr_2y_missing",
+      "net_margin_change_pp_missing",
+      "ebitda_margin_change_pp_missing",
+      "net_debt_to_ebitda_missing",
+      "goodwill_writedown_missing",
+      "market_value_change_1y_missing",
+      "risk_len_change_pct_missing",
+      "new_risks",
+      "strategic_upheaval",
+      "problem_persistence",
+      "persistence_no_info",
+      "guidance_cut",
+      "no_guidance",
+      "ceo_tone",
+      "blame_outside",
+      "blame_mixed",
+      "blame_owned",
+      "shareholder_pressure"
+    ]
+  },
+  "notes": [
+    "drop limits (full_feature_limits.csv): ['restatement_8k', 'say_on_pay_pct']",
+    "outside-AI confirmation skipped (user decision, Dec 6, for time): third drop limit not applied",
+    "tenure_years: 77 train / 9 test blanks, median fill without a flag (count rule)",
+    "ceo_age_missing flag: 189 train / 74 test blanks",
+    "total_revenue_missing flag: 45 train / 13 test blanks",
+    "revenue_growth_1y_missing flag: 58 train / 13 test blanks",
+    "revenue_cagr_2y_missing flag: 78 train / 14 test blanks",
+    "net_margin_change_pp_missing flag: 71 train / 13 test blanks",
+    "ebitda_margin_change_pp_missing flag: 540 train / 276 test blanks",
+    "net_debt_to_ebitda_missing flag: 53 train / 23 test blanks",
+    "goodwill_writedown_missing flag: 26 train / 13 test blanks",
+    "market_value_change_1y_missing flag: 103 train / 47 test blanks",
+    "risk_len_change_pct_missing flag: 75 train / 32 test blanks",
+    "persistence_no_info: 847 train / 450 test rows -> own column",
+    "no_guidance: 824 train / 475 test rows -> own column",
+    "blame 'owned': 91 train / 25 test rows -> columns ['blame_outside', 'blame_mixed', 'blame_owned']"
+  ],
+  "train": {
+    "rows": 3740,
+    "departures": 418
+  },
+  "test": {
+    "rows": 2360,
+    "departures": 272,
+    "companies": 553
+  },
+  "scores": {
+    "baseline": {
+      "auc": 0.6503514480504846,
+      "log_loss": 0.34517108184804735,
+      "brier": 0.09969053865423184,
+      "mean_pred": 0.11903361325328769,
+      "observed": 0.1152542372881356,
+      "const_log_loss": 0.3574222923032983,
+      "const_brier": 0.10198287490469767
+    },
+    "ai": {
+      "auc": 0.6667247718052738,
+      "log_loss": 0.34121672770627015,
+      "brier": 0.09869047163901497,
+      "mean_pred": 0.11778460324104013,
+      "observed": 0.1152542372881356,
+      "const_log_loss": 0.3574222923032983,
+      "const_brier": 0.10198287490469767
+    },
+    "ai_no_successor": {
+      "auc": 0.6598155425963489,
+      "log_loss": 0.3427689909384615,
+      "brier": 0.09912506764014258,
+      "mean_pred": 0.11844752392234219,
+      "observed": 0.1152542372881356,
+      "const_log_loss": 0.3574222923032983,
+      "const_brier": 0.10198287490469767
+    }
+  },
+  "main": {
+    "rows": 2360,
+    "departures": 272,
+    "companies": 553,
+    "auc_baseline": 0.6503514480504846,
+    "auc_ai": 0.6667247718052738,
+    "auc_diff": 0.01637332375478917,
+    "bootstrap_company": {
+      "lo": -0.0018525509986355854,
+      "hi": 0.0340994613881463,
+      "draws_used": 2000,
+      "share_above_zero": 0.961
+    },
+    "delong": {
+      "diff": 0.016373323754789282,
+      "se": 0.008927226579042519,
+      "lo": -0.001124040340134056,
+      "hi": 0.033870687849712616,
+      "p": 0.06664085572825873
+    },
+    "reading": "unclear"
+  },
+  "check_no_successor": {
+    "rows": 2360,
+    "departures": 272,
+    "companies": 553,
+    "auc_baseline": 0.6503514480504846,
+    "auc_ai_no_successor": 0.6598155425963489,
+    "auc_diff": 0.009464094545864277,
+    "bootstrap_company": {
+      "lo": -0.004932370171506903,
+      "hi": 0.023351684912795538,
+      "draws_used": 2000,
+      "share_above_zero": 0.8915
+    },
+    "delong": {
+      "diff": 0.009464094545864499,
+      "se": 0.007453593086558012,
+      "lo": -0.005144947903789205,
+      "hi": 0.024073136995518205,
+      "p": 0.20417872898603306
+    },
+    "reading": "unclear"
+  },
+  "check_ai_vs_no_successor": {
+    "rows": 2360,
+    "departures": 272,
+    "companies": 553,
+    "auc_ai_no_successor": 0.6598155425963489,
+    "auc_ai": 0.6667247718052738,
+    "auc_diff": 0.006909229208924894,
+    "bootstrap_company": {
+      "lo": -0.005129163442088405,
+      "hi": 0.018992004415769457,
+      "draws_used": 2000,
+      "share_above_zero": 0.8745
+    },
+    "delong": {
+      "diff": 0.006909229208924783,
+      "se": 0.0058935679441179094,
+      "lo": -0.0046421639615463195,
+      "hi": 0.018460622379395886,
+      "p": 0.24106304563834136
+    },
+    "reading": "unclear"
+  },
+  "successor_reading": {
+    "gain": 0.01637332375478917,
+    "successor_part": 0.006909229208924894,
+    "share": 0.4219808581567903,
+    "A_share_over_half": false,
+    "B_range_above_zero": false,
+    "reading": "The gain doesn't rest specifically on successor signals. (The check can't tell hindsight from a genuinely useful feature.)"
+  },
+  "side_without_2021_2022": {
+    "rows": 1413,
+    "departures": 164,
+    "companies": 522,
+    "auc_baseline": 0.6325841160733465,
+    "auc_ai": 0.6472543888769551,
+    "auc_diff": 0.014670272803608553,
+    "bootstrap_company": {
+      "lo": -0.009421823050945213,
+      "hi": 0.039687894957239525,
+      "draws_used": 2000,
+      "share_above_zero": 0.8885
+    },
+    "delong": {
+      "diff": 0.014670272803608775,
+      "se": 0.01253254917698356,
+      "lo": -0.009893523583279003,
+      "hi": 0.03923406919049655,
+      "p": 0.24177016289361863
+    },
+    "reading": "unclear"
+  },
+  "sensitivity_no_filled_rows": {
+    "rows": 1713,
+    "departures": 198,
+    "companies": 445,
+    "auc_baseline": 0.6487582091542488,
+    "auc_ai": 0.6654765476547654,
+    "auc_diff": 0.016718338500516627,
+    "bootstrap_company": {
+      "lo": -0.00386364211136653,
+      "hi": 0.03651738890268398,
+      "draws_used": 2000,
+      "share_above_zero": 0.948
+    },
+    "delong": {
+      "diff": 0.01671833850051674,
+      "se": 0.010022538254295794,
+      "lo": -0.002925836477903017,
+      "hi": 0.036362513478936494,
+      "p": 0.0953009778684688
+    },
+    "reading": "unclear",
+    "train_rows": 2493,
+    "train_departures": 271
+  },
+  "mergers_as_stays": {
+    "merger_rows_train": 134,
+    "merger_rows_test": 39,
+    "rows": 2399,
+    "departures": 272,
+    "companies": 561,
+    "auc_baseline": 0.6494233800713514,
+    "auc_ai": 0.6642969246937138,
+    "auc_diff": 0.014873544622362456,
+    "bootstrap_company": {
+      "lo": -0.003301542103529592,
+      "hi": 0.03377319209396974,
+      "draws_used": 2000,
+      "share_above_zero": 0.9395
+    },
+    "delong": {
+      "diff": 0.014873544622362345,
+      "se": 0.009161267354380071,
+      "lo": -0.0030825393922225934,
+      "hi": 0.032829628636947286,
+      "p": 0.1044772692389655
+    },
+    "reading": "unclear"
+  },
+  "drop_one_exploratory": {
+    "ai_minus_new_risks": {
+      "C": 0.01,
+      "auc": 0.6668779580797837,
+      "ai_minus_this": -0.00015318627450988664,
+      "range": {
+        "lo": -0.0008314422047229764,
+        "hi": 0.0005191120344365778,
+        "draws_used": 2000,
+        "share_above_zero": 0.317
+      }
+    },
+    "ai_minus_strategic_upheaval": {
+      "C": 0.01,
+      "auc": 0.6673023016677935,
+      "ai_minus_this": -0.0005775298625196879,
+      "range": {
+        "lo": -0.001591109218589079,
+        "hi": 0.0004841914285136777,
+        "draws_used": 2000,
+        "share_above_zero": 0.1515
+      }
+    },
+    "ai_minus_problem_persistence": {
+      "C": 0.01,
+      "auc": 0.6661789356547217,
+      "ai_minus_this": 0.000545836150552037,
+      "range": {
+        "lo": -0.003574519613475108,
+        "hi": 0.00424843233188776,
+        "draws_used": 2000,
+        "share_above_zero": 0.589
+      }
+    },
+    "ai_minus_guidance_cut": {
+      "C": 0.01,
+      "auc": 0.6660415962361956,
+      "ai_minus_this": 0.0006831755690781538,
+      "range": {
+        "lo": -0.006849352597204409,
+        "hi": 0.008094690288462861,
+        "draws_used": 2000,
+        "share_above_zero": 0.589
+      }
+    },
+    "ai_minus_ceo_tone": {
+      "C": 0.01,
+      "auc": 0.6640360885733604,
+      "ai_minus_this": 0.0026886832319134024,
+      "range": {
+        "lo": -0.00019455177943969999,
+        "hi": 0.005648467595937024,
+        "draws_used": 2000,
+        "share_above_zero": 0.963
+      }
+    },
+    "ai_minus_blame_attribution": {
+      "C": 0.01,
+      "auc": 0.6664324853504621,
+      "ai_minus_this": 0.0002922864548117188,
+      "range": {
+        "lo": -0.004735833254602339,
+        "hi": 0.005380794021493151,
+        "draws_used": 2000,
+        "share_above_zero": 0.545
+      }
+    },
+    "ai_minus_successor_signals": {
+      "C": 0.01,
+      "auc": 0.6598155425963489,
+      "ai_minus_this": 0.006909229208924894,
+      "range": {
+        "lo": -0.005129163442088405,
+        "hi": 0.018992004415769457,
+        "draws_used": 2000,
+        "share_above_zero": 0.8745
+      }
+    },
+    "ai_minus_shareholder_pressure": {
+      "C": 0.01,
+      "auc": 0.6660926583276988,
+      "ai_minus_this": 0.0006321134775749693,
+      "range": {
+        "lo": -0.0028594976164031507,
+        "hi": 0.0047037098599048,
+        "draws_used": 2000,
+        "share_above_zero": 0.621
+      }
+    }
+  },
+  "shift": {
+    "baseline": {
+      "logit_shift": 0.0034068027059992586,
+      "brier_unshifted": 0.09969053865423184,
+      "brier_shifted": 0.0996937318628408,
+      "log_loss_unshifted": 0.34517108184804735,
+      "log_loss_shifted": 0.3451845509761141,
+      "mean_pred_shifted": 0.11938220075795064,
+      "shifted_beats_unshifted_brier": false
+    },
+    "ai": {
+      "logit_shift": 0.015248274435148677,
+      "brier_unshifted": 0.09869047163901497,
+      "brier_shifted": 0.09870081377687351,
+      "log_loss_unshifted": 0.34121672770627015,
+      "log_loss_shifted": 0.3412670260494856,
+      "mean_pred_shifted": 0.1193239201287742,
+      "shifted_beats_unshifted_brier": false
+    },
+    "ai_no_successor": {
+      "logit_shift": 0.0159664629909638,
+      "brier_unshifted": 0.09912506764014258,
+      "brier_shifted": 0.09913964525620328,
+      "log_loss_unshifted": 0.3427689909384615,
+      "log_loss_shifted": 0.34283292454354597,
+      "mean_pred_shifted": 0.12007254462309824,
+      "shifted_beats_unshifted_brier": false
+    }
+  }
+}

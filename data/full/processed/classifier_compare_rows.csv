@@ -1,0 +1,3 @@
+company_id,company,year,status_sonnet,status_haiku,label_sonnet,label_haiku,reason_sonnet,reason_haiku,event_date_sonnet,event_date_haiku
+C0006,Walgreens,2019,labeled,labeled,1,0,departure announced within 12 months,no departure announced within 12 months,2020-07-27,
+C0006,Walgreens,2020,dropped,labeled,,0,departure already public at 10-K date,no departure announced within 12 months,2020-07-27,

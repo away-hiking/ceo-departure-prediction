@@ -1,0 +1,100 @@
+company_id,year,status,call,chars,notes
+K1001039,2019,labeled,A,33596,
+K1001039,2019,labeled,B,15318,
+K1001039,2019,labeled,C,11060,"5.02 cut to 3,000 of 4,079 characters; 5.02 cut to 3,000 of 3,861 characters"
+K100493,2026,open,A,22640,
+K100493,2026,open,B,17561,
+K100493,2026,open,C,14737,"5.02 cut to 3,000 of 4,352 characters; 5.02 cut to 3,000 of 3,826 characters; 5.02 cut to 3,000 of 4,997 characters; proxy cut to 3,000 of 3,726 characters"
+K1018840,2012,labeled,A,25081,
+K1018840,2012,labeled,B,30830,
+K1018840,2012,labeled,C,6109,"5.02 cut to 3,000 of 4,765 characters; proxy cut to 3,000 of 10,362 characters"
+K1032033,2012,labeled,A,52283,
+K1032033,2012,labeled,B,20142,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+K1032033,2012,labeled,C,367,
+K1054374,2014,labeled,A,33263,
+K1054374,2014,labeled,B,15719,
+K1054374,2014,labeled,C,2059,
+K1110783,2016,labeled,A,43413,
+K1110783,2016,labeled,B,27907,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+K1110783,2016,labeled,C,5526,"proxy cut to 3,000 of 14,934 characters"
+K12659,2013,labeled,A,56728,"new risk text cut to 40,000 of 56,823 characters"
+K12659,2013,labeled,B,18989,"release cut to 5,000 of 5,534 characters"
+K12659,2013,labeled,C,9168,"5.02 cut to 3,000 of 4,050 characters; 5.02 cut to 3,000 of 5,372 characters; proxy cut to 3,000 of 6,019 characters"
+K1267238,2021,labeled,A,51226,
+K1267238,2021,labeled,B,24232,"release cut to 5,000 of 5,460 characters; release cut to 5,000 of 5,530 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+K1267238,2021,labeled,C,9364,"proxy cut to 3,000 of 6,407 characters"
+K1336920,2026,open,A,30116,
+K1336920,2026,open,B,16998,"release cut to 5,000 of 5,084 characters"
+K1336920,2026,open,C,3070,"proxy cut to 3,000 of 8,752 characters"
+K1393311,2013,labeled,A,42359,
+K1393311,2013,labeled,B,14196,
+K1393311,2013,labeled,C,1695,
+K14693,2024,labeled,A,25471,
+K14693,2024,labeled,B,18149,
+K14693,2024,labeled,C,5840,"proxy cut to 3,000 of 3,354 characters"
+K1585689,2024,labeled,A,37535,
+K1585689,2024,labeled,B,19590,
+K1585689,2024,labeled,C,5058,"proxy cut to 3,000 of 4,640 characters"
+K16732,2014,labeled,A,24641,
+K16732,2014,labeled,B,20931,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,034 characters"
+K16732,2014,labeled,C,7910,"proxy cut to 3,000 of 6,219 characters"
+K1690820,2026,open,A,26961,
+K1690820,2026,open,B,22735,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+K1690820,2026,open,C,2620,
+K1783879,2026,open,A,56409,"new risk text cut to 40,000 of 70,585 characters"
+K1783879,2026,open,B,23117,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+K1783879,2026,open,C,7096,"proxy cut to 3,000 of 11,305 characters"
+K18926,2021,labeled,A,56491,"new risk text cut to 40,000 of 44,628 characters"
+K18926,2021,labeled,B,18766,"release cut to 5,000 of 5,285 characters; release cut to 5,000 of 5,097 characters"
+K18926,2021,labeled,C,11608,"5.02 cut to 3,000 of 6,578 characters; 5.02 cut to 3,000 of 3,296 characters; proxy cut to 3,000 of 7,638 characters"
+K1932393,2023,labeled,A,8266,no risk comparison
+K1932393,2023,labeled,B,8450,
+K1932393,2023,labeled,C,8152,"5.02 cut to 3,000 of 4,656 characters; 5.02 cut to 3,000 of 6,516 characters; no proxy in 15 months"
+K19617,2022,labeled,A,29108,
+K19617,2022,labeled,B,17961,"release cut to 5,000 of 5,408 characters"
+K19617,2022,labeled,C,16581,"5.02 cut to 3,000 of 4,262 characters; proxy cut to 3,000 of 37,513 characters"
+K200406,2023,labeled,A,30842,
+K200406,2023,labeled,B,18727,"release cut to 5,000 of 5,483 characters; release cut to 5,000 of 5,310 characters; release cut to 5,000 of 5,534 characters"
+K200406,2023,labeled,C,5596,"proxy cut to 3,000 of 8,797 characters"
+K21344,2017,dropped,A,26118,
+K21344,2017,dropped,B,17034,"release cut to 5,000 of 5,534 characters"
+K21344,2017,dropped,C,7236,
+K21665,2017,labeled,A,20878,
+K21665,2017,labeled,B,16435,
+K21665,2017,labeled,C,7454,
+K33185,2019,labeled,A,40942,
+K33185,2019,labeled,B,19442,
+K33185,2019,labeled,C,12800,"5.02 cut to 3,000 of 8,860 characters; proxy cut to 3,000 of 19,103 characters"
+K39899,2013,labeled,A,18235,
+K39899,2013,labeled,B,10829,
+K39899,2013,labeled,C,4470,"5.02 cut to 3,000 of 4,203 characters"
+K60086,2013,labeled,A,33135,
+K60086,2013,labeled,B,8361,
+K60086,2013,labeled,C,69,
+K766704,2014,labeled,A,52436,
+K766704,2014,labeled,B,20597,
+K766704,2014,labeled,C,7390,
+K779152,2025,labeled,A,25739,
+K779152,2025,labeled,B,25025,
+K779152,2025,labeled,C,2510,
+K80661,2012,labeled,A,24180,
+K80661,2012,labeled,B,19944,
+K80661,2012,labeled,C,6145,
+K814453,2022,labeled,A,30083,
+K814453,2022,labeled,B,18329,
+K814453,2022,labeled,C,9153,"5.02 cut to 3,000 of 9,212 characters; 5.02 cut to 3,000 of 9,194 characters; proxy cut to 3,000 of 4,433 characters"
+K821189,2023,labeled,A,27442,
+K821189,2023,labeled,B,9401,
+K821189,2023,labeled,C,7326,"5.02 cut to 3,000 of 7,495 characters"
+K858470,2015,labeled,A,29241,
+K858470,2015,labeled,B,19303,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,202 characters; release cut to 5,000 of 5,534 characters"
+K858470,2015,labeled,C,69,
+K92230,2021,dropped,A,55248,
+K92230,2021,dropped,B,15967,"release cut to 5,000 of 5,348 characters"
+K92230,2021,dropped,C,5745,"proxy cut to 3,000 of 6,320 characters"
+K93410,2012,labeled,A,17734,
+K93410,2012,labeled,B,34513,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,156 characters; release cut to 5,000 of 5,018 characters; release cut to 5,000 of 5,534 characters"
+K93410,2012,labeled,C,7671,"5.02 cut to 3,000 of 3,676 characters"
+K943819,2025,labeled,A,56535,"new risk text cut to 40,000 of 46,216 characters"
+K943819,2025,labeled,B,14645,
+K943819,2025,labeled,C,5669,"proxy cut to 3,000 of 5,573 characters"

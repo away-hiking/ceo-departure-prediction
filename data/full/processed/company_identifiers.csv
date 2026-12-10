@@ -1,0 +1,119 @@
+company_id,company,kind,value,start,end,evidence,status
+C0001,Disney,index_ticker,DIS,1996-01-02,,membership list,ticker may be backdated
+C0001,Disney,name,DC HOLDCO INC,1995-09-20,1996-01-18,SEC ID 1001039,SEC name; dates approximate
+C0001,Disney,name,WALT DISNEY CO/,1996-10-15,2019-03-18,SEC ID 1001039,SEC name; dates approximate
+C0001,Disney,name,TWDC Enterprises 18 Corp.,2019-03-18,2019-03-19,SEC ID 1001039,SEC name; dates approximate
+C0001,Disney,name,Walt Disney Co,2019-03-20,,SEC ID 1744489,SEC name; dates approximate
+C0001,Disney,sec_id,1001039,,2019-03-19,8-K12B filed 2019-03-20 under the new SEC ID,from SEC index
+C0001,Disney,sec_id,1744489,2019-03-20,,8-K12B filed 2019-03-20,from SEC index
+C0001,Disney,ticker,DIS,,,,current SEC ticker; history from memory
+C0002,Starbucks,index_ticker,SBUX,2000-06-08,,membership list,ticker may be backdated
+C0002,Starbucks,name,STARBUCKS CORP,,,SEC ID 829224,SEC name; dates approximate
+C0002,Starbucks,sec_id,829224,,,,from SEC index
+C0002,Starbucks,ticker,SBUX,,,,current SEC ticker; history from memory
+C0003,Celgene,index_ticker,CELG,2006-11-06,2019-11-20,membership list,ticker may be backdated
+C0003,Celgene,name,CELGENE CORP /DE/,,2019-11-20,SEC ID 816284,SEC name; dates approximate
+C0003,Celgene,sec_id,816284,,2019-11-20,acquired: 8-K Items 2.01 and 5.01 filed 2019-11-20,from SEC index
+C0003,Celgene,ticker,CELG,,2019-11-20,delisting notice (25-NSE) filed 2019-11-20,from memory; end from SEC index
+C0004,Twitter,index_ticker,TWTR,2018-06-07,2022-10-31,membership list,ticker may be backdated
+C0004,Twitter,name,Twitter Inc,2007-11-30,2010-01-08,SEC ID 1418091,SEC name; dates approximate
+C0004,Twitter,name,"TWITTER, INC.",2010-01-08,2022-10-31,SEC ID 1418091,SEC name; dates approximate
+C0004,Twitter,sec_id,1418091,,2022-10-31,acquired: 8-K Items 2.01 and 5.01 filed 2022-10-31,from SEC index
+C0004,Twitter,ticker,TWTR,2013-11-07,2022-10-28,delisting notice (25-NSE) filed 2022-10-28,from memory; end from SEC index
+C0005,Gap,index_ticker,GPS,1996-01-02,2022-02-02,membership list,ticker may be backdated
+C0005,Gap,name,GAP INC,,,SEC ID 39911,SEC name; dates approximate
+C0005,Gap,sec_id,39911,,,,from SEC index
+C0005,Gap,ticker,GPS,,2024-08-21,,from memory
+C0005,Gap,ticker,GAP,2024-08-22,,,current SEC ticker; start from memory
+C0006,Walgreens,index_ticker,WBA,1996-01-02,2025-08-28,membership list,ticker may be backdated
+C0006,Walgreens,name,WALGREEN CO,,2014-12-30,SEC ID 104207,SEC name; dates approximate
+C0006,Walgreens,name,"Walgreens Boots Alliance, Inc.",2014-12-31,2025-08-28,SEC ID 1618921,SEC name; dates approximate
+C0006,Walgreens,sec_id,104207,,2014-12-30,8-K12B filed 2014-12-31 under the new SEC ID,from SEC index
+C0006,Walgreens,sec_id,1618921,2014-12-31,2025-08-28,8-K12B filed 2014-12-31; acquired: 8-K Items 2.01 and 5.01 filed 2025-08-28,from SEC index
+C0006,Walgreens,ticker,WAG,,2014-12-30,,from memory
+C0006,Walgreens,ticker,WBA,2014-12-31,2025-08-28,delisting notice (25-NSE) filed 2025-08-28,from memory; end from SEC index
+C0007,CSX,index_ticker,CSX,1996-01-02,,membership list,ticker may be backdated
+C0007,CSX,name,CSX CORP,,,SEC ID 277948,SEC name; dates approximate
+C0007,CSX,sec_id,277948,,,,from SEC index
+C0007,CSX,ticker,CSX,,,,current SEC ticker; history from memory
+C0008,United Airlines,index_ticker,UAL,2015-09-03,,membership list,ticker may be backdated
+C0008,United Airlines,name,UAL CORP /DE/,1994-08-08,2010-09-30,SEC ID 100517,SEC name; dates approximate
+C0008,United Airlines,name,"United Continental Holdings, Inc.",2010-07-22,2019-06-27,SEC ID 100517,SEC name; dates approximate
+C0008,United Airlines,name,"United Airlines Holdings, Inc.",2019-06-27,,SEC ID 100517,SEC name; dates approximate
+C0008,United Airlines,sec_id,100517,,,,from SEC index
+C0008,United Airlines,ticker,UAUA,,2010-09-30,,from memory
+C0008,United Airlines,ticker,UAL,2010-10-01,,,current SEC ticker; start from memory
+C0009,DXC,index_ticker,DXC,1996-01-02,2015-12-01,membership list,ticker may be backdated
+C0009,DXC,index_ticker,DXC,2017-04-04,2023-10-02,membership list,ticker may be backdated
+C0009,DXC,name,COMPUTER SCIENCES CORP,,2017-05-31,SEC ID 23082,SEC name; dates approximate
+C0009,DXC,name,DXC Technology Co,2017-04-01,,SEC ID 1688568,SEC name; dates approximate
+C0009,DXC,sec_id,23082,,2017-05-31,merger 8-Ks filed 2017-04-06; kept to May 31 so its 2017-05-26 10-K is the 2017 row,from SEC index; user decision
+C0009,DXC,sec_id,1688568,2017-04-01,,merger 8-Ks filed 2017-04-06; overlaps the old SEC ID on purpose,from SEC index; exact day from memory
+C0009,DXC,ticker,CSC,,2017-04-02,delisting notice (25-NSE) filed 2017-04-03,from memory
+C0009,DXC,ticker,DXC,2017-04-03,,,current SEC ticker; start from memory
+C0010,Baker Hughes Inc,index_ticker,BHGE,1996-01-02,2017-07-02,membership list,ticker may be backdated
+C0010,Baker Hughes Inc,name,BAKER HUGHES INC,1994-02-14,2017-06-30,SEC ID 808362,SEC name; dates approximate
+C0010,Baker Hughes Inc,name,BAKER HUGHES a GE Co LLC,2017-04-28,2017-07-02,SEC ID 808362,SEC name; dates approximate
+C0010,Baker Hughes Inc,sec_id,808362,,2017-07-02,8-K12B filed 2017-07-03 under the new SEC ID,from SEC index
+C0010,Baker Hughes Inc,ticker,BHI,,2017-07-02,,from memory
+C0011,Baker Hughes Co,index_ticker,BHGE,2017-07-03,2019-10-18,membership list,ticker may be backdated
+C0011,Baker Hughes Co,index_ticker,BKR,2019-10-18,,membership list,ticker may be backdated
+C0011,Baker Hughes Co,name,Baker Hughes a GE Co,2017-07-03,2019-10-10,SEC ID 1701605,SEC name; dates approximate
+C0011,Baker Hughes Co,name,Baker Hughes Co,2019-10-10,,SEC ID 1701605,SEC name; dates approximate
+C0011,Baker Hughes Co,sec_id,1701605,2017-07-03,,8-K12B filed 2017-07-03,proposed: new company after the GE merger; user to decide
+C0011,Baker Hughes Co,ticker,BHGE,2017-07-03,2019-10-17,8-K Item 5.03 filed 2019-10-17,from memory; end from SEC index
+C0011,Baker Hughes Co,ticker,BKR,2019-10-18,,,current SEC ticker; start from membership list
+C0012,Apollo,index_ticker,APO,2024-12-23,,membership list,ticker may be backdated
+C0012,Apollo,name,Apollo Global Management LLC,2007-08-30,2019-09-05,SEC ID 1411494,SEC name; dates approximate
+C0012,Apollo,name,"Apollo Global Management, Inc.",2019-09-05,2021-12-29,SEC ID 1411494,SEC name; dates approximate
+C0012,Apollo,name,"Apollo Asset Management, Inc.",2021-12-29,2021-12-31,SEC ID 1411494,SEC name; dates approximate
+C0012,Apollo,name,"Apollo Global Management, Inc.",2022-01-01,,SEC ID 1858681,SEC name; dates approximate
+C0012,Apollo,sec_id,1411494,,2021-12-31,8-K12B filed 2022-01-03 under the new SEC ID,from SEC index; exact day from memory
+C0012,Apollo,sec_id,1858681,2022-01-01,,8-K12B filed 2022-01-03,from SEC index; exact day from memory
+C0012,Apollo,ticker,APO,,,,current SEC ticker; history from memory
+C0013,Cadence,index_ticker,CDNS,2017-09-18,,membership list,ticker may be backdated
+C0013,Cadence,name,CADENCE DESIGN SYSTEMS INC,,,SEC ID 813672,SEC name; dates approximate
+C0013,Cadence,sec_id,813672,,,,from SEC index
+C0013,Cadence,ticker,CDNS,,,,current SEC ticker; history from memory
+C0014,KLA,index_ticker,KLAC,1997-09-15,,membership list,ticker may be backdated
+C0014,KLA,name,KLA INSTRUMENTS CORP,1994-01-26,1997-02-11,SEC ID 319201,SEC name; dates approximate
+C0014,KLA,name,KLA TENCOR CORP,1997-09-10,2019-07-03,SEC ID 319201,SEC name; dates approximate
+C0014,KLA,name,KLA CORP,2019-07-03,,SEC ID 319201,SEC name; dates approximate
+C0014,KLA,sec_id,319201,,,,from SEC index
+C0014,KLA,ticker,KLAC,,,,current SEC ticker; history from memory
+C0015,Lamb Weston,index_ticker,LW,2018-12-03,2026-03-23,membership list,ticker may be backdated
+C0015,Lamb Weston,name,"Lamb Weston Holdings, Inc.",,,SEC ID 1679273,SEC name; dates approximate
+C0015,Lamb Weston,sec_id,1679273,,,spun off: 8-K filed 2016-11-10,from SEC index
+C0015,Lamb Weston,ticker,LW,,,,current SEC ticker
+C0016,Otis,index_ticker,OTIS,2020-04-03,,membership list,ticker may be backdated
+C0016,Otis,name,Otis Worldwide Corp,,,SEC ID 1781335,SEC name; dates approximate
+C0016,Otis,sec_id,1781335,,,spun off: 8-K filed 2020-04-03,from SEC index
+C0016,Otis,ticker,OTIS,,,,current SEC ticker
+C0017,PPL,index_ticker,PPL,1996-01-02,,membership list,ticker may be backdated
+C0017,PPL,name,PP&L RESOURCES INC,1995-04-27,2000-02-07,SEC ID 922224,SEC name; dates approximate
+C0017,PPL,name,PPL Corp,2000-02-07,,SEC ID 922224,SEC name; dates approximate
+C0017,PPL,sec_id,922224,,,,from SEC index
+C0017,PPL,ticker,PPL,,,,current SEC ticker; history from memory
+C0018,Public Storage,index_ticker,PSA,2007-03-20,,membership list,ticker may be backdated
+C0018,Public Storage,name,Public Storage,2007-06-06,,SEC ID 1393311,SEC name; dates approximate
+C0018,Public Storage,sec_id,318380,,2007-06-05,8-K12B filed 2007-06-06 under the new SEC ID,number seen in an accession prefix; index not downloaded
+C0018,Public Storage,sec_id,1393311,2007-06-06,,8-K12B filed 2007-06-06,from SEC index
+C0018,Public Storage,ticker,PSA,,,,current SEC ticker; history from memory
+C0019,SanDisk (old),index_ticker,SNDK,2006-04-20,2016-05-12,membership list,ticker may be backdated
+C0019,SanDisk (old),name,SANDISK CORP,,2016-05-12,SEC ID 1000180,SEC name; dates approximate
+C0019,SanDisk (old),sec_id,1000180,,2016-05-12,acquired: 8-K Items 2.01 and 5.01 filed 2016-05-12,from SEC index
+C0019,SanDisk (old),ticker,SNDK,,2016-05-12,delisting notice (25-NSE) filed 2016-05-12,from memory; end from SEC index
+C0020,SanDisk (new),index_ticker,SNDK,2025-11-28,,membership list,ticker may be backdated
+C0020,SanDisk (new),name,Sandisk Corp,,,SEC ID 2023554,SEC name; dates approximate
+C0020,SanDisk (new),sec_id,2023554,,,spun off: 8-K filed 2025-02-24,from SEC index
+C0020,SanDisk (new),tenure_source,106040,,2025-02-23,Western Digital: CEO believed to have moved from there at the spin-off,from memory; confirm from signatures
+C0020,SanDisk (new),ticker,SNDK,2025-02-24,,,current SEC ticker; start approximate
+C0021,Target,index_ticker,TGT,1996-01-02,,membership list,ticker may be backdated
+C0021,Target,name,DAYTON HUDSON CORP,1994-12-09,1999-04-12,SEC ID 27419,SEC name; dates approximate
+C0021,Target,name,TARGET CORP,1999-04-12,,SEC ID 27419,SEC name; dates approximate
+C0021,Target,sec_id,27419,,,,from SEC index
+C0021,Target,ticker,TGT,,,,current SEC ticker; history from memory
+C0022,Take-Two,index_ticker,TTWO,2018-03-19,,membership list,ticker may be backdated
+C0022,Take-Two,name,TAKE TWO INTERACTIVE SOFTWARE INC,,,SEC ID 946581,SEC name; dates approximate
+C0022,Take-Two,sec_id,946581,,,,from SEC index
+C0022,Take-Two,ticker,TTWO,,,,current SEC ticker; history from memory

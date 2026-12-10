@@ -1,0 +1,901 @@
+line,case,part,item,claim,source_cited,quote,verdict,note
+1,Case 1,bottom line,"<bound method IndexOpsMixin.item of line                                                            1
+case                                                       Case 1
+part                                                  bottom line
+item                                                            1
+claim           The model puts the chance of a CEO departure a...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 0, dtype: object>","The model puts the chance of a CEO departure announcement within 12 months at 10%, near the 11% average in the training data (11 departures in 104 company-years). All of the individual factor pushes are slight.",FACTS TABLE,,right,"Matches the FACTS TABLE probability (10%), training average (11%, 11 departures in 104 company-years), and slight push strength for all six listed factors."
+2,Case 1,raises,"<bound method IndexOpsMixin.item of line                                                            2
+case                                                       Case 1
+part                                                       raises
+item                                                            1
+claim           The AI reader scored substantively new risks a...
+source_cited               RISK FACTORS: NEW OR CHANGED SENTENCES
+quote           we announced a plan to undertake certain corpo...
+verdict                                                       NaN
+note                                                          NaN
+Name: 1, dtype: object>","The AI reader scored substantively new risks at 2 of 3, above average, and the model associates higher values with higher departure risk. The new risks include a restructuring from four segments to two.",RISK FACTORS: NEW OR CHANGED SENTENCES,"we announced a plan to undertake certain corporate realignments and restructure our four operating segments to focus on two operating segments, OFSE and IET",right,"Matches the FACTS TABLE score (2 on a 0-3 scale, above average, higher values go with a higher estimate) and is supported verbatim by the cited Risk Factors excerpt."
+3,Case 1,raises,"<bound method IndexOpsMixin.item of line                                                            3
+case                                                       Case 1
+part                                                       raises
+item                                                            2
+claim           CEO tone in earnings releases was scored 0, be...
+source_cited                    Earnings release filed [FY]-10-19
+quote           The macro outlook has grown increasingly uncer...
+verdict                                                       NaN
+note                                                          NaN
+Name: 2, dtype: object>","CEO tone in earnings releases was scored 0, below the training average, and the model associates lower tone scores with a higher estimate. The AI reader saw confident remarks on oil and gas mixed with caution on the macro outlook.",Earnings release filed [FY]-10-19,"The macro outlook has grown increasingly uncertain as the global economy is dealing with strong inflationary pressures, a rising interest rate environment, and sizeable fluctuations in global currencies.",right,"Accurately reports the FACTS TABLE score (0, below average, higher values go with a lower estimate) and AI reader's reason, and the verbatim quote from the [FY]-10-19 release backs the macro caution alongside the release's positive oil and gas outlook."
+4,Case 1,raises,"<bound method IndexOpsMixin.item of line                                                            4
+case                                                       Case 1
+part                                                       raises
+item                                                            3
+claim           Public-float market value rose 66.6% since the...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 3, dtype: object>","Public-float market value rose 66.6% since the prior 10-K, above average, and the model associates larger increases with higher departure risk. This is a pattern the model learned from past cases.",FACTS TABLE,,right,"Accurately states the +66.6% change, above-average status, and learned upward association in the FACTS TABLE without implying causation."
+5,Case 1,lowers,"<bound method IndexOpsMixin.item of line                                                            5
+case                                                       Case 1
+part                                                       lowers
+item                                                            1
+claim           The CEO is 49, below the training average, and...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 4, dtype: object>","The CEO is 49, below the training average, and the model associates older CEOs with higher departure risk, so a younger age lowers the estimate slightly.",FACTS TABLE,,right,"Accurately reflects the FACTS TABLE values (CEO age 49, below training average, higher values go with a higher estimate, slight push down)."
+6,Case 1,lowers,"<bound method IndexOpsMixin.item of line                                                            6
+case                                                       Case 1
+part                                                       lowers
+item                                                            2
+claim           The company reported a net loss in the latest ...
+source_cited    MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 c...
+quote           Income before income taxes was $22 million in ...
+verdict                                                       NaN
+note                                                          NaN
+Name: 5, dtype: object>","The company reported a net loss in the latest year, and the model associates 'yes' with a lower estimate, a pattern learned from past cases. The filing shows income before taxes of only $22 million, including non-operating losses.","MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 characters)","Income before income taxes was $22 million in [FY], and included other non-operating losses of $911 million and net interest expense of $252 million.",right,"Accurately conveys the FACTS TABLE net loss factor ('yes', lower estimate) and quotes the exact pre-tax income and non-operating loss figures from the 10-K MD&A overview."
+7,Case 1,lowers,"<bound method IndexOpsMixin.item of line                                                            7
+case                                                       Case 1
+part                                                       lowers
+item                                                            3
+claim           The AI reader found poor results blamed on out...
+source_cited                    Earnings release filed [FY]-10-19
+quote           The macro outlook has grown increasingly uncer...
+verdict                                                       NaN
+note                                                          NaN
+Name: 6, dtype: object>","The AI reader found poor results blamed on outside factors, and the model associates this with lower risk. Releases cite inflation, interest rates and currency swings.",Earnings release filed [FY]-10-19,"The macro outlook has grown increasingly uncertain as the global economy is dealing with strong inflationary pressures, a rising interest rate environment, and sizeable fluctuations in global currencies.",partly,"The FACTS TABLE direction and wording are right, and the quote is verbatim from the [FY]-10-19 release, but that quote describes the forward macro outlook rather than blaming weak Q1/Q2 results on outside factors (and GAAP net loss in Q3 was not attributed to those items in the excerpt)."
+8,Case 1,watch,"<bound method IndexOpsMixin.item of line                                                            8
+case                                                       Case 1
+part                                                        watch
+item                                                            1
+claim           The restructuring into two segments is a state...
+source_cited                    Earnings release filed [FY]-10-19
+quote           [Company] is restructuring its four product co...
+verdict                                                       NaN
+note                                                          NaN
+Name: 7, dtype: object>",The restructuring into two segments is a stated cost program that can be tracked over the year.,Earnings release filed [FY]-10-19,"[Company] is restructuring its four product companies to focus on two reporting business segments and streamlining its corporate structure, which is expected to deliver at least $150 million in cost savings",right,"Supported verbatim by the OUTLOOK section of the [FY]-10-19 earnings release, which states the reorganization is expected to deliver at least $150 million in cost savings."
+9,Case 1,watch,"<bound method IndexOpsMixin.item of line                                                            9
+case                                                       Case 1
+part                                                        watch
+item                                                            2
+claim           Two announced transactions have stated closing...
+source_cited    MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 c...
+quote           The Altus transaction is expected to close in ...
+verdict                                                       NaN
+note                                                          NaN
+Name: 8, dtype: object>","Two announced transactions have stated closing windows, which readers can follow.","MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 characters)",The Altus transaction is expected to close in the first half of [FY+1].,right,The 10-K MD&A excerpt explicitly states two closing windows: Altus Intervention expected to close in the first half of [FY+1] and the Nexus Controls sale to [Brand B] expected to close in mid-[FY+1].
+10,Case 2,bottom line,"<bound method IndexOpsMixin.item of line                                                           10
+case                                                       Case 2
+part                                                  bottom line
+item                                                            1
+claim           The model puts the chance that a [CEO] departu...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 9, dtype: object>","The model puts the chance that a [CEO] departure is announced within 12 months at 10%, near the 11% training average (11 departures in 104 company-years). The factors pushing up and down are all slight.",FACTS TABLE,,right,"Matches the FACTS TABLE probability (10%), training average (11%, 11 departures in 104 company-years), and slight push strength for all factors."
+11,Case 2,raises,"<bound method IndexOpsMixin.item of line                                                           11
+case                                                       Case 2
+part                                                       raises
+item                                                            1
+claim           Revenue growth over two years was +54.3%, abov...
+source_cited                  Earnings release filed [FY+1]-02-04
+quote           [FY] highlights include record origination act...
+verdict                                                       NaN
+note                                                          NaN
+Name: 10, dtype: object>","Revenue growth over two years was +54.3%, above the training average, and the model associates higher growth with a slightly higher estimate, a pattern it learned from past cases. The company described [FY] as a very strong year.",Earnings release filed [FY+1]-02-04,"[FY] highlights include record origination activity exceeding $220 billion, inflows of more than $150 billion, and assets under management surpassing $750 billion.",right,"Accurately reports the FACTS TABLE factor (+54.3%, above average, higher values go with a higher estimate) and is supported by the [FY+1]-02-04 earnings release, where the CEO explicitly calls [FY] a 'very strong year' right before the quoted sentence."
+12,Case 2,raises,"<bound method IndexOpsMixin.item of line                                                           12
+case                                                       Case 2
+part                                                       raises
+item                                                            2
+claim           One shareholder-pressure keyword was counted i...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 11, dtype: object>","One shareholder-pressure keyword was counted in 8-Ks, above the training average. This counts wording only, not a confirmed event, and the model associates it with a slightly higher estimate.",FACTS TABLE,,right,"Accurately reflects the FACTS TABLE count (1, above average, higher values go with a higher estimate) and properly notes that a keyword count reflects wording rather than a confirmed event."
+13,Case 2,raises,"<bound method IndexOpsMixin.item of line                                                           13
+case                                                       Case 2
+part                                                       raises
+item                                                            3
+claim           The AI reader scored successor signals at 1 of...
+source_cited                     8-K Item 5.02 filed [FY+1]-01-15
+quote           the independent members of the board of direct...
+verdict                                                       NaN
+note                                                          NaN
+Name: 12, dtype: object>","The AI reader scored successor signals at 1 of 2, citing the new President appointment, and the model associates this with slightly higher risk. The filing names no heir apparent.",8-K Item 5.02 filed [FY+1]-01-15,"the independent members of the board of directors (the “Board”) of [Company] (“AGM”, “we” or “our”) approved the appointment of Jim Zelter as President of AGM, which was effective immediately upon approval.",right,"Accurately states the FACTS TABLE score (1 on a 0-2 scale, above average, higher values go with a higher estimate) and AI reader's note, backed verbatim by the [FY+1]-01-15 Form 8-K Item 5.02."
+14,Case 2,lowers,"<bound method IndexOpsMixin.item of line                                                           14
+case                                                       Case 2
+part                                                       lowers
+item                                                            1
+claim           A new Schedule 13D was filed in the past 12 mo...
+source_cited                Schedule 13D filed [FY]-11-08, Item 4
+quote           the Issuer will nominate each Principal (or hi...
+verdict                                                       NaN
+note                                                          NaN
+Name: 13, dtype: object>","A new Schedule 13D was filed in the past 12 months, and the model associates this with slightly lower risk. The filing describes a stockholders agreement under which the principals are nominated to the board.","Schedule 13D filed [FY]-11-08, Item 4","the Issuer will nominate each Principal (or his designee, as applicable) as part of the director slate of the Issuer’s board of directors (the “ Board ”)",right,"Accurately reflects the FACTS TABLE factor ('yes', lower estimate) and is backed verbatim by Item 4 of the [FY]-11-08 Schedule 13D."
+15,Case 2,lowers,"<bound method IndexOpsMixin.item of line                                                           15
+case                                                       Case 2
+part                                                       lowers
+item                                                            2
+claim           Net debt / EBITDA is flagged as not meaningful...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 14, dtype: object>","Net debt / EBITDA is flagged as not meaningful (negative EBITDA or a financial firm), and the model associates this with slightly lower risk.",FACTS TABLE,,right,"Accurately states the FACTS TABLE indicator ('yes', above average, 'yes' goes with a lower estimate, slight push)."
+16,Case 2,lowers,"<bound method IndexOpsMixin.item of line                                                           16
+case                                                       Case 2
+part                                                       lowers
+item                                                            3
+claim           CEO tenure of about 3.0 years is below the tra...
+source_cited                     8-K Item 5.02 filed [FY+1]-01-31
+quote           The new agreement governs Mr. [CEO]’s employme...
+verdict                                                       NaN
+note                                                          NaN
+Name: 15, dtype: object>","CEO tenure of about 3.0 years is below the training average, and the model associates shorter tenure with slightly lower risk. The board also approved a new five-year agreement for the CEO.",8-K Item 5.02 filed [FY+1]-01-31,The new agreement governs Mr. [CEO]’s employment for the next five years.,right,"Accurately reflects the FACTS TABLE tenure ('about 3.0 years' per the Data note, below average, higher values go with a higher estimate) and is supported verbatim by the [FY+1]-01-31 Form 8-K Item 5.02."
+17,Case 2,watch,"<bound method IndexOpsMixin.item of line                                                           17
+case                                                       Case 2
+part                                                        watch
+item                                                            1
+claim           The CEO's new five-year employment agreement r...
+source_cited                     8-K Item 5.02 filed [FY+1]-01-31
+quote           Mr. [CEO] will be granted, annually for the ne...
+verdict                                                       NaN
+note                                                          NaN
+Name: 16, dtype: object>","The CEO's new five-year employment agreement runs through its term, with pay deferred in part; a change to this arrangement would be worth following.",8-K Item 5.02 filed [FY+1]-01-31,"Mr. [CEO] will be granted, annually for the next five years, rights to receive an amount equal to a percentage of the performance fee income from funds that we manage",right,"Supported by the [FY+1]-01-31 Form 8-K Item 5.02 (which confirms the five-year agreement, the verbatim quote, and that '[CEO] deferred the initial amount for three years')."
+18,Case 2,watch,"<bound method IndexOpsMixin.item of line                                                           18
+case                                                       Case 2
+part                                                        watch
+item                                                            2
+claim           The new President's role in the leadership str...
+source_cited                     8-K Item 5.02 filed [FY+1]-01-15
+quote           Mr. [Name] continues to serve as a member of t...
+verdict                                                       NaN
+note                                                          NaN
+Name: 17, dtype: object>","The new President's role in the leadership structure is worth following, as the filing says nothing about succession plans.",8-K Item 5.02 filed [FY+1]-01-15,"Mr. [Name] continues to serve as a member of the AGM Board, but as of such date he ceased being Co-President of [Company] Asset Management, Inc.",right,"The [FY+1]-01-15 Form 8-K Item 5.02 confirms Jim Zelter's appointment as President and transition from Co-President of [Company] Asset Management, Inc., with no mention of CEO succession."
+19,Case 3,bottom line,"<bound method IndexOpsMixin.item of line                                                           19
+case                                                       Case 3
+part                                                  bottom line
+item                                                            1
+claim           The model estimates a 10% probability that a d...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 18, dtype: object>","The model estimates a 10% probability that a departure of [CEO] is announced within 12 months, slightly below the 11% training average (11 departures in 104 company-years). All factor pushes are very small.",FACTS TABLE,,right,"Accurately reports the FACTS TABLE probability (10%), training average (11%, 11 departures in 104 company-years), and slight pushes across all six factors."
+20,Case 3,raises,"<bound method IndexOpsMixin.item of line                                                           20
+case                                                       Case 3
+part                                                       raises
+item                                                            1
+claim           Say-on-pay support at the last annual meeting ...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 19, dtype: object>","Say-on-pay support at the last annual meeting was 82.6%, below the training average; the model associates higher support with lower departure risk, so this adds a very slight push up. The filings excerpted here do not give the vote details.",FACTS TABLE,,right,"Accurately reflects the FACTS TABLE factor (82.6%, below average, higher values go with a lower estimate) and correctly notes that the excerpted filings do not contain the Item 5.07 vote details."
+21,Case 3,raises,"<bound method IndexOpsMixin.item of line                                                           21
+case                                                       Case 3
+part                                                       raises
+item                                                            2
+claim           One-year revenue growth was -0.8%, below the t...
+source_cited                  Earnings release filed [FY+1]-01-23
+quote           Revenue totaled $14.54 billion in [FY], decrea...
+verdict                                                       NaN
+note                                                          NaN
+Name: 20, dtype: object>","One-year revenue growth was -0.8%, below the training average, and the model associates higher growth with lower risk. The earnings release describes full-year revenue as down 1% from the prior year.",Earnings release filed [FY+1]-01-23,"Revenue totaled $14.54 billion in [FY], decreasing 1% year-over-year.",right,"Accurately states the FACTS TABLE growth rate (-0.8%, below average, higher values go with a lower estimate) and is backed verbatim by the [FY+1]-01-23 earnings release."
+22,Case 3,raises,"<bound method IndexOpsMixin.item of line                                                           22
+case                                                       Case 3
+part                                                       raises
+item                                                            3
+claim           The count of guidance-cut wording in earnings ...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 21, dtype: object>","The count of guidance-cut wording in earnings releases was 0, below the training average. The model learned that higher counts go with lower estimates, so this gives a very slight push up; this is a pattern from past cases.",FACTS TABLE,,right,"Accurately reports the FACTS TABLE count (0, below average, higher values go with a lower estimate) and notes the learned pattern without speculating on causation."
+23,Case 3,lowers,"<bound method IndexOpsMixin.item of line                                                           23
+case                                                       Case 3
+part                                                       lowers
+item                                                            1
+claim           A goodwill write-down of $0.11 billion, above ...
+source_cited                  Earnings release filed [FY+1]-01-23
+quote           Results for the fourth quarter include a pre-t...
+verdict                                                       NaN
+note                                                          NaN
+Name: 22, dtype: object>","A goodwill write-down of $0.11 billion, above the training average, is associated by the model with lower departure risk, a pattern learned from past cases. The fourth-quarter release describes the charge.",Earnings release filed [FY+1]-01-23,"Results for the fourth quarter include a pre-tax, non-cash goodwill impairment charge of $108 million.",right,"Accurately conveys the FACTS TABLE factor ($0.11 billion, above average, higher values go with a lower estimate) and is backed verbatim by the $108 million goodwill impairment charge in the [FY+1]-01-23 release."
+24,Case 3,lowers,"<bound method IndexOpsMixin.item of line                                                           24
+case                                                       Case 3
+part                                                       lowers
+item                                                            2
+claim           An AI reader judged that poor results were bla...
+source_cited                  Earnings release filed [FY+1]-01-23
+quote           We managed through substantial impacts from ma...
+verdict                                                       NaN
+note                                                          NaN
+Name: 23, dtype: object>","An AI reader judged that poor results were blamed on outside factors, and the model associates this with lower risk. The CEO's year-end comments cite hurricanes and the bridge outage.",Earnings release filed [FY+1]-01-23,"We managed through substantial impacts from major hurricanes and the Key Bridge outage early in the year and remained focused on delivering industry-leading customer satisfaction,”",right,"Accurately reflects the FACTS TABLE factor ('yes', lower estimate) and AI reader's reason, supported verbatim by the CEO's quote in the [FY+1]-01-23 earnings release."
+25,Case 3,lowers,"<bound method IndexOpsMixin.item of line                                                           25
+case                                                       Case 3
+part                                                       lowers
+item                                                            3
+claim           CEO tenure of 2.4 years is below the training ...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 24, dtype: object>","CEO tenure of 2.4 years is below the training average. The model associates longer tenure with higher risk, so the shorter tenure gives a very slight push down.",FACTS TABLE,,right,"Accurately states the FACTS TABLE value (2.4 years, below average, higher values go with a higher estimate, slight push down)."
+26,Case 3,watch,"<bound method IndexOpsMixin.item of line                                                           26
+case                                                       Case 3
+part                                                        watch
+item                                                            1
+claim           The CEO has said the company will stay focused...
+source_cited                  Earnings release filed [FY+1]-01-23
+quote           We will remain disciplined in delivering safet...
+verdict                                                       NaN
+note                                                          NaN
+Name: 25, dtype: object>",The CEO has said the company will stay focused on service and efficiency while investing in the network this year. Delivery on these stated aims is something readers can follow.,Earnings release filed [FY+1]-01-23,"We will remain disciplined in delivering safety, service, and operating efficiency performance as we invest in the strength and capabilities of our network this year",right,Supported verbatim by the CEO's forward-looking statement in the QUOTES section of the [FY+1]-01-23 earnings release.
+27,Case 3,watch,"<bound method IndexOpsMixin.item of line                                                           27
+case                                                       Case 3
+part                                                        watch
+item                                                            2
+claim           The board added a director who is not independ...
+source_cited                     8-K Item 5.02 filed [FY+1]-01-27
+quote           As a result, the Board determined that Ms. [Na...
+verdict                                                       NaN
+note                                                          NaN
+Name: 26, dtype: object>","The board added a director who is not independent under listing standards, after the Chief Legal Officer's retirement. Further board or executive changes are worth following.",8-K Item 5.02 filed [FY+1]-01-27,"As a result, the Board determined that Ms. [Name] does not qualify as independent under the director independence standards set forth in the applicable NASDAQ listing standards.",right,"The [FY+1]-01-27 Form 8-K Item 5.02 confirms Ms. Begeman's appointment as a non-independent director (and the preceding [FY]-11-12 Form 8-K Item 5.02 announced the Chief Legal Officer's retirement effective January 1, [FY+1])."
+28,Case 4,bottom line,"<bound method IndexOpsMixin.item of line                                                           28
+case                                                       Case 4
+part                                                  bottom line
+item                                                            1
+claim           The model puts the probability that a departur...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 27, dtype: object>","The model puts the probability that a departure of [CEO] is announced within 12 months at 11%, in line with the 11% training average (11 departures in 104 company-years). All of the factor pushes are slight.",FACTS TABLE,,right,"Accurately reports the FACTS TABLE probability (11%), training average (11%, 11 departures in 104 company-years), and slight pushes across all six factors."
+29,Case 4,raises,"<bound method IndexOpsMixin.item of line                                                           29
+case                                                       Case 4
+part                                                       raises
+item                                                            1
+claim           The AI reader scored substantively new risks a...
+source_cited               RISK FACTORS: NEW OR CHANGED SENTENCES
+quote           For example, one of our licensees is experienc...
+verdict                                                       NaN
+note                                                          NaN
+Name: 28, dtype: object>","The AI reader scored substantively new risks at 2 (above average), and the model associates higher values with higher departure risk. The filing adds a new licensee solvency risk that may require the company to spend capital.",RISK FACTORS: NEW OR CHANGED SENTENCES,"For example, one of our licensees is experiencing financial solvency issues, which may require the Company to expend capital resources to help fund their operating expenses in the short term.",right,"Accurately reflects the FACTS TABLE score (2 on a 0-3 scale, above average, higher values go with a higher estimate) and is supported verbatim by the Risk Factors excerpt."
+30,Case 4,raises,"<bound method IndexOpsMixin.item of line                                                           30
+case                                                       Case 4
+part                                                       raises
+item                                                            2
+claim           Total revenue of $36.0 billion is above the tr...
+source_cited    MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 c...
+quote           Consolidated revenues increased 12% to $36.0 b...
+verdict                                                       NaN
+note                                                          NaN
+Name: 29, dtype: object>","Total revenue of $36.0 billion is above the training average, and the model associates higher revenue with a slightly higher estimate. The filing describes this as growth over the prior year.","MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 characters)",Consolidated revenues increased 12% to $36.0 billion in fiscal [FY] compared to $32.3 billion in fiscal [FY-1],right,"Accurately reports the FACTS TABLE revenue ($36.0 billion, above average, higher values go with a higher estimate) and is supported verbatim by the 10-K MD&A overview."
+31,Case 4,raises,"<bound method IndexOpsMixin.item of line                                                           31
+case                                                       Case 4
+part                                                       raises
+item                                                            3
+claim           The AI reader found no poor results blamed on ...
+source_cited                    Earnings release filed [FY]-02-02
+quote           We posted today’s strong results despite chall...
+verdict                                                       NaN
+note                                                          NaN
+Name: 30, dtype: object>","The AI reader found no poor results blamed on outside factors (below average). The model learned that 'yes' goes with a lower estimate, so 'no' pushes slightly upward. Releases show strong results, with China headwinds noted only in the first quarter.",Earnings release filed [FY]-02-02,"We posted today’s strong results despite challenging global consumer and inflationary environments, a soft quarter for retail overall and the unprecedented, COVID-related headwinds that unfolded in China in Q1,”",partly,"The FACTS TABLE direction and quote from the [FY]-02-02 release are accurate, but claiming China headwinds were noted 'only in the first quarter' overlooks the Q2 ([FY]-05-02) and Q3 ([FY]-08-01) releases, which also report China comparable store sales figures."
+32,Case 4,lowers,"<bound method IndexOpsMixin.item of line                                                           32
+case                                                       Case 4
+part                                                       lowers
+item                                                            1
+claim           CEO tenure of 0.7 years is below the training ...
+source_cited                       8-K Item 5.02 filed [FY]-03-21
+quote           announced that [CEO] has assumed the role of c...
+verdict                                                       NaN
+note                                                          NaN
+Name: 31, dtype: object>","CEO tenure of 0.7 years is below the training average, and the model associates shorter tenure with lower departure risk. The filings show [CEO] took over from an interim CEO in March.",8-K Item 5.02 filed [FY]-03-21,"announced that [CEO] has assumed the role of chief executive officer, effective March 20, [FY].",right,"Accurately states the FACTS TABLE tenure (0.7 years, below average, higher values go with a higher estimate) and is supported verbatim by the [FY]-03-21 Form 8-K Item 5.02 noting [Former CEO]'s transition from interim CEO."
+33,Case 4,lowers,"<bound method IndexOpsMixin.item of line                                                           33
+case                                                       Case 4
+part                                                       lowers
+item                                                            2
+claim           CEO age of 56 is below the training average, a...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 32, dtype: object>","CEO age of 56 is below the training average, and the model associates younger age with slightly lower departure risk.",FACTS TABLE,,right,"Accurately reflects the FACTS TABLE values (CEO age 56, below training average, higher values go with a higher estimate, slight push down)."
+34,Case 4,lowers,"<bound method IndexOpsMixin.item of line                                                           34
+case                                                       Case 4
+part                                                       lowers
+item                                                            3
+claim           The AI reader found no successor signals (0, b...
+source_cited                       8-K Item 5.02 filed [FY]-03-28
+quote           approved an amendment to the [Company] Executi...
+verdict                                                       NaN
+note                                                          NaN
+Name: 33, dtype: object>","The AI reader found no successor signals (0, below average), and the model associates fewer signals with lower risk. The severance plan amendment adds the CEO as a participant but describes no exit.",8-K Item 5.02 filed [FY]-03-28,approved an amendment to the [Company] Executive Severance and Change in Control Plan (the “Amended Severance and CIC Plan”) to add the participation of the Company’s chief executive officer (the “ceo”).,right,"Accurately reflects the FACTS TABLE score (0 on a 0-2 scale, below average, higher values go with a higher estimate) and AI reader's reasoning, backed verbatim by the [FY]-03-28 Form 8-K Item 5.02."
+35,Case 4,watch,"<bound method IndexOpsMixin.item of line                                                           35
+case                                                       Case 4
+part                                                        watch
+item                                                            1
+claim           The company says its Reinvention Plan is ahead...
+source_cited                    Earnings release filed [FY]-11-02
+quote           “We are proud that our full fiscal year [FY+1]...
+verdict                                                       NaN
+note                                                          NaN
+Name: 34, dtype: object>",The company says its Reinvention Plan is ahead of schedule and ties its outlook to revenue growth and margin expansion. Readers can track delivery against the next-year guidance.,Earnings release filed [FY]-11-02,"“We are proud that our full fiscal year [FY+1] guidance will be grounded on a balance of both revenue growth and margin expansion,” Ruggeri added.",right,"Both the Reinvention Plan moving ahead of schedule and the [FY+1] guidance grounded on revenue growth and margin expansion appear in the [FY]-11-02 earnings release, with the quote copied verbatim."
+36,Case 4,watch,"<bound method IndexOpsMixin.item of line                                                           36
+case                                                       Case 4
+part                                                        watch
+item                                                            2
+claim           The company flags a licensee in financial diff...
+source_cited               RISK FACTORS: NEW OR CHANGED SENTENCES
+quote           For example, one of our licensees is experienc...
+verdict                                                       NaN
+note                                                          NaN
+Name: 35, dtype: object>","The company flags a licensee in financial difficulty that may need capital support, which can be followed in later filings.",RISK FACTORS: NEW OR CHANGED SENTENCES,"For example, one of our licensees is experiencing financial solvency issues, which may require the Company to expend capital resources to help fund their operating expenses in the short term.",right,Supported verbatim by the Risk Factors excerpt describing a licensee's solvency issues and potential short-term capital funding.
+37,Case 5,bottom line,"<bound method IndexOpsMixin.item of line                                                           37
+case                                                       Case 5
+part                                                  bottom line
+item                                                            1
+claim           The estimated probability that a departure of ...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 36, dtype: object>","The estimated probability that a departure of [CEO] is announced within 12 months is 11%, in line with the 11% average in the training data (11 departures in 104 company-years).",FACTS TABLE,,right,"Accurately reports the FACTS TABLE probability (11%) and training average (11%, 11 departures in 104 company-years)."
+38,Case 5,raises,"<bound method IndexOpsMixin.item of line                                                           38
+case                                                       Case 5
+part                                                       raises
+item                                                            1
+claim           Total revenue of $106.0 billion is above the t...
+source_cited    MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 c...
+quote               Total revenue 106,005 93,561 78,112 13.3 19.8
+verdict                                                       NaN
+note                                                          NaN
+Name: 37, dtype: object>","Total revenue of $106.0 billion is above the training average, and the model associates larger revenue with a slightly higher estimate. The filing shows revenue grew 13.3 percent in the latest year.","MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 characters)","Total revenue 106,005 93,561 78,112 13.3 19.8",right,"Accurately reflects the FACTS TABLE revenue ($106.0 billion, above average, higher values go with a higher estimate) and is supported verbatim by the 10-K MD&A table showing Total revenue of $106,005 million and 13.3% growth."
+39,Case 5,raises,"<bound method IndexOpsMixin.item of line                                                           39
+case                                                       Case 5
+part                                                       raises
+item                                                            2
+claim           CEO age of 63 is above the training average, a...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 38, dtype: object>","CEO age of 63 is above the training average, and the model associates older CEOs with a slightly higher estimate. The age is about, since it is based on an earlier proxy plus elapsed time.",FACTS TABLE,,right,"Accurately states the FACTS TABLE values (CEO age 63, above training average, higher values go with a higher estimate) and reflects the Data note that it is derived from the [FY-1]-04-26 proxy plus elapsed time (though 'The age is about' is slightly awkward phrasing)."
+40,Case 5,raises,"<bound method IndexOpsMixin.item of line                                                           40
+case                                                       Case 5
+part                                                       raises
+item                                                            3
+claim           The AI reader scored successor signals at 1, a...
+source_cited                     8-K Item 5.02 filed [FY-1]-09-01
+quote           Michael E. McNamara, Executive Vice President ...
+verdict                                                       NaN
+note                                                          NaN
+Name: 39, dtype: object>","The AI reader scored successor signals at 1, above average, which the model links to slightly higher risk. The reader tied this to a CIO retirement, not a CEO successor.",8-K Item 5.02 filed [FY-1]-09-01,"Michael E. McNamara, Executive Vice President and Chief Information Officer (CIO), informed [Company] of his intention to retire as [Company] CIO in [FY].",right,"Accurately reflects the FACTS TABLE score (1 on a 0-2 scale, above average, higher values go with a higher estimate) and AI reader's reason, supported verbatim by the [FY-1]-09-01 Form 8-K Item 5.02."
+41,Case 5,lowers,"<bound method IndexOpsMixin.item of line                                                           41
+case                                                       Case 5
+part                                                       lowers
+item                                                            1
+claim           The AI reader scored substantively new risks a...
+source_cited               RISK FACTORS: NEW OR CHANGED SENTENCES
+quote           we have a limited ability to end our relations...
+verdict                                                       NaN
+note                                                          NaN
+Name: 40, dtype: object>","The AI reader scored substantively new risks at 1, below average, and the model associates this with slightly lower risk. The new items mostly expand existing themes, such as the reliance on CVS.",RISK FACTORS: NEW OR CHANGED SENTENCES,"we have a limited ability to end our relationship with CVS, which leases space to operate their clinics and pharmacies within our stores.",right,"Accurately reports the FACTS TABLE score (1 on a 0-3 scale, below average, higher values go with a higher estimate) and AI reader's reason, backed verbatim by the Risk Factors excerpt."
+42,Case 5,lowers,"<bound method IndexOpsMixin.item of line                                                           42
+case                                                       Case 5
+part                                                       lowers
+item                                                            2
+claim           The AI reader rated the CEO's tone in earnings...
+source_cited                    Earnings release filed [FY]-03-01
+quote           “Our strong fourth-quarter performance capped ...
+verdict                                                       NaN
+note                                                          NaN
+Name: 41, dtype: object>","The AI reader rated the CEO's tone in earnings releases at 2, above average, and the model associates upbeat tone with lower risk. The CEO cited record growth.",Earnings release filed [FY]-03-01,"“Our strong fourth-quarter performance capped off a year of record growth in [FY-1], reinforcing the durability of our business model and our confidence in long-term profitable growth,”",right,"Accurately reports the FACTS TABLE score (2 on a -2 to +2 scale, above average, higher values go with a lower estimate) and is supported verbatim by the CEO's quote in the [FY]-03-01 earnings release."
+43,Case 5,lowers,"<bound method IndexOpsMixin.item of line                                                           43
+case                                                       Case 5
+part                                                       lowers
+item                                                            3
+claim           The count of shareholder-pressure wording in 8...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 42, dtype: object>","The count of shareholder-pressure wording in 8-Ks is 0, below average, and the model associates fewer such mentions with slightly lower risk. This is a count of wording, not a confirmed event.",FACTS TABLE,,right,"Accurately reflects the FACTS TABLE count (0, below average, higher values go with a higher estimate) and properly clarifies that it is a wording count rather than a confirmed event."
+44,Case 5,watch,"<bound method IndexOpsMixin.item of line                                                           44
+case                                                       Case 5
+part                                                        watch
+item                                                            1
+claim           The company gave fiscal [FY] targets that resu...
+source_cited                    Earnings release filed [FY]-03-01
+quote           For fiscal year [FY], the Company expects low-...
+verdict                                                       NaN
+note                                                          NaN
+Name: 43, dtype: object>",The company gave fiscal [FY] targets that results can be checked against over the year.,Earnings release filed [FY]-03-01,"For fiscal year [FY], the Company expects low- to mid-single digit revenue growth, an operating margin rate of 8 percent or higher, low-single digit growth in operating margin dollars",right,Supported verbatim by the fiscal [FY] guidance in the [FY]-03-01 earnings release.
+45,Case 5,watch,"<bound method IndexOpsMixin.item of line                                                           45
+case                                                       Case 5
+part                                                        watch
+item                                                            2
+claim           The CIO plans to retire in [FY], so a successo...
+source_cited                     8-K Item 5.02 filed [FY-1]-09-01
+quote           Mr. [Name] intends to remain in his current ro...
+verdict                                                       NaN
+note                                                          NaN
+Name: 44, dtype: object>","The CIO plans to retire in [FY], so a successor appointment is something to follow.",8-K Item 5.02 filed [FY-1]-09-01,"Mr. [Name] intends to remain in his current role until a successor is appointed, and for a transition period following such appointment.",right,Supported verbatim by the [FY-1]-09-01 Form 8-K Item 5.02 stating the CIO intends to remain until a successor is appointed.
+46,Case 6,bottom line,"<bound method IndexOpsMixin.item of line                                                           46
+case                                                       Case 6
+part                                                  bottom line
+item                                                            1
+claim           The model puts the chance that a departure of ...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 45, dtype: object>","The model puts the chance that a departure of [CEO] is announced within 12 months at 11%, in line with the 11% training average (11 departures in 104 company-years). No single factor moves the estimate much.",FACTS TABLE,,right,"Matches the FACTS TABLE probability (11%), training average (11%, 11 departures in 104 company-years), and slight push strength across all six listed factors."
+47,Case 6,raises,"<bound method IndexOpsMixin.item of line                                                           47
+case                                                       Case 6
+part                                                       raises
+item                                                            1
+claim           Revenue growth over two years of +47.7% is abo...
+source_cited                    Earnings release filed [FY]-04-18
+quote           The company grew total operating revenue by 51...
+verdict                                                       NaN
+note                                                          NaN
+Name: 46, dtype: object>","Revenue growth over two years of +47.7% is above the training average, and the model associates higher growth with a slightly higher estimate. The filings show the growth: first-quarter revenue rose 51.1% from a year earlier.",Earnings release filed [FY]-04-18,The company grew total operating revenue by 51.1% compared to first quarter [FY-1] and total revenue per available seat mile (TRASM) by 22.5%.,right,"Accurately reports the FACTS TABLE 2-year annual revenue growth (+47.7%, above average, higher values go with a higher estimate) and is supported verbatim by the [FY]-04-18 earnings release."
+48,Case 6,raises,"<bound method IndexOpsMixin.item of line                                                           48
+case                                                       Case 6
+part                                                       raises
+item                                                            2
+claim           Total revenue of $53.7 billion is above the tr...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 47, dtype: object>","Total revenue of $53.7 billion is above the training average, and the model associates larger revenue with a slightly higher estimate. This reflects the company's size and has no direct filing quote.",FACTS TABLE,,right,"Accurately states the FACTS TABLE total revenue ($53.7 billion, above average, higher values go with a higher estimate, slight push)."
+49,Case 6,raises,"<bound method IndexOpsMixin.item of line                                                           49
+case                                                       Case 6
+part                                                       raises
+item                                                            3
+claim           One shareholder-pressure keyword appears in th...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 48, dtype: object>","One shareholder-pressure keyword appears in the 8-Ks, above the training average, and the model associates this with slightly higher risk. This is a count of wording, not a confirmed event.",FACTS TABLE,,right,"Accurately reflects the FACTS TABLE count (1, above average, higher values go with a higher estimate) and properly notes that it reflects wording rather than a confirmed event."
+50,Case 6,lowers,"<bound method IndexOpsMixin.item of line                                                           50
+case                                                       Case 6
+part                                                       lowers
+item                                                            1
+claim           The AI reader flagged poor results blamed on o...
+source_cited                  Earnings release filed [FY+1]-01-22
+quote           the company delivered on its initial full year...
+verdict                                                       NaN
+note                                                          NaN
+Name: 49, dtype: object>","The AI reader flagged poor results blamed on outside factors, and the model associates this with slightly lower risk. The reader's reason: the Q1 loss was expected and the releases cite external headwinds. The year-end release says the company met its EPS target despite headwinds.",Earnings release filed [FY+1]-01-22,the company delivered on its initial full year [FY] earnings per share guidance despite a wide range of headwinds.,right,"Accurately states the FACTS TABLE factor ('yes', lower estimate) and AI reader's reason, supported verbatim by the [FY+1]-01-22 earnings release."
+51,Case 6,lowers,"<bound method IndexOpsMixin.item of line                                                           51
+case                                                       Case 6
+part                                                       lowers
+item                                                            2
+claim           [CEO] is 56, below the training average age, a...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 50, dtype: object>","[CEO] is 56, below the training average age, and the model associates a younger CEO with slightly lower risk.",FACTS TABLE,,right,"Accurately reflects the FACTS TABLE values (CEO age 56, below training average, higher values go with a higher estimate, slight push down)."
+52,Case 6,lowers,"<bound method IndexOpsMixin.item of line                                                           52
+case                                                       Case 6
+part                                                       lowers
+item                                                            3
+claim           The AI reader scored substantively new risks a...
+source_cited               RISK FACTORS: NEW OR CHANGED SENTENCES
+quote           the closure of our flying airspace and termina...
+verdict                                                       NaN
+note                                                          NaN
+Name: 51, dtype: object>","The AI reader scored substantively new risks at 1 (scale 0-3), below average, and the model associates fewer new risks with slightly lower risk. The new text adds specific items such as airspace closures and FAA oversight.",RISK FACTORS: NEW OR CHANGED SENTENCES,"the closure of our flying airspace and termination of other operations due to regional conflicts, including the suspension of our overflying in Russian airspace",right,"Accurately reflects the FACTS TABLE score (1 on a 0-3 scale, below average, higher values go with a higher estimate) and AI reader's summary, backed verbatim by the Risk Factors excerpt."
+53,Case 6,watch,"<bound method IndexOpsMixin.item of line                                                           53
+case                                                       Case 6
+part                                                        watch
+item                                                            1
+claim           The company must deliver on its aircraft-deliv...
+source_cited    MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 c...
+quote           We now expect to take delivery of over 700 new...
+verdict                                                       NaN
+note                                                          NaN
+Name: 52, dtype: object>","The company must deliver on its aircraft-delivery and growth plan, which it ties to its strategy. It expects over 700 new aircraft by the end of [FY+10].","MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 characters)",We now expect to take delivery of over 700 new narrow and widebody aircraft by the end of [FY+10].,right,Supported verbatim by the [Company] Next section in the 10-K MD&A overview excerpt.
+54,Case 6,watch,"<bound method IndexOpsMixin.item of line                                                           54
+case                                                       Case 6
+part                                                        watch
+item                                                            2
+claim           The CFO transition is a leadership change to f...
+source_cited                       8-K Item 5.02 filed [FY]-12-22
+quote           voluntarily retire from the Company on Septemb...
+verdict                                                       NaN
+note                                                          NaN
+Name: 53, dtype: object>","The CFO transition is a leadership change to follow. The Executive Vice President and Special Advisor has said he will retire by September 30, [FY+1], which is part of the executive turnover in the filings.",8-K Item 5.02 filed [FY]-12-22,"voluntarily retire from the Company on September 30, [FY+1] or such earlier date as agreed to by the parties.",partly,"The quote is verbatim from the [FY]-12-22 8-K and correctly describes Executive Vice President and Special Advisor Greg Hart's retirement by September 30, [FY+1], but calling that 'The CFO transition' conflates two separate filings (the CFO transition was announced in the [FY]-05-31 and [FY]-09-22 8-Ks for Gerald Laderman and Michael Leskinen)."
+55,Case 7,bottom line,"<bound method IndexOpsMixin.item of line                                                           55
+case                                                       Case 7
+part                                                  bottom line
+item                                                            1
+claim           The model puts the chance of a CEO departure a...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 54, dtype: object>","The model puts the chance of a CEO departure announcement within 12 months at 10%, near the 11% training average (11 departures in 104 company-years). None of the factors pushes the estimate far from average.",FACTS TABLE,,right,"Matches the FACTS TABLE probability (10%), training average (11%, 11 departures in 104 company-years), and slight push strength across all six listed factors."
+56,Case 7,raises,"<bound method IndexOpsMixin.item of line                                                           56
+case                                                       Case 7
+part                                                       raises
+item                                                            1
+claim           Total revenue of $132.7 billion is above the t...
+source_cited                    Earnings release filed [FY]-10-13
+quote           Fiscal [FY] sales from continuing operations i...
+verdict                                                       NaN
+note                                                          NaN
+Name: 55, dtype: object>","Total revenue of $132.7 billion is above the training average, and the model associates higher revenue with a slightly higher estimate. The filing shows sales essentially flat for the year.",Earnings release filed [FY]-10-13,"Fiscal [FY] sales from continuing operations increased 0.1 percent to $132.7 billion, up 1.2 percent on a constant currency basis, including a 550 basis point impact from AllianceRx [Company]",right,"Accurately reports the FACTS TABLE revenue ($132.7 billion, above average, higher values go with a higher estimate) and is supported verbatim by the [FY]-10-13 earnings release."
+57,Case 7,raises,"<bound method IndexOpsMixin.item of line                                                           57
+case                                                       Case 7
+part                                                       raises
+item                                                            2
+claim           Say-on-pay support of 61.5% is below the train...
+source_cited    Proxy statement filed [FY-1]-12-08, passages o...
+quote           our [FY-1] stockholder engagement focused heav...
+verdict                                                       NaN
+note                                                          NaN
+Name: 56, dtype: object>","Say-on-pay support of 61.5% is below the training average, and the model associates lower support with a slightly higher estimate. The proxy statement describes earlier shareholder engagement on pay after a weaker vote of approximately 47%.","Proxy statement filed [FY-1]-12-08, passages on succession","our [FY-1] stockholder engagement focused heavily on executive compensation as we sought to understand the results from our [FY-1] annual meeting, at which our say on pay proposal received the support of approximately 47% of the votes cast.",right,"Accurately states the FACTS TABLE say-on-pay support (61.5%, below average, higher values go with a lower estimate) and is supported verbatim by the [FY-1]-12-08 proxy excerpt (only differing in 'Our' capitalization at sentence start)."
+58,Case 7,raises,"<bound method IndexOpsMixin.item of line                                                           58
+case                                                       Case 7
+part                                                       raises
+item                                                            3
+claim           Net debt / EBITDA of 3.4x is above the trainin...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 57, dtype: object>","Net debt / EBITDA of 3.4x is above the training average, and the model associates higher leverage with a marginally higher estimate. The effect here is essentially negligible.",FACTS TABLE,,right,"Accurately reflects the FACTS TABLE leverage ratio (3.4x, above average, higher values go with a higher estimate, +0.00 log-odds slight push)."
+59,Case 7,lowers,"<bound method IndexOpsMixin.item of line                                                           59
+case                                                       Case 7
+part                                                       lowers
+item                                                            1
+claim           CEO tenure of 1.6 years is below the training ...
+source_cited    Proxy statement filed [FY-1]-12-08, passages o...
+quote           As planned, upon Ms. [CEO]’s succession as CEO...
+verdict                                                       NaN
+note                                                          NaN
+Name: 58, dtype: object>","CEO tenure of 1.6 years is below the training average. The model has learned that longer tenure goes with a higher estimate, so a short tenure lowers it slightly. The proxy notes the CEO recently succeeded the prior CEO, as planned.","Proxy statement filed [FY-1]-12-08, passages on succession","As planned, upon Ms. [CEO]’s succession as CEO, Mr. [Former CEO] resigned as CEO and Executive Vice Chairman of the Board and was appointed as the Executive Chairman of the Board.",right,"Accurately reports the FACTS TABLE tenure (1.6 years, below average, higher values go with a higher estimate) and is supported verbatim by the [FY-1]-12-08 proxy excerpt."
+60,Case 7,lowers,"<bound method IndexOpsMixin.item of line                                                           60
+case                                                       Case 7
+part                                                       lowers
+item                                                            2
+claim           An AI reader judged that poor results were bla...
+source_cited                    Earnings release filed [FY]-10-13
+quote           adjusted earnings per share (EPS*) decreased 3...
+verdict                                                       NaN
+note                                                          NaN
+Name: 59, dtype: object>","An AI reader judged that poor results were blamed on outside factors, and the model associates this with a slightly lower estimate. The latest release attributes the weaker quarter to the prior year's higher COVID-19 vaccination volumes.",Earnings release filed [FY]-10-13,"adjusted earnings per share (EPS*) decreased 31.8 percent to $0.80, down 30.0 percent on a constant currency basis, reflecting a strong prior year quarter with higher COVID-19 vaccination volumes",right,"Accurately states the FACTS TABLE factor ('yes', lower estimate) and AI reader's reason, backed verbatim by the [FY]-10-13 earnings release."
+61,Case 7,lowers,"<bound method IndexOpsMixin.item of line                                                           61
+case                                                       Case 7
+part                                                       lowers
+item                                                            3
+claim           The AI reader scored substantively new risk di...
+source_cited               RISK FACTORS: NEW OR CHANGED SENTENCES
+quote           Businesses acquired as part of our U.S. Health...
+verdict                                                       NaN
+note                                                          NaN
+Name: 60, dtype: object>","The AI reader scored substantively new risk disclosures at 1 of 3, below the training average, and the model associates this with a marginally lower estimate. The new risk concerns medical liability and risk-based payor contracts at acquired healthcare businesses.",RISK FACTORS: NEW OR CHANGED SENTENCES,"Businesses acquired as part of our U.S. Healthcare segment could experience losses or liabilities that would result in a material adverse effect on our business operations, results of operation and financial condition.",right,"Accurately reflects the FACTS TABLE score (1 on a 0-3 scale, below average, higher values go with a higher estimate) and AI reader's reason, supported verbatim by the Risk Factors excerpt."
+62,Case 7,watch,"<bound method IndexOpsMixin.item of line                                                           62
+case                                                       Case 7
+part                                                        watch
+item                                                            1
+claim           The company gave fiscal year [FY+1] earnings g...
+source_cited                    Earnings release filed [FY]-10-13
+quote           Expecting fiscal year [FY+1] adjusted EPS of $...
+verdict                                                       NaN
+note                                                          NaN
+Name: 61, dtype: object>","The company gave fiscal year [FY+1] earnings guidance below the current year's adjusted EPS, along with long-term U.S. Healthcare targets that it will need to meet.",Earnings release filed [FY]-10-13,"Expecting fiscal year [FY+1] adjusted EPS of $4.45 to $4.65 as strong core business growth is more than offset by lapping fiscal year [FY] COVID-19 execution, and currency headwinds",right,"Supported by the [FY]-10-13 earnings release, which gives [FY+1] adjusted EPS guidance of $4.45 to $4.65 (below [FY] adjusted EPS of $5.04) and raises [FY+3] U.S. Healthcare sales targets to $11–$12 billion."
+63,Case 7,watch,"<bound method IndexOpsMixin.item of line                                                           63
+case                                                       Case 7
+part                                                        watch
+item                                                            2
+claim           The cost program is a stated multi-year commit...
+source_cited                    Earnings release filed [FY]-06-30
+quote           Transformational Cost Management Program now e...
+verdict                                                       NaN
+note                                                          NaN
+Name: 62, dtype: object>",The cost program is a stated multi-year commitment that readers can track against its target.,Earnings release filed [FY]-06-30,"Transformational Cost Management Program now expected to deliver $3.5 billion in annual cost savings by fiscal [FY+2], up from $3.3 billion previously",right,Supported verbatim by the [FY]-06-30 earnings release stating the $3.5 billion annual cost savings target by fiscal [FY+2].
+64,Case 8,bottom line,"<bound method IndexOpsMixin.item of line                                                           64
+case                                                       Case 8
+part                                                  bottom line
+item                                                            1
+claim           The estimated probability that a departure of ...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 63, dtype: object>","The estimated probability that a departure of [CEO] is announced within 12 months is 11%, in line with the 11% training average. The individual factors each push the estimate only slightly.",FACTS TABLE,,right,"Matches the FACTS TABLE probability (11%), training average (11%), and slight push strength across all six listed factors."
+65,Case 8,raises,"<bound method IndexOpsMixin.item of line                                                           65
+case                                                       Case 8
+part                                                       raises
+item                                                            1
+claim           The latest earnings-release CEO tone was rated...
+source_cited                    Earnings release filed [FY]-07-24
+quote           “Our price/mix results were below our expectat...
+verdict                                                       NaN
+note                                                          NaN
+Name: 64, dtype: object>","The latest earnings-release CEO tone was rated -2, below the training average. The model associates higher tone values with a lower estimate, so this low rating adds a slight push up; the reader cited admitted problems such as market share losses.",Earnings release filed [FY]-07-24,"“Our price/mix results were below our expectations, while market share losses and a slowdown in restaurant traffic in the U.S. and many of our key international markets were greater than we expected.",right,"Accurately reports the FACTS TABLE tone score (-2 on a -2 to +2 scale, below average, higher values go with a lower estimate) and AI reader's reason, backed verbatim by the [FY]-07-24 release."
+66,Case 8,raises,"<bound method IndexOpsMixin.item of line                                                           66
+case                                                       Case 8
+part                                                       raises
+item                                                            2
+claim           An AI reader judged that poor results were par...
+source_cited                    Earnings release filed [FY]-04-04
+quote           “The transition to a new enterprise resource p...
+verdict                                                       NaN
+note                                                          NaN
+Name: 65, dtype: object>","An AI reader judged that poor results were partly owned by management, and the model associates 'yes' with a higher estimate. The CEO acknowledged the ERP transition hurt results more than expected.",Earnings release filed [FY]-04-04,"“The transition to a new enterprise resource planning (ERP) system in North America negatively impacted our financial results in the quarter by more than we expected,” said [CEO], President and CEO.",right,"Accurately reflects the FACTS TABLE factor ('yes', higher estimate) and AI reader's reason, supported verbatim by the CEO's quote in the [FY]-04-04 release."
+67,Case 8,raises,"<bound method IndexOpsMixin.item of line                                                           67
+case                                                       Case 8
+part                                                       raises
+item                                                            3
+claim           Two-year revenue growth of +25.6% is above the...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 66, dtype: object>","Two-year revenue growth of +25.6% is above the training average, and the model associates higher growth with a slightly higher estimate. This is a pattern learned from past cases.",FACTS TABLE,,right,"Accurately states the FACTS TABLE growth rate (+25.6%, above average, higher values go with a higher estimate) and notes the learned pattern without speculating on causation."
+68,Case 8,lowers,"<bound method IndexOpsMixin.item of line                                                           68
+case                                                       Case 8
+part                                                       lowers
+item                                                            1
+claim           Guidance-cut wording appeared 2 times in earni...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 67, dtype: object>","Guidance-cut wording appeared 2 times in earnings releases, above the training average. These are counts of wording, not confirmed events, and the model associates higher counts with a slightly lower estimate.",FACTS TABLE,,right,"Accurately reflects the FACTS TABLE count (2, above average, higher values go with a lower estimate) and properly notes that it is a wording count rather than a confirmed event."
+69,Case 8,lowers,"<bound method IndexOpsMixin.item of line                                                           69
+case                                                       Case 8
+part                                                       lowers
+item                                                            2
+claim           Revenue of $6.5 billion is below the training ...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 68, dtype: object>","Revenue of $6.5 billion is below the training average, and the model associates higher revenue with a higher estimate, so smaller size slightly lowers this one.",FACTS TABLE,,right,"Accurately states the FACTS TABLE revenue ($6.5 billion, below average, higher values go with a higher estimate, slight push down)."
+70,Case 8,lowers,"<bound method IndexOpsMixin.item of line                                                           70
+case                                                       Case 8
+part                                                       lowers
+item                                                            3
+claim           The successor-signals reading was 0, below the...
+source_cited    Proxy statement filed [FY-1]-08-08, passages o...
+quote           The Compensation Committee reviews the Company...
+verdict                                                       NaN
+note                                                          NaN
+Name: 69, dtype: object>","The successor-signals reading was 0, below the training average, and the model associates higher values with a higher estimate. The reader found only routine board succession oversight, with no named heir.","Proxy statement filed [FY-1]-08-08, passages on succession",The Compensation Committee reviews the Company’s leadership development activities to ensure appropriate succession planning occurs and reviews the relationship between the Company’s compensation programs and risks.,right,"Accurately reports the FACTS TABLE score (0 on a 0-2 scale, below average, higher values go with a higher estimate) and AI reader's reason, supported verbatim by the [FY-1]-08-08 proxy excerpt."
+71,Case 8,watch,"<bound method IndexOpsMixin.item of line                                                           71
+case                                                       Case 8
+part                                                        watch
+item                                                            1
+claim           The company gave a [FY+1] outlook that it must...
+source_cited                    Earnings release filed [FY]-07-24
+quote           Fiscal [FY+1] Outlook • Net sales of $6.6 bill...
+verdict                                                       NaN
+note                                                          NaN
+Name: 70, dtype: object>",The company gave a [FY+1] outlook that it must meet after a year of earnings declines in the final quarter.,Earnings release filed [FY]-07-24,"Fiscal [FY+1] Outlook • Net sales of $6.6 billion to $6.8 billion • Net income of $630 million to $705 million, and Diluted EPS of $4.35 to $4.85",right,"Supported verbatim by the Fiscal [FY+1] Outlook in the [FY]-07-24 earnings release, which also reports Q4 GAAP and non-GAAP earnings declines."
+72,Case 8,watch,"<bound method IndexOpsMixin.item of line                                                           72
+case                                                       Case 8
+part                                                        watch
+item                                                            2
+claim           Follow how the company recovers from the ERP t...
+source_cited               RISK FACTORS: NEW OR CHANGED SENTENCES
+quote           In addition, some customers affected by these ...
+verdict                                                       NaN
+note                                                          NaN
+Name: 71, dtype: object>","Follow how the company recovers from the ERP transition, including regaining customers that may have switched suppliers.",RISK FACTORS: NEW OR CHANGED SENTENCES,"In addition, some customers affected by these disruptions may have secured supply from alternative sources, and we must regain their trust and business.",right,Supported verbatim by the Risk Factors excerpt describing post-ERP customer disruptions and the need to regain affected customers.
+73,Case 9,bottom line,"<bound method IndexOpsMixin.item of line                                                           73
+case                                                       Case 9
+part                                                  bottom line
+item                                                            1
+claim           The estimated probability that a departure of ...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 72, dtype: object>","The estimated probability that a departure of [CEO] is announced within 12 months is 11%, in line with the 11% average in the model's training data. All six factors push only slightly, so the estimate stays near the average.",FACTS TABLE,,right,"Matches the FACTS TABLE probability (11%), training average (11%), and slight push strength across all six listed factors."
+74,Case 9,raises,"<bound method IndexOpsMixin.item of line                                                           74
+case                                                       Case 9
+part                                                       raises
+item                                                            1
+claim           Say-on-pay support at the last annual meeting ...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 73, dtype: object>","Say-on-pay support at the last annual meeting was 67.7%, below the training average. The model associates lower support with a higher estimate, a slight push.",FACTS TABLE,,right,"Accurately reports the FACTS TABLE say-on-pay support (67.7%, below average, higher values go with a lower estimate, slight push up)."
+75,Case 9,raises,"<bound method IndexOpsMixin.item of line                                                           75
+case                                                       Case 9
+part                                                       raises
+item                                                            2
+claim           Total revenue of $67.4 billion is above the tr...
+source_cited    MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 c...
+quote                            Total revenues 67,418 65,388 3 %
+verdict                                                       NaN
+note                                                          NaN
+Name: 74, dtype: object>","Total revenue of $67.4 billion is above the training average, and the model associates larger revenue with a slightly higher estimate. The MD&A shows total revenues up 3% from the prior year.","MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 characters)","Total revenues 67,418 65,388 3 %",right,"Accurately reflects the FACTS TABLE revenue ($67.4 billion, above average, higher values go with a higher estimate) and is supported verbatim by the 10-K MD&A table."
+76,Case 9,raises,"<bound method IndexOpsMixin.item of line                                                           76
+case                                                       Case 9
+part                                                       raises
+item                                                            3
+claim           The AI reading of substantively new risks scor...
+source_cited               RISK FACTORS: NEW OR CHANGED SENTENCES
+quote           In March [FY] we announced the closure of a su...
+verdict                                                       NaN
+note                                                          NaN
+Name: 75, dtype: object>","The AI reading of substantively new risks scored 2 of 3, above average, which the model associates with a slightly higher estimate. The new risks include store closures and new business ventures with forecasts the company says it may not achieve.",RISK FACTORS: NEW OR CHANGED SENTENCES,In March [FY] we announced the closure of a substantial number of our [Company]-branded retail stores; and we have announced exploration of a number of new types of businesses.,right,"Accurately states the FACTS TABLE score (2 on a 0-3 scale, above average, higher values go with a higher estimate) and AI reader's reason, supported verbatim by the Risk Factors excerpt."
+77,Case 9,lowers,"<bound method IndexOpsMixin.item of line                                                           77
+case                                                       Case 9
+part                                                       lowers
+item                                                            1
+claim           CEO tenure of 1.8 years is below the training ...
+source_cited    Proxy statement filed [FY]-01-19, passages on ...
+quote           Earlier this year, we announced the appointmen...
+verdict                                                       NaN
+note                                                          NaN
+Name: 76, dtype: object>",CEO tenure of 1.8 years is below the training average. The model associates shorter tenure with a slightly lower estimate. The proxy statement describes the appointment as recent and the product of long succession planning.,"Proxy statement filed [FY]-01-19, passages on succession","Earlier this year, we announced the appointment of [CEO] as Chief Executive Officer, the seventh CEO in [Company] history.",right,"Accurately reflects the FACTS TABLE tenure (1.8 years, below average, higher values go with a higher estimate) and is supported by the [FY]-01-19 proxy excerpt (which states right before the quoted line that succession planning has been a key focus for many years)."
+78,Case 9,lowers,"<bound method IndexOpsMixin.item of line                                                           78
+case                                                       Case 9
+part                                                       lowers
+item                                                            2
+claim           The AI reader found poor results blamed on out...
+source_cited                    Earnings release filed [FY]-05-13
+quote           Results for the quarter and six months ended A...
+verdict                                                       NaN
+note                                                          NaN
+Name: 77, dtype: object>","The AI reader found poor results blamed on outside factors, and the model associates this with a slightly lower estimate. The earnings releases tie weak results to the pandemic's effect on parks and resorts.",Earnings release filed [FY]-05-13,"Results for the quarter and six months ended April 3, [FY] were adversely impacted by the novel coronavirus (COVID-19).",right,"Accurately states the FACTS TABLE factor ('yes', lower estimate) and AI reader's reason, backed verbatim by the [FY]-05-13 earnings release."
+79,Case 9,lowers,"<bound method IndexOpsMixin.item of line                                                           79
+case                                                       Case 9
+part                                                       lowers
+item                                                            3
+claim           Two-year annual revenue growth of -1.6% is bel...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 78, dtype: object>","Two-year annual revenue growth of -1.6% is below the training average. The model associates higher growth with a higher estimate, so this slightly lowers it, a very small push.",FACTS TABLE,,right,"Accurately reports the FACTS TABLE growth rate (-1.6%, below average, higher values go with a higher estimate, slight push down)."
+80,Case 9,watch,"<bound method IndexOpsMixin.item of line                                                           80
+case                                                       Case 9
+part                                                        watch
+item                                                            1
+claim           The company says the pandemic's effect on resu...
+source_cited    MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 c...
+quote           Although results improved in the second half o...
+verdict                                                       NaN
+note                                                          NaN
+Name: 79, dtype: object>","The company says the pandemic's effect on results depends on how long disruptions last, so recovery in reduced-capacity parks is worth following.","MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 characters)","Although results improved in the second half of fiscal [FY] compared to the second half of fiscal [FY-1] from reopening our DPEP businesses, we continue to be impacted by reduced operating capacities.",right,"Supported verbatim by the 10-K MD&A overview, which also states that the extent of adverse impact will be dictated by the length of time disruptions continue."
+81,Case 9,watch,"<bound method IndexOpsMixin.item of line                                                           81
+case                                                       Case 9
+part                                                        watch
+item                                                            2
+claim           Two senior executives said they will step down...
+source_cited                       8-K Item 5.02 filed [FY]-07-13
+quote           notified the Company that he is stepping down ...
+verdict                                                       NaN
+note                                                          NaN
+Name: 80, dtype: object>","Two senior executives said they will step down around the start of the next year, so further leadership changes and transition steps are worth following.",8-K Item 5.02 filed [FY]-07-13,"notified the Company that he is stepping down from his positions at the Company effective as of (i) January 1, [FY+1] or (ii) such later date as may be necessary to effect a smooth transition.",right,"Supported verbatim by the [FY]-07-13 Form 8-K Item 5.02, which reports that both the General Counsel and Chief Communications Officer notified the Company they are stepping down effective January 1, [FY+1] (or later for transition)."
+82,Case 10,bottom line,"<bound method IndexOpsMixin.item of line                                                           82
+case                                                      Case 10
+part                                                  bottom line
+item                                                            1
+claim           The model puts the probability of a CEO depart...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 81, dtype: object>","The model puts the probability of a CEO departure announcement within 12 months at 11%, in line with the 11% training average (11 departures in 104 company-years). All six listed factors push only slightly, so the estimate stays near the average.",FACTS TABLE,,right,"Matches the FACTS TABLE probability (11%), training average (11%, 11 departures in 104 company-years), and slight push strength across all six listed factors."
+83,Case 10,raises,"<bound method IndexOpsMixin.item of line                                                           83
+case                                                      Case 10
+part                                                       raises
+item                                                            1
+claim           The AI reader scored successor signals at 1 on...
+source_cited                     8-K filed [FY]-02-27, items 5.02
+quote           Mr. [Name] will continue to serve the Company ...
+verdict                                                       NaN
+note                                                          NaN
+Name: 82, dtype: object>","The AI reader scored successor signals at 1 on a 0-2 scale, above the training average, and the model associates higher values with higher departure risk. The reason given is that an executive's role was broadened after a regional presidency ended, though no heir or CEO transition is named.","8-K filed [FY]-02-27, items 5.02","Mr. [Name] will continue to serve the Company as its Executive Vice President, Chief Product, Delivery and Customer Officer and will continue to serve as an executive officer.",right,"Accurately reports the FACTS TABLE score (1 on a 0-2 scale, above average, higher values go with a higher estimate) and AI reader's reason, supported verbatim by the [FY]-02-27 Form 8-K Item 5.02."
+84,Case 10,raises,"<bound method IndexOpsMixin.item of line                                                           84
+case                                                      Case 10
+part                                                       raises
+item                                                            2
+claim           Say-on-pay support at the last annual meeting ...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 83, dtype: object>","Say-on-pay support at the last annual meeting was 86.7%, below the training average. The model associates lower support with a higher estimate, though the push is slight.",FACTS TABLE,,right,"Accurately reflects the FACTS TABLE say-on-pay support (86.7%, below average, higher values go with a lower estimate, slight push up)."
+85,Case 10,raises,"<bound method IndexOpsMixin.item of line                                                           85
+case                                                      Case 10
+part                                                       raises
+item                                                            3
+claim           The CEO is 60, above the training average, and...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 84, dtype: object>","The CEO is 60, above the training average, and the model associates higher age with higher departure risk. The age is about 60, based on the proxy filed [FY]-04-06 plus time elapsed.",FACTS TABLE,,right,"Accurately states the FACTS TABLE age (60, above average, higher values go with a higher estimate) and reflects the Data note that it is an estimate from the [FY]-04-06 proxy plus elapsed time."
+86,Case 10,lowers,"<bound method IndexOpsMixin.item of line                                                           86
+case                                                      Case 10
+part                                                       lowers
+item                                                            1
+claim           The AI reader judged that poor results were bl...
+source_cited                    Earnings release filed [FY]-04-26
+quote           First quarter net sales of $3.3 billion decrea...
+verdict                                                       NaN
+note                                                          NaN
+Name: 85, dtype: object>","The AI reader judged that poor results were blamed on outside factors, and the model associates this with a lower estimate. The only weak result was the first-quarter sales decline, which the company tied to foreign exchange.",Earnings release filed [FY]-04-26,First quarter net sales of $3.3 billion decreased 2.0% versus the prior year with a 3.6% increase in organic sales and a 4.4% headwind from foreign exchange.,right,"Accurately states the FACTS TABLE factor ('yes', lower estimate) and AI reader's reason, backed verbatim by the [FY]-04-26 earnings release."
+87,Case 10,lowers,"<bound method IndexOpsMixin.item of line                                                           87
+case                                                      Case 10
+part                                                       lowers
+item                                                            2
+claim           The AI reader scored substantively new risks a...
+source_cited    MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 c...
+quote           We may not realize expected benefits from our ...
+verdict                                                       NaN
+note                                                          NaN
+Name: 86, dtype: object>","The AI reader scored substantively new risks at 1 on a 0-3 scale, below the training average, and the model associates higher values with higher risk. The new risk is the UpLift restructuring, and the excerpts show no severe new event such as a lawsuit or covenant breach.","MD&A OVERVIEW, THIS YEAR'S 10-K (first 8,000 characters)","We may not realize expected benefits from our cost reduction, restructuring and transformation efforts, including UpLift, and our profitability may be negatively impacted or our business otherwise might be adversely affected.",right,"Accurately reflects the FACTS TABLE score (1 on a 0-3 scale, below average, higher values go with a higher estimate) and AI reader's reason, supported verbatim by the cited 10-K MD&A overview."
+88,Case 10,lowers,"<bound method IndexOpsMixin.item of line                                                           88
+case                                                      Case 10
+part                                                       lowers
+item                                                            3
+claim           CEO tenure is 3.8 years, below the training av...
+source_cited                                          FACTS TABLE
+quote                                                         NaN
+verdict                                                       NaN
+note                                                          NaN
+Name: 87, dtype: object>","CEO tenure is 3.8 years, below the training average. The model associates shorter tenure with a lower estimate, though the push is very slight.",FACTS TABLE,,right,"Accurately reports the FACTS TABLE tenure (3.8 years, below average, higher values go with a higher estimate, slight push down)."
+89,Case 10,watch,"<bound method IndexOpsMixin.item of line                                                           89
+case                                                      Case 10
+part                                                        watch
+item                                                            1
+claim           The UpLift program carries a stated savings ta...
+source_cited                    Earnings release filed [FY]-07-26
+quote           [Company] launches UpLift program to improve o...
+verdict                                                       NaN
+note                                                          NaN
+Name: 88, dtype: object>",The UpLift program carries a stated savings target and timeline that can be followed over the coming year.,Earnings release filed [FY]-07-26,"[Company] launches UpLift program to improve operating model, with expected cost savings of $150 million within two years",right,Supported verbatim by the [FY]-07-26 earnings release announcing the UpLift program and its $150 million savings target within two years.
+90,Case 10,watch,"<bound method IndexOpsMixin.item of line                                                           90
+case                                                      Case 10
+part                                                        watch
+item                                                            2
+claim           The company has given [FY+1] targets it must m...
+source_cited                  Earnings release filed [FY+1]-01-31
+quote           Announcing [FY+1] outlook* with organic sales ...
+verdict                                                       NaN
+note                                                          NaN
+Name: 89, dtype: object>","The company has given [FY+1] targets it must meet, which readers can track through the year's quarterly releases.",Earnings release filed [FY+1]-01-31,"Announcing [FY+1] outlook* with organic sales up 3 to 5%, adjusted earnings per share of $3.80 to $3.90 and adjusted free cash flow of approximately $1.6 billion",right,Supported verbatim by the [FY+1] outlook in the [FY+1]-01-31 earnings release.

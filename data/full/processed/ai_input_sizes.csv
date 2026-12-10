@@ -1,0 +1,649 @@
+company_id,year,status,call,chars,notes
+C0001,2012,labeled,A,18456,
+C0001,2012,labeled,B,12427,
+C0001,2012,labeled,C,1816,
+C0001,2013,labeled,A,18606,
+C0001,2013,labeled,B,12845,
+C0001,2013,labeled,C,8883,"5.02 cut to 3,000 of 7,784 characters"
+C0001,2014,labeled,A,17658,
+C0001,2014,labeled,B,12139,
+C0001,2014,labeled,C,4709,"5.02 cut to 3,000 of 4,796 characters"
+C0001,2015,labeled,A,17281,
+C0001,2015,labeled,B,12620,
+C0001,2015,labeled,C,12171,"5.02 cut to 3,000 of 3,391 characters; 5.02 cut to 3,000 of 8,802 characters; 5.02 cut to 3,000 of 8,742 characters"
+C0001,2016,labeled,A,16929,
+C0001,2016,labeled,B,11258,
+C0001,2016,labeled,C,2129,
+C0001,2017,labeled,A,17292,
+C0001,2017,labeled,B,13521,
+C0001,2017,labeled,C,7920,"5.02 cut to 3,000 of 5,020 characters; 5.02 cut to 3,000 of 9,644 characters"
+C0001,2018,labeled,A,32856,
+C0001,2018,labeled,B,13216,
+C0001,2018,labeled,C,8115,"5.02 cut to 3,000 of 5,365 characters; pressure passages cut to 3,000 of 10,686 characters"
+C0001,2019,labeled,A,33680,
+C0001,2019,labeled,B,15101,
+C0001,2019,labeled,C,13616,"5.02 cut to 3,000 of 4,079 characters; 5.02 cut to 3,000 of 3,861 characters; pressure passages cut to 3,000 of 29,906 characters"
+C0001,2020,labeled,A,37448,
+C0001,2020,labeled,B,15670,"release cut to 5,000 of 5,166 characters"
+C0001,2020,labeled,C,10752,"5.02 cut to 3,000 of 8,832 characters; proxy cut to 3,000 of 5,649 characters"
+C0001,2021,labeled,A,27535,
+C0001,2021,labeled,B,14950,
+C0001,2021,labeled,C,6972,"proxy cut to 3,000 of 6,568 characters"
+C0001,2022,labeled,A,30058,
+C0001,2022,labeled,B,15466,
+C0001,2022,labeled,C,9924,"5.02 cut to 3,000 of 8,037 characters; proxy cut to 3,000 of 6,787 characters"
+C0001,2023,labeled,A,39688,
+C0001,2023,labeled,B,12429,
+C0001,2023,labeled,C,10523,"5.02 cut to 3,000 of 3,465 characters; 5.02 cut to 3,000 of 8,925 characters; no proxy in 15 months"
+C0001,2024,labeled,A,38832,
+C0001,2024,labeled,B,17281,
+C0001,2024,labeled,C,5930,no proxy in 15 months
+C0001,2025,labeled,A,29386,
+C0001,2025,labeled,B,24321,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,247 characters; release cut to 5,000 of 5,181 characters; release cut to 5,000 of 5,304 characters"
+C0001,2025,labeled,C,7908,"proxy cut to 3,000 of 37,062 characters"
+C0001,2026,open,A,56911,"new risk text cut to 40,000 of 43,599 characters"
+C0001,2026,open,B,16109,"release cut to 5,000 of 5,272 characters"
+C0001,2026,open,C,7686,"5.02 cut to 3,000 of 18,191 characters; proxy cut to 3,000 of 40,350 characters"
+C0002,2012,labeled,A,21739,
+C0002,2012,labeled,B,20092,"release cut to 5,000 of 5,372 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+C0002,2012,labeled,C,9598,"proxy cut to 3,000 of 6,150 characters"
+C0002,2013,labeled,A,16608,
+C0002,2013,labeled,B,21627,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,508 characters; release cut to 5,000 of 5,534 characters"
+C0002,2013,labeled,C,6915,"proxy cut to 3,000 of 6,790 characters"
+C0002,2014,labeled,A,18739,
+C0002,2014,labeled,B,19928,"release cut to 5,000 of 5,232 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+C0002,2014,labeled,C,6515,"5.02 cut to 3,000 of 4,980 characters; proxy cut to 3,000 of 8,144 characters"
+C0002,2015,labeled,A,19631,
+C0002,2015,labeled,B,20228,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+C0002,2015,labeled,C,6635,"proxy cut to 3,000 of 11,423 characters"
+C0002,2016,labeled,A,17533,
+C0002,2016,labeled,B,20053,"release cut to 5,000 of 5,045 characters; release cut to 5,000 of 5,124 characters; release cut to 5,000 of 5,013 characters; release cut to 5,000 of 5,254 characters"
+C0002,2016,labeled,C,7368,"proxy cut to 3,000 of 7,868 characters"
+C0002,2017,labeled,A,19493,
+C0002,2017,labeled,B,19859,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,229 characters; release cut to 5,000 of 5,043 characters"
+C0002,2017,labeled,C,10904,"5.02 cut to 3,000 of 3,273 characters; proxy cut to 3,000 of 7,841 characters"
+C0002,2018,labeled,A,28314,
+C0002,2018,labeled,B,19829,"release cut to 5,000 of 5,289 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+C0002,2018,labeled,C,10221,"5.02 cut to 3,000 of 5,372 characters; 5.02 cut to 3,000 of 3,025 characters; proxy cut to 3,000 of 7,451 characters"
+C0002,2019,labeled,A,19457,
+C0002,2019,labeled,B,18714,
+C0002,2019,labeled,C,6414,"proxy cut to 3,000 of 8,601 characters"
+C0002,2020,labeled,A,21220,
+C0002,2020,labeled,B,23260,
+C0002,2020,labeled,C,6709,"proxy cut to 3,000 of 9,625 characters"
+C0002,2021,labeled,A,29846,
+C0002,2021,labeled,B,18880,"release cut to 5,000 of 5,302 characters"
+C0002,2021,labeled,C,8940,"5.02 cut to 3,000 of 3,240 characters; proxy cut to 3,000 of 8,765 characters"
+C0002,2022,dropped,A,21766,
+C0002,2022,dropped,B,19733,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+C0002,2022,dropped,C,22434,"5.02 cut to 3,000 of 5,130 characters; 5.02 cut to 3,000 of 4,765 characters; proxy cut to 3,000 of 8,217 characters"
+C0002,2023,labeled,A,26786,
+C0002,2023,labeled,B,19397,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+C0002,2023,labeled,C,7440,"proxy cut to 3,000 of 21,439 characters"
+C0002,2024,labeled,A,43784,
+C0002,2024,labeled,B,23140,"release cut to 5,000 of 5,397 characters; release cut to 5,000 of 5,064 characters"
+C0002,2024,labeled,C,5614,"5.02 cut to 3,000 of 4,978 characters; no proxy in 15 months"
+C0002,2025,labeled,A,58283,"new risk text cut to 40,000 of 41,077 characters"
+C0002,2025,labeled,B,17563,
+C0002,2025,labeled,C,17850,"5.02 cut to 3,000 of 4,587 characters; proxy cut to 3,000 of 16,736 characters"
+C0002,2026,open,A,28962,
+C0002,2026,open,B,19549,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+C0002,2026,open,C,5367,"proxy cut to 3,000 of 8,444 characters"
+C0003,2012,labeled,A,48547,
+C0003,2012,labeled,B,21101,
+C0003,2012,labeled,C,4983,"5.02 cut to 3,000 of 3,924 characters"
+C0003,2013,labeled,A,28091,
+C0003,2013,labeled,B,21340,
+C0003,2013,labeled,C,4399,
+C0003,2014,labeled,A,43414,
+C0003,2014,labeled,B,22760,"release cut to 5,000 of 5,048 characters"
+C0003,2014,labeled,C,4021,
+C0003,2015,labeled,A,25097,
+C0003,2015,labeled,B,21122,
+C0003,2015,labeled,C,7378,"5.02 cut to 3,000 of 3,133 characters"
+C0003,2016,dropped,A,26741,
+C0003,2016,dropped,B,21239,
+C0003,2016,dropped,C,8502,
+C0003,2017,labeled,A,20805,
+C0003,2017,labeled,B,21895,
+C0003,2017,labeled,C,5958,"proxy cut to 3,000 of 3,455 characters"
+C0003,2018,labeled,A,24766,
+C0003,2018,labeled,B,21748,
+C0003,2018,labeled,C,7964,"5.02 cut to 3,000 of 3,066 characters; proxy cut to 3,000 of 3,523 characters"
+C0003,2019,dropped,A,59422,"new risk text cut to 40,000 of 65,598 characters"
+C0003,2019,dropped,B,22059,
+C0003,2019,dropped,C,14595,"5.02 cut to 3,000 of 4,343 characters; 5.02 cut to 3,000 of 3,885 characters; 5.02 cut to 3,000 of 14,395 characters; proxy cut to 3,000 of 3,380 characters"
+C0004,2019,labeled,A,56616,"new risk text cut to 40,000 of 40,710 characters"
+C0004,2019,labeled,B,17721,
+C0004,2019,labeled,C,6130,"5.02 cut to 3,000 of 4,426 characters; proxy cut to 3,000 of 9,880 characters"
+C0004,2020,labeled,A,39764,
+C0004,2020,labeled,B,16330,
+C0004,2020,labeled,C,4369,"proxy cut to 3,000 of 8,556 characters"
+C0004,2021,labeled,A,39074,
+C0004,2021,labeled,B,16602,
+C0004,2021,labeled,C,12124,"pressure passages cut to 3,000 of 7,379 characters; proxy cut to 3,000 of 8,426 characters"
+C0004,2022,dropped,A,33056,
+C0004,2022,dropped,B,17283,
+C0004,2022,dropped,C,13499,"5.02 cut to 3,000 of 5,586 characters; proxy cut to 3,000 of 9,412 characters"
+C0005,2012,labeled,A,25205,
+C0005,2012,labeled,B,29417,"release cut to 5,000 of 5,506 characters; release cut to 5,000 of 5,045 characters"
+C0005,2012,labeled,C,3770,
+C0005,2013,labeled,A,19657,
+C0005,2013,labeled,B,29621,
+C0005,2013,labeled,C,4756,"5.02 cut to 3,000 of 4,036 characters"
+C0005,2014,labeled,A,22154,
+C0005,2014,labeled,B,27091,
+C0005,2014,labeled,C,2160,
+C0005,2015,labeled,A,21111,
+C0005,2015,labeled,B,32832,
+C0005,2015,labeled,C,4886,"5.02 cut to 3,000 of 4,459 characters"
+C0005,2016,labeled,A,19789,
+C0005,2016,labeled,B,34729,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+C0005,2016,labeled,C,3364,
+C0005,2017,labeled,A,24660,
+C0005,2017,labeled,B,33258,
+C0005,2017,labeled,C,20237,"5.02 cut to 3,000 of 3,974 characters; 5.02 cut to 3,000 of 4,447 characters; 13D cut to 3,000 of 3,382 characters; 13D cut to 3,000 of 3,917 characters; 13D cut to 3,000 of 3,921 characters"
+C0005,2018,labeled,A,18463,
+C0005,2018,labeled,B,19141,"release cut to 5,000 of 5,174 characters"
+C0005,2018,labeled,C,4566,
+C0005,2019,labeled,A,25761,
+C0005,2019,labeled,B,18661,
+C0005,2019,labeled,C,6492,
+C0005,2020,dropped,A,23742,
+C0005,2020,dropped,B,32736,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,213 characters"
+C0005,2020,dropped,C,10613,"5.02 cut to 3,000 of 4,554 characters; 5.02 cut to 3,000 of 5,234 characters"
+C0005,2021,labeled,A,47329,
+C0005,2021,labeled,B,19366,"release cut to 5,000 of 5,379 characters; release cut to 5,000 of 5,094 characters"
+C0005,2021,labeled,C,10504,"5.02 cut to 3,000 of 3,107 characters"
+C0006,2012,labeled,A,24889,
+C0006,2012,labeled,B,25323,"release cut to 5,000 of 5,513 characters; release cut to 5,000 of 5,183 characters"
+C0006,2012,labeled,C,12107,"5.02 cut to 3,000 of 3,172 characters; 5.02 cut to 3,000 of 5,915 characters"
+C0006,2013,labeled,A,27770,
+C0006,2013,labeled,B,27063,
+C0006,2013,labeled,C,7997,"5.02 cut to 3,000 of 4,963 characters; proxy cut to 3,000 of 5,459 characters"
+C0006,2014,dropped,A,53090,
+C0006,2014,dropped,B,26024,
+C0006,2014,dropped,C,10046,"5.02 cut to 3,000 of 6,089 characters; 5.02 cut to 3,000 of 3,122 characters; proxy cut to 3,000 of 4,406 characters"
+C0006,2015,labeled,A,62032,"new risk text cut to 40,000 of 42,372 characters"
+C0006,2015,labeled,B,20167,"release cut to 5,000 of 5,241 characters"
+C0006,2015,labeled,C,34848,"5.02 cut to 3,000 of 3,438 characters; 5.02 cut to 3,000 of 3,883 characters; 5.02 cut to 3,000 of 3,113 characters; 13D cut to 3,000 of 4,500 characters; 13D cut to 3,000 of 3,327 characters; proxy cut to 3,000 of 4,342 characters"
+C0006,2016,labeled,A,30607,
+C0006,2016,labeled,B,18836,
+C0006,2016,labeled,C,10245,"5.02 cut to 3,000 of 4,140 characters"
+C0006,2017,labeled,A,27317,
+C0006,2017,labeled,B,15605,
+C0006,2017,labeled,C,5507,"proxy cut to 3,000 of 3,093 characters"
+C0006,2018,labeled,A,30279,
+C0006,2018,labeled,B,19777,
+C0006,2018,labeled,C,6326,"5.02 cut to 3,000 of 6,577 characters; proxy cut to 3,000 of 4,347 characters"
+C0006,2019,labeled,A,31332,
+C0006,2019,labeled,B,15363,
+C0006,2019,labeled,C,7683,"5.02 cut to 3,000 of 3,556 characters; proxy cut to 3,000 of 3,652 characters"
+C0006,2020,dropped,A,56350,"new risk text cut to 40,000 of 53,258 characters"
+C0006,2020,dropped,B,18978,
+C0006,2020,dropped,C,4624,"proxy cut to 3,000 of 15,311 characters"
+C0006,2021,labeled,A,44924,
+C0006,2021,labeled,B,22836,
+C0006,2021,labeled,C,20883,"5.02 cut to 3,000 of 3,708 characters; 5.02 cut to 3,000 of 5,256 characters; 5.02 cut to 3,000 of 3,800 characters; proxy cut to 3,000 of 21,203 characters"
+C0006,2022,labeled,A,32596,
+C0006,2022,labeled,B,19752,
+C0006,2022,labeled,C,11057,"5.02 cut to 3,000 of 5,369 characters; proxy cut to 3,000 of 18,861 characters"
+C0006,2023,dropped,A,39599,
+C0006,2023,dropped,B,20066,"release cut to 5,000 of 5,534 characters"
+C0006,2023,dropped,C,25486,"5.02 cut to 3,000 of 3,742 characters; 5.02 cut to 3,000 of 3,883 characters; 5.02 cut to 3,000 of 4,022 characters; 5.02 cut to 3,000 of 3,538 characters; 5.02 cut to 3,000 of 4,588 characters; proxy cut to 3,000 of 19,887 characters"
+C0006,2024,dropped,A,27893,
+C0006,2024,dropped,B,15448,
+C0006,2024,dropped,C,11813,"5.02 cut to 3,000 of 6,240 characters; 5.02 cut to 3,000 of 3,322 characters; proxy cut to 3,000 of 42,351 characters"
+C0007,2012,labeled,A,20389,
+C0007,2012,labeled,B,13483,
+C0007,2012,labeled,C,6998,
+C0007,2013,labeled,A,20033,
+C0007,2013,labeled,B,14045,
+C0007,2013,labeled,C,3383,
+C0007,2014,labeled,A,17982,
+C0007,2014,labeled,B,15503,"release cut to 5,000 of 5,123 characters"
+C0007,2014,labeled,C,5377,"5.02 cut to 3,000 of 4,092 characters"
+C0007,2015,labeled,A,20423,
+C0007,2015,labeled,B,20384,
+C0007,2015,labeled,C,7781,"5.02 cut to 3,000 of 3,341 characters"
+C0007,2016,labeled,A,17858,
+C0007,2016,labeled,B,14919,
+C0007,2016,labeled,C,15975,"5.02 cut to 3,000 of 3,086 characters; 5.02 cut to 3,000 of 3,360 characters; proxy cut to 3,000 of 8,500 characters"
+C0007,2017,labeled,A,18503,
+C0007,2017,labeled,B,16037,
+C0007,2017,labeled,C,8521,"5.02 cut to 3,000 of 6,842 characters; proxy cut to 3,000 of 8,040 characters"
+C0007,2018,labeled,A,21655,
+C0007,2018,labeled,B,15608,
+C0007,2018,labeled,C,30016,"5.02 cut to 3,000 of 5,647 characters; 5.02 cut to 3,000 of 6,644 characters; 5.02 cut to 3,000 of 3,297 characters; 5.02 cut to 3,000 of 4,707 characters; 5.02 cut to 3,000 of 4,385 characters; 5.02 cut to 3,000 of 3,168 characters; 5.02 cut to 3,000 of 4,833 characters; proxy cut to 3,000 of 7,571 characters"
+C0007,2019,labeled,A,16910,
+C0007,2019,labeled,B,14207,
+C0007,2019,labeled,C,15278,"5.02 cut to 3,000 of 3,687 characters; proxy cut to 3,000 of 8,219 characters"
+C0007,2020,labeled,A,17543,
+C0007,2020,labeled,B,12831,
+C0007,2020,labeled,C,13916,"5.02 cut to 3,000 of 3,975 characters; proxy cut to 3,000 of 6,749 characters"
+C0007,2021,labeled,A,19102,
+C0007,2021,labeled,B,12746,
+C0007,2021,labeled,C,13603,"5.02 cut to 3,000 of 4,572 characters; proxy cut to 3,000 of 5,472 characters"
+C0007,2022,labeled,A,21595,
+C0007,2022,labeled,B,12697,
+C0007,2022,labeled,C,7449,"proxy cut to 3,000 of 5,356 characters"
+C0007,2023,labeled,A,17481,
+C0007,2023,labeled,B,13260,
+C0007,2023,labeled,C,6147,"5.02 cut to 3,000 of 12,765 characters; proxy cut to 3,000 of 6,516 characters"
+C0007,2024,labeled,A,18170,
+C0007,2024,labeled,B,13005,
+C0007,2024,labeled,C,10989,"5.02 cut to 3,000 of 3,755 characters; 5.02 cut to 3,000 of 3,330 characters; proxy cut to 3,000 of 9,510 characters"
+C0007,2025,labeled,A,17296,
+C0007,2025,labeled,B,12794,
+C0007,2025,labeled,C,6256,"proxy cut to 3,000 of 19,966 characters"
+C0007,2026,open,A,16484,
+C0007,2026,open,B,13638,
+C0007,2026,open,C,7541,"5.02 cut to 3,000 of 9,198 characters; proxy cut to 3,000 of 11,701 characters"
+C0008,2016,labeled,A,20018,
+C0008,2016,labeled,B,31595,"release cut to 5,000 of 5,314 characters; release cut to 5,000 of 5,079 characters"
+C0008,2016,labeled,C,13994,"5.02 cut to 3,000 of 6,626 characters; 5.02 cut to 3,000 of 4,541 characters"
+C0008,2017,labeled,A,50571,
+C0008,2017,labeled,B,29824,
+C0008,2017,labeled,C,17606,"5.02 cut to 3,000 of 6,082 characters; 5.02 cut to 3,000 of 4,472 characters"
+C0008,2018,labeled,A,21772,
+C0008,2018,labeled,B,32141,
+C0008,2018,labeled,C,5771,
+C0008,2019,labeled,A,40209,
+C0008,2019,labeled,B,24160,
+C0008,2019,labeled,C,7997,"5.02 cut to 3,000 of 4,139 characters"
+C0008,2020,dropped,A,56665,"new risk text cut to 40,000 of 128,009 characters"
+C0008,2020,dropped,B,19897,
+C0008,2020,dropped,C,4128,"5.02 cut to 3,000 of 6,428 characters"
+C0008,2021,labeled,A,65763,"new risk text cut to 40,000 of 63,737 characters"
+C0008,2021,labeled,B,16524,
+C0008,2021,labeled,C,13473,"5.02 cut to 3,000 of 5,101 characters"
+C0008,2022,labeled,A,56778,"new risk text cut to 40,000 of 70,094 characters"
+C0008,2022,labeled,B,16464,
+C0008,2022,labeled,C,11731,
+C0008,2023,labeled,A,36792,
+C0008,2023,labeled,B,16280,
+C0008,2023,labeled,C,15758,"5.02 cut to 3,000 of 3,100 characters; proxy cut to 3,000 of 4,412 characters"
+C0008,2024,labeled,A,36301,
+C0008,2024,labeled,B,16128,
+C0008,2024,labeled,C,19681,"5.02 cut to 3,000 of 3,182 characters; 5.02 cut to 3,000 of 3,250 characters; proxy cut to 3,000 of 6,863 characters"
+C0008,2025,labeled,A,56751,"new risk text cut to 40,000 of 154,880 characters"
+C0008,2025,labeled,B,16790,
+C0008,2025,labeled,C,15237,"5.02 cut to 3,000 of 3,388 characters; proxy cut to 3,000 of 12,209 characters"
+C0008,2026,open,A,36195,
+C0008,2026,open,B,16924,"release cut to 5,000 of 5,307 characters"
+C0008,2026,open,C,3413,"proxy cut to 3,000 of 12,935 characters"
+C0009,2012,labeled,A,35592,
+C0009,2012,labeled,B,15036,
+C0009,2012,labeled,C,13645,"5.02 cut to 3,000 of 5,913 characters; 5.02 cut to 3,000 of 11,276 characters; 5.02 cut to 3,000 of 4,469 characters; proxy cut to 3,000 of 6,496 characters"
+C0009,2013,labeled,A,31463,
+C0009,2013,labeled,B,15307,
+C0009,2013,labeled,C,12838,"5.02 cut to 3,000 of 3,976 characters; 5.02 cut to 3,000 of 3,668 characters; proxy cut to 3,000 of 13,282 characters"
+C0009,2014,labeled,A,42193,
+C0009,2014,labeled,B,11022,
+C0009,2014,labeled,C,3085,"proxy cut to 3,000 of 9,468 characters"
+C0009,2015,labeled,A,27539,
+C0009,2015,labeled,B,8934,
+C0009,2015,labeled,C,11899,"proxy cut to 3,000 of 9,223 characters"
+C0009,2017,labeled,A,56095,
+C0009,2017,labeled,B,10079,
+C0009,2017,labeled,C,13570,"5.02 cut to 3,000 of 16,821 characters; proxy cut to 3,000 of 10,784 characters"
+C0009,2018,labeled,A,59944,"new risk text cut to 40,000 of 60,554 characters"
+C0009,2018,labeled,B,13368,
+C0009,2018,labeled,C,8362,"proxy cut to 3,000 of 7,233 characters"
+C0009,2019,labeled,A,31494,
+C0009,2019,labeled,B,10848,
+C0009,2019,labeled,C,7136,"proxy cut to 3,000 of 4,955 characters"
+C0009,2020,labeled,A,44381,
+C0009,2020,labeled,B,10050,
+C0009,2020,labeled,C,7233,"5.02 cut to 3,000 of 8,302 characters; proxy cut to 3,000 of 4,799 characters"
+C0009,2021,labeled,A,45416,
+C0009,2021,labeled,B,15489,"release cut to 5,000 of 5,534 characters"
+C0009,2021,labeled,C,9617,"5.02 cut to 3,000 of 3,038 characters; proxy cut to 3,000 of 6,225 characters"
+C0009,2022,labeled,A,41351,
+C0009,2022,labeled,B,18840,
+C0009,2022,labeled,C,7777,"proxy cut to 3,000 of 5,349 characters"
+C0009,2023,labeled,A,37052,
+C0009,2023,labeled,B,21523,
+C0009,2023,labeled,C,8116,"proxy cut to 3,000 of 5,675 characters"
+C0010,2012,labeled,A,24813,
+C0010,2012,labeled,B,15869,
+C0010,2012,labeled,C,7189,"5.02 cut to 3,000 of 3,844 characters; proxy cut to 3,000 of 5,313 characters"
+C0010,2013,labeled,A,17897,
+C0010,2013,labeled,B,18592,"release cut to 5,000 of 5,088 characters; release cut to 5,000 of 5,534 characters"
+C0010,2013,labeled,C,5577,"proxy cut to 3,000 of 6,788 characters"
+C0010,2014,labeled,A,17891,
+C0010,2014,labeled,B,16636,
+C0010,2014,labeled,C,8811,"proxy cut to 3,000 of 7,708 characters"
+C0010,2015,labeled,A,26241,
+C0010,2015,labeled,B,15284,
+C0010,2015,labeled,C,12708,"5.02 cut to 3,000 of 3,580 characters; 5.02 cut to 3,000 of 3,663 characters; proxy cut to 3,000 of 3,932 characters"
+C0010,2016,labeled,A,19019,
+C0010,2016,labeled,B,15320,
+C0010,2016,labeled,C,5444,"proxy cut to 3,000 of 3,938 characters"
+C0010,2017,dropped,A,28328,
+C0010,2017,dropped,B,16024,
+C0010,2017,dropped,C,15155,"5.02 cut to 3,000 of 3,940 characters; 5.02 cut to 3,000 of 3,056 characters; proxy cut to 3,000 of 4,137 characters"
+C0011,2018,labeled,A,11378,no risk comparison
+C0011,2018,labeled,B,10054,
+C0011,2018,labeled,C,11871,"5.02 cut to 3,000 of 9,449 characters; 5.02 cut to 3,000 of 3,778 characters; 5.02 cut to 3,000 of 3,022 characters; no proxy in 15 months"
+C0011,2019,labeled,A,56623,"new risk text cut to 40,000 of 56,922 characters"
+C0011,2019,labeled,B,15866,
+C0011,2019,labeled,C,6882,"5.02 cut to 3,000 of 4,283 characters; proxy cut to 3,000 of 6,129 characters"
+C0011,2020,labeled,A,28236,
+C0011,2020,labeled,B,16501,
+C0011,2020,labeled,C,4258,"proxy cut to 3,000 of 9,172 characters"
+C0011,2021,labeled,A,30208,
+C0011,2021,labeled,B,19171,
+C0011,2021,labeled,C,10275,"5.02 cut to 3,000 of 3,005 characters; proxy cut to 3,000 of 8,841 characters"
+C0011,2022,labeled,A,19766,
+C0011,2022,labeled,B,17456,
+C0011,2022,labeled,C,9234,"proxy cut to 3,000 of 7,737 characters"
+C0011,2023,labeled,A,31577,
+C0011,2023,labeled,B,17714,
+C0011,2023,labeled,C,16796,"5.02 cut to 3,000 of 3,559 characters; proxy cut to 3,000 of 10,882 characters"
+C0011,2024,labeled,A,55446,
+C0011,2024,labeled,B,18964,"release cut to 5,000 of 5,146 characters; release cut to 5,000 of 5,144 characters; release cut to 5,000 of 5,075 characters"
+C0011,2024,labeled,C,11417,"5.02 cut to 3,000 of 3,385 characters; 5.02 cut to 3,000 of 3,457 characters; proxy cut to 3,000 of 12,917 characters"
+C0011,2025,labeled,A,26055,
+C0011,2025,labeled,B,19382,"release cut to 5,000 of 5,302 characters"
+C0011,2025,labeled,C,6517,"proxy cut to 3,000 of 11,325 characters"
+C0011,2026,open,A,45298,
+C0011,2026,open,B,19136,"release cut to 5,000 of 5,182 characters; release cut to 5,000 of 5,114 characters"
+C0011,2026,open,C,10802,"5.02 cut to 3,000 of 4,865 characters; 5.02 cut to 3,000 of 3,461 characters; proxy cut to 3,000 of 12,321 characters"
+C0012,2025,labeled,A,47033,
+C0012,2025,labeled,B,11033,
+C0012,2025,labeled,C,8474,"5.02 cut to 3,000 of 5,446 characters; 13D cut to 3,000 of 8,620 characters"
+C0012,2026,open,A,56651,"new risk text cut to 40,000 of 42,399 characters"
+C0012,2026,open,B,11104,
+C0012,2026,open,C,9601,"5.02 cut to 3,000 of 4,731 characters; 5.02 cut to 3,000 of 3,642 characters"
+C0013,2018,labeled,A,22251,
+C0013,2018,labeled,B,18601,
+C0013,2018,labeled,C,10960,"5.02 cut to 3,000 of 7,555 characters; 5.02 cut to 3,000 of 4,040 characters; proxy cut to 3,000 of 3,377 characters"
+C0013,2019,labeled,A,19890,
+C0013,2019,labeled,B,19141,
+C0013,2019,labeled,C,6784,"proxy cut to 3,000 of 4,794 characters"
+C0013,2020,labeled,A,21002,
+C0013,2020,labeled,B,19213,
+C0013,2020,labeled,C,3278,"proxy cut to 3,000 of 6,276 characters"
+C0013,2021,labeled,A,40928,
+C0013,2021,labeled,B,19538,"release cut to 5,000 of 5,161 characters"
+C0013,2021,labeled,C,5623,"proxy cut to 3,000 of 6,826 characters"
+C0013,2022,labeled,A,28172,
+C0013,2022,labeled,B,19528,"release cut to 5,000 of 5,058 characters"
+C0013,2022,labeled,C,11826,"proxy cut to 3,000 of 6,684 characters"
+C0013,2023,labeled,A,30361,
+C0013,2023,labeled,B,24022,"release cut to 5,000 of 5,014 characters"
+C0013,2023,labeled,C,4010,"proxy cut to 3,000 of 7,407 characters"
+C0013,2024,labeled,A,37440,
+C0013,2024,labeled,B,19228,"release cut to 5,000 of 5,534 characters"
+C0013,2024,labeled,C,4004,"proxy cut to 3,000 of 8,260 characters"
+C0013,2025,labeled,A,33647,
+C0013,2025,labeled,B,23539,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+C0013,2025,labeled,C,6479,"proxy cut to 3,000 of 6,156 characters"
+C0013,2026,open,A,55770,
+C0013,2026,open,B,23493,"release cut to 5,000 of 5,489 characters; release cut to 5,000 of 5,345 characters; release cut to 5,000 of 5,534 characters"
+C0013,2026,open,C,6371,"proxy cut to 3,000 of 6,560 characters"
+C0014,2012,labeled,A,28979,
+C0014,2012,labeled,B,13635,
+C0014,2012,labeled,C,1715,
+C0014,2013,labeled,A,24291,
+C0014,2013,labeled,B,13673,
+C0014,2013,labeled,C,4282,"5.02 cut to 3,000 of 9,069 characters"
+C0014,2014,labeled,A,21431,
+C0014,2014,labeled,B,12036,
+C0014,2014,labeled,C,5340,"5.02 cut to 3,000 of 6,214 characters"
+C0014,2015,labeled,A,41632,
+C0014,2015,labeled,B,13706,
+C0014,2015,labeled,C,7931,"5.02 cut to 3,000 of 5,366 characters"
+C0014,2016,labeled,A,29804,
+C0014,2016,labeled,B,9459,
+C0014,2016,labeled,C,2822,
+C0014,2017,labeled,A,26350,
+C0014,2017,labeled,B,12850,
+C0014,2017,labeled,C,3157,
+C0014,2018,labeled,A,36002,
+C0014,2018,labeled,B,11746,
+C0014,2018,labeled,C,2486,
+C0014,2019,labeled,A,58518,
+C0014,2019,labeled,B,14937,"release cut to 5,000 of 5,128 characters"
+C0014,2019,labeled,C,3106,
+C0014,2020,labeled,A,31369,
+C0014,2020,labeled,B,15002,
+C0014,2020,labeled,C,2339,
+C0014,2021,labeled,A,41918,
+C0014,2021,labeled,B,17275,
+C0014,2021,labeled,C,504,
+C0014,2022,labeled,A,53995,
+C0014,2022,labeled,B,18521,
+C0014,2022,labeled,C,3590,"5.02 cut to 3,000 of 6,569 characters"
+C0014,2023,labeled,A,41997,
+C0014,2023,labeled,B,17570,
+C0014,2023,labeled,C,5386,"5.02 cut to 3,000 of 6,569 characters"
+C0014,2024,labeled,A,32560,
+C0014,2024,labeled,B,17401,
+C0014,2024,labeled,C,2044,
+C0014,2025,labeled,A,56429,"new risk text cut to 40,000 of 61,009 characters"
+C0014,2025,labeled,B,16735,
+C0014,2025,labeled,C,10277,
+C0014,2026,open,A,41423,
+C0014,2026,open,B,16454,
+C0014,2026,open,C,3218,
+C0015,2019,labeled,A,22913,
+C0015,2019,labeled,B,16558,
+C0015,2019,labeled,C,3273,
+C0015,2020,labeled,A,25663,
+C0015,2020,labeled,B,17015,
+C0015,2020,labeled,C,9545,"5.02 cut to 3,000 of 3,409 characters; 5.02 cut to 3,000 of 4,625 characters"
+C0015,2021,labeled,A,39816,
+C0015,2021,labeled,B,21670,
+C0015,2021,labeled,C,11072,"5.02 cut to 3,000 of 4,625 characters; 5.02 cut to 3,000 of 3,265 characters; proxy cut to 3,000 of 3,109 characters"
+C0015,2022,labeled,A,30758,
+C0015,2022,labeled,B,16332,
+C0015,2022,labeled,C,5894,"proxy cut to 3,000 of 3,226 characters"
+C0015,2023,labeled,A,31690,
+C0015,2023,labeled,B,20990,"release cut to 5,000 of 5,063 characters"
+C0015,2023,labeled,C,10241,"proxy cut to 3,000 of 3,907 characters"
+C0015,2024,labeled,A,14294,
+C0015,2024,labeled,B,20744,"release cut to 5,000 of 5,063 characters"
+C0015,2024,labeled,C,3041,"proxy cut to 3,000 of 3,408 characters"
+C0015,2025,labeled,A,20282,
+C0015,2025,labeled,B,20883,
+C0015,2025,labeled,C,18157,"5.02 cut to 3,000 of 4,916 characters; 13D cut to 3,000 of 3,418 characters; pressure passages cut to 3,000 of 6,779 characters; proxy cut to 3,000 of 3,373 characters"
+C0016,2021,labeled,A,8387,no risk comparison
+C0016,2021,labeled,B,19654,"release cut to 5,000 of 5,263 characters; release cut to 5,000 of 5,469 characters; release cut to 5,000 of 5,438 characters"
+C0016,2021,labeled,C,5506,no proxy in 15 months
+C0016,2022,labeled,A,30150,
+C0016,2022,labeled,B,19599,"release cut to 5,000 of 5,193 characters; release cut to 5,000 of 5,382 characters; release cut to 5,000 of 5,272 characters"
+C0016,2022,labeled,C,3070,"proxy cut to 3,000 of 3,989 characters"
+C0016,2023,labeled,A,28823,
+C0016,2023,labeled,B,18180,
+C0016,2023,labeled,C,7832,"proxy cut to 3,000 of 5,592 characters"
+C0016,2024,labeled,A,23336,
+C0016,2024,labeled,B,19565,"release cut to 5,000 of 5,164 characters; release cut to 5,000 of 5,534 characters"
+C0016,2024,labeled,C,5839,"proxy cut to 3,000 of 4,311 characters"
+C0016,2025,labeled,A,24479,
+C0016,2025,labeled,B,18387,"release cut to 5,000 of 5,534 characters"
+C0016,2025,labeled,C,9132,"5.02 cut to 3,000 of 3,550 characters; 5.02 cut to 3,000 of 3,246 characters; proxy cut to 3,000 of 3,639 characters"
+C0016,2026,labeled,A,26041,
+C0016,2026,labeled,B,19942,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+C0016,2026,labeled,C,6969,"proxy cut to 3,000 of 4,645 characters"
+C0017,2012,labeled,A,72421,"new risk text cut to 40,000 of 180,873 characters"
+C0017,2012,labeled,B,22426,"release cut to 5,000 of 5,052 characters; release cut to 5,000 of 5,271 characters; release cut to 5,000 of 5,534 characters"
+C0017,2012,labeled,C,8196,
+C0017,2013,labeled,A,60533,"new risk text cut to 40,000 of 96,018 characters"
+C0017,2013,labeled,B,19213,"release cut to 5,000 of 5,534 characters"
+C0017,2013,labeled,C,7667,"5.02 cut to 3,000 of 3,015 characters"
+C0017,2014,labeled,A,60152,"new risk text cut to 40,000 of 112,243 characters"
+C0017,2014,labeled,B,18364,
+C0017,2014,labeled,C,2071,
+C0017,2015,labeled,A,60543,"new risk text cut to 40,000 of 61,381 characters"
+C0017,2015,labeled,B,20722,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+C0017,2015,labeled,C,3347,
+C0017,2016,labeled,A,59995,"new risk text cut to 40,000 of 42,356 characters"
+C0017,2016,labeled,B,23387,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,384 characters; release cut to 5,000 of 5,363 characters"
+C0017,2016,labeled,C,5442,"5.02 cut to 3,000 of 4,851 characters"
+C0017,2017,labeled,A,18111,
+C0017,2017,labeled,B,23394,"release cut to 5,000 of 5,122 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,115 characters"
+C0017,2017,labeled,C,1310,
+C0017,2018,labeled,A,57262,"new risk text cut to 40,000 of 44,790 characters"
+C0017,2018,labeled,B,21144,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,446 characters; release cut to 5,000 of 5,534 characters"
+C0017,2018,labeled,C,5998,"proxy cut to 3,000 of 7,743 characters"
+C0017,2019,labeled,A,24853,
+C0017,2019,labeled,B,28018,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,179 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,076 characters"
+C0017,2019,labeled,C,5133,"proxy cut to 3,000 of 6,527 characters"
+C0017,2020,labeled,A,17255,
+C0017,2020,labeled,B,20809,"release cut to 5,000 of 5,534 characters"
+C0017,2020,labeled,C,6167,"5.02 cut to 3,000 of 4,318 characters; proxy cut to 3,000 of 6,632 characters"
+C0017,2021,labeled,A,17771,
+C0017,2021,labeled,B,21903,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,296 characters; release cut to 5,000 of 5,534 characters"
+C0017,2021,labeled,C,10081,"proxy cut to 3,000 of 7,119 characters"
+C0017,2022,labeled,A,60273,
+C0017,2022,labeled,B,12476,
+C0017,2022,labeled,C,9012,"proxy cut to 3,000 of 6,963 characters"
+C0017,2023,labeled,A,21916,
+C0017,2023,labeled,B,18669,"release cut to 5,000 of 5,071 characters"
+C0017,2023,labeled,C,7995,"proxy cut to 3,000 of 6,922 characters"
+C0017,2024,labeled,A,57198,"new risk text cut to 40,000 of 40,224 characters"
+C0017,2024,labeled,B,25267,"release cut to 5,000 of 5,071 characters; release cut to 5,000 of 5,494 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,326 characters"
+C0017,2024,labeled,C,3109,"proxy cut to 3,000 of 6,896 characters"
+C0017,2025,labeled,A,21359,
+C0017,2025,labeled,B,24942,"release cut to 5,000 of 5,326 characters; release cut to 5,000 of 5,117 characters"
+C0017,2025,labeled,C,4995,"proxy cut to 3,000 of 7,812 characters"
+C0017,2026,open,A,56824,"new risk text cut to 40,000 of 41,778 characters"
+C0017,2026,open,B,19737,"release cut to 5,000 of 5,417 characters; release cut to 5,000 of 5,534 characters"
+C0017,2026,open,C,3107,"proxy cut to 3,000 of 8,895 characters"
+C0018,2012,labeled,A,31843,
+C0018,2012,labeled,B,14327,
+C0018,2012,labeled,C,2694,
+C0018,2013,labeled,A,42394,
+C0018,2013,labeled,B,14245,
+C0018,2013,labeled,C,1695,
+C0018,2014,labeled,A,23062,
+C0018,2014,labeled,B,13804,
+C0018,2014,labeled,C,2633,
+C0018,2015,labeled,A,23006,
+C0018,2015,labeled,B,14071,
+C0018,2015,labeled,C,3100,
+C0018,2016,labeled,A,23377,
+C0018,2016,labeled,B,10466,
+C0018,2016,labeled,C,2292,
+C0018,2017,labeled,A,24205,
+C0018,2017,labeled,B,7768,
+C0018,2017,labeled,C,3069,
+C0018,2018,dropped,A,23434,
+C0018,2018,dropped,B,5821,
+C0018,2018,dropped,C,4860,
+C0018,2019,labeled,A,27210,
+C0018,2019,labeled,B,7863,
+C0018,2019,labeled,C,3047,"proxy cut to 3,000 of 6,390 characters"
+C0018,2020,labeled,A,36098,
+C0018,2020,labeled,B,10989,
+C0018,2020,labeled,C,8658,"proxy cut to 3,000 of 7,253 characters"
+C0018,2021,labeled,A,43795,
+C0018,2021,labeled,B,11450,
+C0018,2021,labeled,C,11996,"5.02 cut to 3,000 of 3,336 characters; pressure passages cut to 3,000 of 7,222 characters; proxy cut to 3,000 of 6,839 characters"
+C0018,2022,labeled,A,33864,
+C0018,2022,labeled,B,18060,
+C0018,2022,labeled,C,5723,"proxy cut to 3,000 of 13,958 characters"
+C0018,2023,labeled,A,38673,
+C0018,2023,labeled,B,20661,
+C0018,2023,labeled,C,4194,"proxy cut to 3,000 of 17,165 characters"
+C0018,2024,labeled,A,28173,
+C0018,2024,labeled,B,20046,
+C0018,2024,labeled,C,6021,"proxy cut to 3,000 of 25,193 characters"
+C0018,2025,labeled,A,18747,
+C0018,2025,labeled,B,15687,
+C0018,2025,labeled,C,8519,"5.02 cut to 3,000 of 7,932 characters; proxy cut to 3,000 of 18,541 characters"
+C0018,2026,dropped,A,24075,
+C0018,2026,dropped,B,21061,"release cut to 5,000 of 5,534 characters"
+C0018,2026,dropped,C,8578,"5.02 cut to 3,000 of 8,045 characters; proxy cut to 3,000 of 19,215 characters"
+C0019,2012,labeled,A,45464,
+C0019,2012,labeled,B,13940,
+C0019,2012,labeled,C,7306,
+C0019,2013,labeled,A,55259,
+C0019,2013,labeled,B,14202,
+C0019,2013,labeled,C,4158,
+C0019,2014,labeled,A,50582,
+C0019,2014,labeled,B,12139,
+C0019,2014,labeled,C,2451,
+C0019,2015,labeled,A,39606,
+C0019,2015,labeled,B,18054,
+C0019,2015,labeled,C,4844,
+C0019,2016,dropped,A,56105,"new risk text cut to 40,000 of 49,665 characters"
+C0019,2016,dropped,B,16758,"release cut to 5,000 of 5,108 characters"
+C0019,2016,dropped,C,2137,
+C0020,2026,open,A,46466,
+C0020,2026,open,B,19982,"release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters; release cut to 5,000 of 5,534 characters"
+C0020,2026,open,C,4450,"proxy cut to 3,000 of 16,809 characters"
+C0021,2012,labeled,A,20043,
+C0021,2012,labeled,B,13371,
+C0021,2012,labeled,C,3848,
+C0021,2013,labeled,A,26212,
+C0021,2013,labeled,B,19055,
+C0021,2013,labeled,C,3301,
+C0021,2014,labeled,A,27539,
+C0021,2014,labeled,B,16148,
+C0021,2014,labeled,C,5340,
+C0021,2015,labeled,A,29105,
+C0021,2015,labeled,B,21659,"release cut to 5,000 of 5,214 characters"
+C0021,2015,labeled,C,10853,"5.02 cut to 3,000 of 3,156 characters; 5.02 cut to 3,000 of 4,096 characters; proxy cut to 3,000 of 4,827 characters"
+C0021,2016,labeled,A,18798,
+C0021,2016,labeled,B,16063,
+C0021,2016,labeled,C,14069,"proxy cut to 3,000 of 8,334 characters"
+C0021,2017,labeled,A,20095,
+C0021,2017,labeled,B,15950,
+C0021,2017,labeled,C,6642,"proxy cut to 3,000 of 8,306 characters"
+C0021,2018,labeled,A,19314,
+C0021,2018,labeled,B,15379,
+C0021,2018,labeled,C,4364,"proxy cut to 3,000 of 8,937 characters"
+C0021,2019,labeled,A,19951,
+C0021,2019,labeled,B,15154,
+C0021,2019,labeled,C,5205,"proxy cut to 3,000 of 10,704 characters"
+C0021,2020,labeled,A,20078,
+C0021,2020,labeled,B,15656,
+C0021,2020,labeled,C,5792,"proxy cut to 3,000 of 10,905 characters"
+C0021,2021,labeled,A,22224,
+C0021,2021,labeled,B,12538,
+C0021,2021,labeled,C,8011,"proxy cut to 3,000 of 10,307 characters"
+C0021,2022,labeled,A,23472,
+C0021,2022,labeled,B,13990,
+C0021,2022,labeled,C,7271,"proxy cut to 3,000 of 8,490 characters"
+C0021,2023,labeled,A,30319,
+C0021,2023,labeled,B,13608,
+C0021,2023,labeled,C,6996,"proxy cut to 3,000 of 6,298 characters"
+C0021,2024,labeled,A,22173,
+C0021,2024,labeled,B,16111,
+C0021,2024,labeled,C,7020,"proxy cut to 3,000 of 7,132 characters"
+C0021,2025,labeled,A,34968,
+C0021,2025,labeled,B,16098,
+C0021,2025,labeled,C,6907,"proxy cut to 3,000 of 6,540 characters"
+C0021,2026,open,A,24586,
+C0021,2026,open,B,21693,
+C0021,2026,open,C,15082,"proxy cut to 3,000 of 6,550 characters"
+C0022,2018,labeled,A,26642,
+C0022,2018,labeled,B,25425,"release cut to 5,000 of 5,185 characters; release cut to 5,000 of 5,185 characters"
+C0022,2018,labeled,C,1377,
+C0022,2019,labeled,A,27081,
+C0022,2019,labeled,B,20582,
+C0022,2019,labeled,C,3111,"5.02 cut to 3,000 of 6,466 characters"
+C0022,2020,labeled,A,31521,
+C0022,2020,labeled,B,16916,
+C0022,2020,labeled,C,71,
+C0022,2021,labeled,A,28991,
+C0022,2021,labeled,B,21073,
+C0022,2021,labeled,C,639,
+C0022,2022,labeled,A,48703,
+C0022,2022,labeled,B,20276,
+C0022,2022,labeled,C,1294,
+C0022,2023,labeled,A,56513,"new risk text cut to 40,000 of 45,122 characters"
+C0022,2023,labeled,B,11997,
+C0022,2023,labeled,C,710,
+C0022,2024,labeled,A,44736,
+C0022,2024,labeled,B,15244,
+C0022,2024,labeled,C,3631,"proxy cut to 3,000 of 4,867 characters"
+C0022,2025,labeled,A,37857,
+C0022,2025,labeled,B,14865,
+C0022,2025,labeled,C,3069,"proxy cut to 3,000 of 3,023 characters"
+C0022,2026,open,A,32705,
+C0022,2026,open,B,16004,"release cut to 5,000 of 5,278 characters"
+C0022,2026,open,C,6725,"5.02 cut to 3,000 of 3,525 characters; proxy cut to 3,000 of 5,238 characters"

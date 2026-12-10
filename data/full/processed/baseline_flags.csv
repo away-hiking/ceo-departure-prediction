@@ -1,0 +1,399 @@
+company_id,company,year,feature,note
+C0001,Disney,2012,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0001,Disney,2012,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0001,Disney,2013,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0001,Disney,2013,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0001,Disney,2014,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0001,Disney,2014,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0001,Disney,2015,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0001,Disney,2015,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0001,Disney,2016,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0001,Disney,2016,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0001,Disney,2017,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0001,Disney,2017,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0001,Disney,2018,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0001,Disney,2018,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0001,Disney,2019,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0001,Disney,2019,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0001,Disney,2021,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0001,Disney,2022,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0001,Disney,2025,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0001,Disney,2026,ceo_age,blank: age not found next to the CEO's name in the 10-K or recent proxies
+C0001,Disney,2026,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0002,Starbucks,2012,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0002,Starbucks,2012,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0002,Starbucks,2013,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0002,Starbucks,2013,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0002,Starbucks,2014,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0002,Starbucks,2015,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0002,Starbucks,2016,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0002,Starbucks,2016,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0002,Starbucks,2022,tenure_years,interim CEO on the 10-K date (row dropped in labels)
+C0003,Celgene,2012,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0003,Celgene,2012,ceo_age,from proxy filed 2011-05-02 plus time elapsed
+C0003,Celgene,2012,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0003,Celgene,2013,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0003,Celgene,2013,ceo_age,from proxy filed 2012-04-30 plus time elapsed
+C0003,Celgene,2013,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0003,Celgene,2014,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0003,Celgene,2014,ceo_age,from proxy filed 2013-05-01 plus time elapsed
+C0003,Celgene,2014,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0003,Celgene,2015,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0003,Celgene,2015,ceo_age,from proxy filed 2014-04-28 plus time elapsed
+C0003,Celgene,2015,net_debt_to_ebitda,non-current + current debt
+C0003,Celgene,2015,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0003,Celgene,2016,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0003,Celgene,2016,ceo_age,from proxy filed 2015-04-30 plus time elapsed
+C0003,Celgene,2016,net_debt_to_ebitda,non-current + current debt
+C0003,Celgene,2016,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0003,Celgene,2017,ceo_age,from proxy filed 2016-04-28 plus time elapsed
+C0003,Celgene,2017,net_debt_to_ebitda,non-current + current debt
+C0003,Celgene,2017,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0003,Celgene,2018,ceo_age,from proxy filed 2017-04-27 plus time elapsed
+C0003,Celgene,2018,net_debt_to_ebitda,non-current + current debt
+C0003,Celgene,2018,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0003,Celgene,2019,ceo_age,from proxy filed 2018-04-30 plus time elapsed
+C0003,Celgene,2019,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0004,Twitter,2019,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0004,Twitter,2019,ceo_age,from proxy filed 2018-04-11 plus time elapsed
+C0004,Twitter,2019,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0004,Twitter,2020,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0004,Twitter,2020,ceo_age,from proxy filed 2019-04-08 plus time elapsed
+C0004,Twitter,2020,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0004,Twitter,2021,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0004,Twitter,2021,ceo_age,from proxy filed 2020-04-15 plus time elapsed
+C0004,Twitter,2021,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0004,Twitter,2022,ceo_age,from appointment 8-K filed 2021-11-29 plus time elapsed
+C0004,Twitter,2022,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0005,Gap,2012,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0005,Gap,2013,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0005,Gap,2014,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0005,Gap,2016,say_on_pay_pct,8-K filed 2015-05-20 not tagged Item 5.07
+C0005,Gap,2019,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0005,Gap,2020,tenure_years,interim CEO on the 10-K date (row dropped in labels)
+C0005,Gap,2020,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0005,Gap,2021,net_debt_to_ebitda,blank: EBITDA missing or negative
+C0006,Walgreens,2012,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0006,Walgreens,2012,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0006,Walgreens,2012,market_value_change_1y,cover text $28.60B used; XBRL said $39.70B
+C0006,Walgreens,2013,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0006,Walgreens,2013,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0006,Walgreens,2013,market_value_change_1y,cover text $28.60B used; XBRL said $39.70B
+C0006,Walgreens,2014,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0006,Walgreens,2014,revenue_cagr_2y,year-2 revenue taken from the prior 10-K
+C0006,Walgreens,2014,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0006,Walgreens,2015,tenure_years,includes interim/acting time from 2014-12-31
+C0006,Walgreens,2015,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0006,Walgreens,2015,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0006,Walgreens,2016,tenure_years,includes interim/acting time from 2014-12-31
+C0006,Walgreens,2016,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0006,Walgreens,2017,tenure_years,includes interim/acting time from 2014-12-31
+C0006,Walgreens,2017,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0006,Walgreens,2017,market_value_change_1y,cover text $80.70B used; XBRL said $73.00B
+C0006,Walgreens,2018,tenure_years,includes interim/acting time from 2014-12-31
+C0006,Walgreens,2018,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0006,Walgreens,2018,market_value_change_1y,cover text $80.70B used; XBRL said $73.00B
+C0006,Walgreens,2019,tenure_years,includes interim/acting time from 2014-12-31
+C0006,Walgreens,2019,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0006,Walgreens,2020,tenure_years,includes interim/acting time from 2014-12-31
+C0006,Walgreens,2021,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0006,Walgreens,2022,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0006,Walgreens,2023,tenure_years,interim CEO on the 10-K date (row dropped in labels)
+C0006,Walgreens,2023,net_debt_to_ebitda,blank: EBITDA missing or negative
+C0006,Walgreens,2023,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0006,Walgreens,2024,net_debt_to_ebitda,blank: EBITDA missing or negative
+C0007,CSX,2012,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0007,CSX,2012,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0007,CSX,2013,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0007,CSX,2013,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0007,CSX,2014,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0007,CSX,2014,net_debt_to_ebitda,non-current + current debt
+C0007,CSX,2014,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0007,CSX,2015,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0007,CSX,2015,net_debt_to_ebitda,non-current + current debt
+C0007,CSX,2015,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0007,CSX,2016,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0007,CSX,2016,net_debt_to_ebitda,non-current + current debt
+C0007,CSX,2016,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0007,CSX,2017,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0007,CSX,2017,net_debt_to_ebitda,non-current + current debt
+C0007,CSX,2017,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0007,CSX,2018,net_debt_to_ebitda,non-current + current debt
+C0007,CSX,2018,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0007,CSX,2019,net_debt_to_ebitda,non-current + current debt
+C0007,CSX,2019,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0007,CSX,2020,net_debt_to_ebitda,non-current + current debt
+C0007,CSX,2020,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0007,CSX,2021,net_debt_to_ebitda,non-current + current debt
+C0007,CSX,2021,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0007,CSX,2022,net_debt_to_ebitda,non-current + current debt
+C0007,CSX,2022,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0007,CSX,2023,net_debt_to_ebitda,non-current + current debt
+C0007,CSX,2023,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0007,CSX,2024,net_debt_to_ebitda,non-current + current debt
+C0007,CSX,2024,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0007,CSX,2025,net_debt_to_ebitda,non-current + current debt
+C0007,CSX,2026,net_debt_to_ebitda,non-current + current debt
+C0008,United Airlines,2016,net_debt_to_ebitda,non-current + current debt
+C0008,United Airlines,2016,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0008,United Airlines,2017,net_debt_to_ebitda,non-current + current debt
+C0008,United Airlines,2017,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0008,United Airlines,2018,net_debt_to_ebitda,non-current + current debt
+C0008,United Airlines,2018,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0008,United Airlines,2019,net_debt_to_ebitda,non-current + current debt
+C0008,United Airlines,2019,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0008,United Airlines,2020,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0008,United Airlines,2021,net_debt_to_ebitda,blank: EBITDA missing or negative
+C0008,United Airlines,2021,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0008,United Airlines,2022,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0008,United Airlines,2023,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0008,United Airlines,2024,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0008,United Airlines,2025,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0008,United Airlines,2026,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0009,DXC,2012,net_debt_to_ebitda,blank: EBITDA missing or negative
+C0009,DXC,2012,say_on_pay_pct,blank: no say-on-pay result found (0 Item 5.07 8-Ks in 15 months)
+C0009,DXC,2013,say_on_pay_pct,blank: no say-on-pay result found (0 Item 5.07 8-Ks in 15 months)
+C0009,DXC,2015,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0009,DXC,2017,ceo_age,from proxy filed 2016-06-24 plus time elapsed
+C0009,DXC,2023,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0010,Baker Hughes Inc,2012,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+C0010,Baker Hughes Inc,2016,net_debt_to_ebitda,blank: EBITDA missing or negative
+C0010,Baker Hughes Inc,2017,net_debt_to_ebitda,blank: EBITDA missing or negative
+C0011,Baker Hughes Co,2018,market_value_change_1y,blank: public float missing on this or the prior 10-K cover
+C0011,Baker Hughes Co,2018,say_on_pay_pct,blank: no say-on-pay result found (0 Item 5.07 8-Ks in 15 months)
+C0011,Baker Hughes Co,2018,risk_len_change_pct,blank: no prior 10-K downloaded
+C0011,Baker Hughes Co,2019,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0011,Baker Hughes Co,2020,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0011,Baker Hughes Co,2021,net_debt_to_ebitda,blank: EBITDA missing or negative
+C0011,Baker Hughes Co,2024,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0011,Baker Hughes Co,2025,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0011,Baker Hughes Co,2026,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0011,Baker Hughes Co,2026,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0012,Apollo,2025,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0012,Apollo,2025,ceo_age,from proxy filed 2024-04-26 plus time elapsed
+C0012,Apollo,2025,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+C0012,Apollo,2025,net_debt_to_ebitda,blank: financial firm
+C0012,Apollo,2025,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0012,Apollo,2025,say_on_pay_pct,blank: no say-on-pay result found (2 Item 5.07 8-Ks in 15 months)
+C0012,Apollo,2026,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0012,Apollo,2026,ceo_age,from proxy filed 2025-04-25 plus time elapsed
+C0012,Apollo,2026,ebitda_margin_change_pp,blank: financial firm (EBITDA not meaningful)
+C0012,Apollo,2026,net_debt_to_ebitda,blank: financial firm
+C0012,Apollo,2026,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0012,Apollo,2026,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+C0013,Cadence,2018,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0013,Cadence,2018,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0013,Cadence,2018,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0013,Cadence,2019,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0013,Cadence,2019,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0013,Cadence,2019,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0013,Cadence,2020,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0013,Cadence,2020,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0013,Cadence,2020,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0013,Cadence,2021,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0013,Cadence,2021,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0013,Cadence,2021,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0013,Cadence,2022,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0013,Cadence,2022,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0013,Cadence,2023,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0013,Cadence,2023,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0013,Cadence,2024,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0013,Cadence,2024,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0013,Cadence,2025,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0013,Cadence,2025,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0013,Cadence,2026,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0013,Cadence,2026,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0014,KLA,2012,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2012,ceo_age,from LATER proxy filed 2013-09-26 minus time elapsed (filed after the 10-K)
+C0014,KLA,2012,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0014,KLA,2012,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0014,KLA,2013,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2013,ceo_age,from LATER proxy filed 2013-09-26 minus time elapsed (filed after the 10-K)
+C0014,KLA,2013,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0014,KLA,2013,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0014,KLA,2014,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2014,ceo_age,from proxy filed 2013-09-26 plus time elapsed
+C0014,KLA,2014,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0014,KLA,2014,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0014,KLA,2015,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2015,ceo_age,from proxy filed 2014-09-25 plus time elapsed
+C0014,KLA,2015,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0014,KLA,2015,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0014,KLA,2016,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2016,ceo_age,from proxy filed 2015-09-24 plus time elapsed
+C0014,KLA,2016,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0014,KLA,2016,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0014,KLA,2017,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2017,ceo_age,from proxy filed 2016-09-23 plus time elapsed
+C0014,KLA,2017,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0014,KLA,2017,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0014,KLA,2018,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2018,ceo_age,from proxy filed 2017-09-21 plus time elapsed
+C0014,KLA,2018,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0014,KLA,2018,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0014,KLA,2019,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2019,ceo_age,from proxy filed 2018-09-28 plus time elapsed
+C0014,KLA,2019,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0014,KLA,2020,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2020,ceo_age,from proxy filed 2019-09-20 plus time elapsed
+C0014,KLA,2020,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0014,KLA,2021,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2021,ceo_age,from proxy filed 2020-09-23 plus time elapsed
+C0014,KLA,2021,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0014,KLA,2022,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2022,ceo_age,from proxy filed 2021-09-24 plus time elapsed
+C0014,KLA,2022,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0014,KLA,2023,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2023,ceo_age,from proxy filed 2022-09-22 plus time elapsed
+C0014,KLA,2023,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0014,KLA,2024,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2024,ceo_age,from proxy filed 2023-09-21 plus time elapsed
+C0014,KLA,2024,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0014,KLA,2025,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2025,ceo_age,from proxy filed 2024-09-24 plus time elapsed
+C0014,KLA,2025,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0014,KLA,2026,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0014,KLA,2026,ceo_age,from proxy filed 2025-09-23 plus time elapsed
+C0014,KLA,2026,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0014,KLA,2026,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0015,Lamb Weston,2019,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0015,Lamb Weston,2024,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0015,Lamb Weston,2025,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0016,Otis,2021,ceo_age,from LATER proxy filed 2021-03-12 minus time elapsed (filed after the 10-K)
+C0016,Otis,2021,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0016,Otis,2021,market_value_change_1y,blank: public float missing on this or the prior 10-K cover
+C0016,Otis,2021,say_on_pay_pct,blank: no say-on-pay result found (0 Item 5.07 8-Ks in 15 months)
+C0016,Otis,2021,risk_len_change_pct,blank: no prior 10-K downloaded
+C0016,Otis,2022,ceo_age,from proxy filed 2021-03-12 plus time elapsed
+C0016,Otis,2022,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0016,Otis,2023,ceo_age,from proxy filed 2022-04-08 plus time elapsed
+C0016,Otis,2023,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0016,Otis,2024,ceo_age,from proxy filed 2023-04-06 plus time elapsed
+C0016,Otis,2024,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0016,Otis,2025,ceo_age,from proxy filed 2024-04-05 plus time elapsed
+C0016,Otis,2025,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0016,Otis,2026,ceo_age,from proxy filed 2025-04-04 plus time elapsed
+C0016,Otis,2026,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2012,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2013,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2014,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2015,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2016,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2017,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2018,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2019,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2020,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2021,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2022,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2023,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2024,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2025,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0017,PPL,2026,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0018,Public Storage,2012,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0018,Public Storage,2012,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0018,Public Storage,2012,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0018,Public Storage,2013,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0018,Public Storage,2013,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0018,Public Storage,2014,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0018,Public Storage,2014,ceo_age,from proxy filed 2013-03-28 plus time elapsed
+C0018,Public Storage,2014,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0018,Public Storage,2015,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0018,Public Storage,2015,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0018,Public Storage,2016,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0018,Public Storage,2016,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0018,Public Storage,2017,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0018,Public Storage,2017,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0018,Public Storage,2018,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0018,Public Storage,2018,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0018,Public Storage,2019,ebitda_margin_change_pp,EBITDA built from net income + interest expense (no pre-tax line)
+C0018,Public Storage,2019,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0018,Public Storage,2020,ebitda_margin_change_pp,EBITDA built from net income + interest expense (no pre-tax line)
+C0018,Public Storage,2020,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0018,Public Storage,2020,say_on_pay_pct,blank: no say-on-pay result found (1 Item 5.07 8-Ks in 15 months)
+C0018,Public Storage,2021,ebitda_margin_change_pp,EBITDA built from net income + interest expense (no pre-tax line)
+C0018,Public Storage,2021,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0018,Public Storage,2022,ebitda_margin_change_pp,EBITDA built from net income + interest expense (no pre-tax line)
+C0018,Public Storage,2022,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0018,Public Storage,2023,ebitda_margin_change_pp,EBITDA built from net income + interest expense (no pre-tax line)
+C0018,Public Storage,2023,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0018,Public Storage,2024,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0018,Public Storage,2024,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0018,Public Storage,2025,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0018,Public Storage,2025,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0018,Public Storage,2026,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0018,Public Storage,2026,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0019,SanDisk (old),2012,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0019,SanDisk (old),2012,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0019,SanDisk (old),2012,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0019,SanDisk (old),2012,market_value_change_1y,cover text $9.34B used; XBRL said $8.67B
+C0019,SanDisk (old),2013,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0019,SanDisk (old),2013,net_debt_to_ebitda,non-current + current debt
+C0019,SanDisk (old),2013,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0019,SanDisk (old),2013,market_value_change_1y,cover text $9.34B used; XBRL said $8.67B
+C0019,SanDisk (old),2014,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0019,SanDisk (old),2014,net_debt_to_ebitda,non-current + current debt
+C0019,SanDisk (old),2014,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0019,SanDisk (old),2015,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0019,SanDisk (old),2015,net_debt_to_ebitda,non-current + current debt
+C0019,SanDisk (old),2015,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0019,SanDisk (old),2016,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0019,SanDisk (old),2016,net_debt_to_ebitda,non-current + current debt
+C0019,SanDisk (old),2016,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0020,SanDisk (new),2026,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0020,SanDisk (new),2026,ceo_age,from proxy filed 2025-10-07 plus time elapsed
+C0020,SanDisk (new),2026,market_value_change_1y,blank: public float missing on this or the prior 10-K cover
+C0021,Target,2012,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0021,Target,2012,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0021,Target,2012,say_on_pay_pct,"from a percentage table (8-K filed 2011-06-10), not share counts"
+C0021,Target,2013,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0021,Target,2013,ceo_age,from proxy filed 2012-04-30 plus time elapsed
+C0021,Target,2014,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0021,Target,2014,ceo_age,from proxy filed 2013-04-29 plus time elapsed
+C0021,Target,2014,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0021,Target,2015,ceo_age,from appointment 8-K filed 2014-07-31 plus time elapsed
+C0021,Target,2015,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0021,Target,2016,ceo_age,from proxy filed 2015-04-27 plus time elapsed
+C0021,Target,2016,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0021,Target,2017,ceo_age,from proxy filed 2016-04-25 plus time elapsed
+C0021,Target,2017,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0021,Target,2018,ceo_age,from proxy filed 2017-05-01 plus time elapsed
+C0021,Target,2018,ebitda_margin_change_pp,EBITDA built from pre-tax income + interest expense
+C0021,Target,2019,ceo_age,from proxy filed 2018-05-04 plus time elapsed
+C0021,Target,2020,ceo_age,from proxy filed 2019-04-29 plus time elapsed
+C0021,Target,2021,ceo_age,from proxy filed 2020-04-27 plus time elapsed
+C0021,Target,2022,ceo_age,from proxy filed 2021-04-26 plus time elapsed
+C0021,Target,2023,ceo_age,from proxy filed 2022-04-25 plus time elapsed
+C0021,Target,2024,ceo_age,from proxy filed 2023-05-01 plus time elapsed
+C0021,Target,2025,ceo_age,from proxy filed 2024-04-29 plus time elapsed
+C0021,Target,2026,ceo_age,from proxy filed 2025-04-28 plus time elapsed
+C0022,Take-Two,2018,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0022,Take-Two,2018,ceo_age,from proxy filed 2017-07-27 plus time elapsed
+C0022,Take-Two,2018,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0022,Take-Two,2019,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0022,Take-Two,2019,ceo_age,from proxy filed 2018-07-26 plus time elapsed
+C0022,Take-Two,2019,net_debt_to_ebitda,non-current + current debt (one part missing)
+C0022,Take-Two,2019,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0022,Take-Two,2020,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0022,Take-Two,2020,ceo_age,from proxy filed 2019-07-26 plus time elapsed
+C0022,Take-Two,2020,net_debt_to_ebitda,no debt tag found; debt taken as 0
+C0022,Take-Two,2020,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0022,Take-Two,2021,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0022,Take-Two,2021,ceo_age,from proxy filed 2020-07-24 plus time elapsed
+C0022,Take-Two,2021,net_debt_to_ebitda,no debt tag found; debt taken as 0
+C0022,Take-Two,2021,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0022,Take-Two,2022,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0022,Take-Two,2022,ceo_age,from proxy filed 2021-07-27 plus time elapsed
+C0022,Take-Two,2022,net_debt_to_ebitda,no debt tag found; debt taken as 0
+C0022,Take-Two,2022,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0022,Take-Two,2023,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0022,Take-Two,2023,ceo_age,from proxy filed 2022-07-27 plus time elapsed
+C0022,Take-Two,2023,net_debt_to_ebitda,blank: EBITDA missing or negative
+C0022,Take-Two,2023,goodwill_writedown,0: no goodwill impairment reported in this 10-K's XBRL
+C0022,Take-Two,2024,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0022,Take-Two,2024,ceo_age,from proxy filed 2023-07-27 plus time elapsed
+C0022,Take-Two,2024,net_debt_to_ebitda,blank: EBITDA missing or negative
+C0022,Take-Two,2025,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0022,Take-Two,2025,ceo_age,from proxy filed 2024-07-25 plus time elapsed
+C0022,Take-Two,2025,net_debt_to_ebitda,blank: EBITDA missing or negative
+C0022,Take-Two,2026,tenure_years,estimate: start is the midpoint between 10-K signatures (about ±0.5 yr)
+C0022,Take-Two,2026,ceo_age,from proxy filed 2025-07-28 plus time elapsed
