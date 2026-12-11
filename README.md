@@ -31,11 +31,23 @@ files directly (no downloads or API key needed):
 .venv/Scripts/streamlit.exe run src/app.py -- --run full
 ```
 
+## Check the results without downloads or API keys
+
+```
+.venv/Scripts/python.exe -m src.report_charts --run full              # redraw the report's figures
+.venv/Scripts/python.exe -m src.train_models --run full --stage train # refit both models (2012-2019)
+.venv/Scripts/python.exe -m src.train_models --run full --stage app   # refit on 2012-2025, today's estimates
+```
+
+The one-time test (`--stage evaluate`) refuses to run again; its results are in
+`data/full/processed/full_model_results/results.json`. Figures are written to `report/figures/`.
+
 ## Reproduce the full run
 
 Every script runs as `.venv/Scripts/python.exe -m src.<script> --run full` and writes to `data/full/processed/`.
-Copy `.env.example` to `.env` first and fill in `SEC_USER_AGENT` (name and email, required by the SEC) and an
-OpenRouter API key for the Claude steps. Spend is capped in code.
+Copy `.env.example` to `.env` first and fill in `SEC_USER_AGENT` (name and email, required by the SEC) and the API
+keys for the Claude steps: `OPENROUTER_API_KEY` for the 8-K labels and `ANTHROPIC_API_KEY` for the AI features and
+narratives (each step's `--provider` option can switch between them). Spend is capped in code.
 
 1. **Universe:** `membership`, `download_indexes`, `build_sec_id_dates`, `build_rows`.
 2. **Download** (about 80 GB, not in this repository): `download_plan`, `download_filings --companies all`,
