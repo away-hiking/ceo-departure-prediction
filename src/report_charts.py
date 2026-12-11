@@ -130,7 +130,7 @@ def main():
     interval_chart(
         [row("Main test, 2021-2025", "main"),
          row("Without 2021-2022", "side_without_2021_2022"),
-         row("Only rows with no filled-in values", "sensitivity_no_filled_rows"),
+         row("Only rows with no missing inputs", "sensitivity_no_filled_rows"),
          row("Merger exits counted as stays", "mergers_as_stays")],
         "AUC gain from adding the AI inputs, with 95% range",
         "AI-augmented AUC minus baseline AUC",
